@@ -1,0 +1,30 @@
+# Junk / build artefacts
+__pycache__/
+*.pyc
+~$*
+*.tmp
+*.log
+
+# Process-log text dumps (contain absolute local paths)
+data/*.txt
+results/*.txt
+
+# Editorial / drafting scaffolding — not part of the paper
+Stage_*.md
+F4_Stage*.md
+F4_RESEARCH_TRACKER.md
+F4_PAPER_DRAFT.md
+F4_editorial_audit.md
+F4_audit_response.md
+F4_response_to_reviewer*.md
+results/Stage_*.md
+results/deep-research-report.md
+results/Elite_Q1_Handbook_Volume_*.docx
+results/Highlights.docx
+
+# Unrelated / stray files
+results/*.exe
+results/*.zip
+results/*Trustworthy*
+_backup_stage8/
+_backup_stage9/

@@ -1,0 +1,3 @@
+model,temp_heat_share_pct
+logistic_deployed,79.6
+gbm_surrogate,87.0

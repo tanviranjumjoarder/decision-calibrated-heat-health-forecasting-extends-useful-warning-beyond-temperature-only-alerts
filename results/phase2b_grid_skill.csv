@@ -1,0 +1,4 @@
+lead,target,R2_model,RMSE_model,RMSE_persist,skill_vs_persist,n
+1,nd_peak,-1.293,6755.0,3972.0,-0.701,180
+3,nd_peak,-0.729,5894.0,6452.0,0.087,175
+7,nd_peak,-0.952,6261.0,6222.0,-0.006,175
