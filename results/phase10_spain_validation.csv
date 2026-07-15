@@ -2,5 +2,5 @@ claim,GB,Spain,replicates
 Health extremes heavy-tailed (GPD xi>0),+0.58,+0.30,YES
 Heat drives health (coupling),SHAP 87%,"r=+0.29, p=4e-05",YES
 Health x grid near-independent (|tau|<0.2),-0.00,+0.01,YES
-Model beats temp-threshold alert,+0.085 @L7d (sig),+0.008 @L1wk (ns),PARTIAL (daily/lead-specific)
+Model beats temp-threshold alert,+0.092 @L7d (sig),+0.001 @L1wk (ns),PARTIAL (daily/lead-specific)
 Humidity adds no value (parsimony),null,YES,YES

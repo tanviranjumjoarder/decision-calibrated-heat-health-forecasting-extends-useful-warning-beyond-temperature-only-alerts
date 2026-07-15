@@ -16,6 +16,8 @@ An open-data pilot that couples a daily heat-health alert and a grid-stress sign
 
 - `F4_MANUSCRIPT.md`, `F4_manuscript.docx` — the manuscript.
 - `F4_full_research.ipynb` — the single self-contained analysis notebook: fetches every dataset live over open licences, fixes a global random seed (42), and regenerates every figure and table, ending with automated assertions on the headline numbers.
+- `regen_from_snapshot.py` — offline reproduction: regenerates every result and the affected figures from the committed snapshot in `results/`, with no network access, so the headline numbers can be checked without live feeds.
+- `requirements.txt` — pinned package versions behind the reported results.
 - `build_*.py`, `phase*.py` — analysis and figure-generation scripts.
 - `data/`, `results/` — input snapshots and generated figures and tables.
 - `F4_TRIPOD_checklist.md`, `F4_submission_items.md` — TRIPOD+AI reporting checklist and submission items.

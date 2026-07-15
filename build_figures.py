@@ -52,9 +52,9 @@ ax.add_patch(Rectangle((66.5, 5.5), 31.5, 34, facecolor="#F5F5F5", edgecolor=GRE
 ax.text(82.25, 37.6, "Key findings", ha="center", fontsize=11, weight="bold", color="black")
 findings = [
     ("Specialisation beats scale",
-     "foundation model 0.24 vs features 0.28\n(AUPRC, 7-day lead)", VERM),
+     "foundation model 0.28 vs features 0.31\n(AUPRC, 7-day lead)", VERM),
     ("Beats a temperature-only alert",
-     "ΔNB +0.085 (95% CI 0.044–0.129)\nat 7-day lead", GREEN),
+     "ΔNB +0.092 (95% CI 0.050–0.138)\nat 7-day lead", GREEN),
     ("Health & grid near-independent",
      "Kendall τ = −0.001\n(common cause, not co-timing)", BLUE),
     ("Humidity adds no value",
@@ -77,7 +77,7 @@ fig.savefig(p1, dpi=300, bbox_inches="tight"); plt.close(fig)
 # ============ FIGURE 2 — STUDY DESIGN / LEAKAGE-HONEST PIPELINE ============
 fig, ax = plt.subplots(figsize=(11.5, 6.6))
 ax.set_xlim(0, 100); ax.set_ylim(0, 60); ax.axis("off")
-ax.text(50, 58, "Study design and leakage-honest evaluation", ha="center", fontsize=13.5, weight="bold")
+ax.text(50, 58, "Study design and leakage-controlled evaluation", ha="center", fontsize=13.5, weight="bold")
 
 # 1 data
 ax.text(15, 53.5, "1. Open data (live fetch, no credentials)", ha="center", fontsize=10.5, weight="bold", color=BLUE)
@@ -113,9 +113,9 @@ box(ax, 2, 5.5, 44, 6.6,
     "AUPRC  ·  calibration (sigmoid, ECE)\ndecision-curve net benefit vs temperature-only alert\nSHAP attribution  ·  bootstrap 95% CIs",
     PURPLE, fs=8.8)
 # 5 external validation
-ax.text(75, 13.5, "5. External validation", ha="center", fontsize=10.5, weight="bold", color=SKY)
+ax.text(75, 13.5, "5. External concordance", ha="center", fontsize=10.5, weight="bold", color=SKY)
 box(ax, 54, 5.5, 44, 6.6,
-    "Spain, 2015–2026 (weekly, ~11 summers)\nEurostat mortality · REE demand · ERA5 heat\nreplication of tail, coupling, independence, parsimony",
+    "Spain, 2015–2026 (weekly, ~11 summers)\nEurostat mortality · REE demand · ERA5 heat\nconcordance of tail, coupling, independence, parsimony",
     SKY, tc="black", fs=8.8)
 arrow(ax, (11, 18.5), (11, 12.1), color=PURPLE, lw=1.8)
 arrow(ax, (46, 8.8), (54, 8.8), color=GREY, lw=1.8)

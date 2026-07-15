@@ -23,8 +23,8 @@ vs the temperature-threshold alert → 6 equity (ONS mortality by IMD decile) �
 10 **external validation on a second region (Spain, 2015–2026) + longer history**.
 
 **Datasets (all live-fetched, keyless):** HadCET temperature (Met Office); National Grid demand +
-operating margin (NESO); heat-illness ED / NHS-111 / GP + regional (UKHSA dashboard); GB
-carbon intensity; **ONS weekly deaths by IMD decile**; **ERA5 humidity/apparent-temperature and
+operating margin (NESO); heat-illness ED / NHS-111 + regional (UKHSA dashboard);
+**ONS weekly deaths by IMD decile**; **ERA5 humidity/apparent-temperature and
 region-matched daily temperature** (free ERA5 reanalysis archive). The canonical **Copernicus CDS**
 (ERA5) and **CEDA** (HadUK-Grid) retrievals are also wired as gated cells for users with those keys.
 """)
@@ -49,6 +49,10 @@ try:
 except Exception: GPU=False
 OUT="/kaggle/working" if os.path.isdir("/kaggle/working") else os.getcwd()
 os.makedirs(OUT,exist_ok=True); SAVED=[]
+import sklearn, scipy
+print("env:", "python", sys.version.split()[0], "| numpy", np.__version__, "| pandas", pd.__version__,
+      "| scikit-learn", sklearn.__version__, "| scipy", scipy.__version__)
+print("reference versions for the published results are pinned in requirements.txt")
 def savefig(name):
     path=os.path.join(OUT,name); plt.tight_layout(); plt.savefig(path,dpi=130); plt.close(); SAVED.append(name)
 def savecsv(df,name):
@@ -96,21 +100,7 @@ def ukhsa(topic,metric,col,geo="England",gtype="Nation"):
         j=GET(url,params=pr).json(); out+=j.get("results",[]); url=j.get("next"); pr=None
     d=pd.DataFrame(out)[["date","metric_value"]].rename(columns={"metric_value":col})
     d["date"]=pd.to_datetime(d["date"],errors="coerce"); return d.dropna(subset=["date"])
-# ---- carbon ----
-def carbon(y0=2019):
-    rows=[]; cur=pd.Timestamp(f"{y0}-06-01"); end=pd.Timestamp.today()
-    while cur<end:
-        nx=min(cur+pd.Timedelta(days=13),end)
-        try:
-            for x in GET(f"https://api.carbonintensity.org.uk/intensity/{cur.strftime('%Y-%m-%dT00:00Z')}/{nx.strftime('%Y-%m-%dT23:59Z')}").json().get("data",[]):
-                rows.append((x["from"],x["intensity"].get("actual")))
-        except Exception: pass
-        cur=nx+pd.Timedelta(days=1); time.sleep(0.05)
-    if not rows: return pd.DataFrame(columns=["date","carbon"])
-    d=pd.DataFrame(rows,columns=["ts","carbon"]); d["date"]=pd.to_datetime(d["ts"],errors="coerce").dt.tz_localize(None).dt.normalize()
-    d["carbon"]=pd.to_numeric(d["carbon"],errors="coerce"); return d.groupby("date",as_index=False)["carbon"].mean()
-
-print("Fetching HadCET, NESO demand+margin, UKHSA (ED/111/GP), carbon ...")
+print("Fetching HadCET, NESO demand+margin, UKHSA (ED/111) ...")
 clim=hadcet("mean").merge(hadcet("max"),on="date",how="outer")
 grid=neso_demand().merge(neso_opmr(),on="date",how="outer")
 H=[("heat-or-sunstroke","heat-or-sunstroke_syndromic_emergencyDepartment_countsByDay","ed_heat_count"),
@@ -145,13 +135,18 @@ gthr=pw["grid_surplus"].quantile(0.10); pw["grid_red"]=(pw["grid_surplus"]<=gthr
 FEATS=[c for c in pw.columns if any(c.endswith(f"lag{L}") for L in (1,2,3,7))]+["sin_doy","cos_doy","heat_cum3","heat_cum7","heatwave_flag"]
 M=pw.dropna(subset=["ed_excess"]).reset_index(drop=True)
 def make_sup(df,feats,tgt,lead,extra=None):
+    # leakage guard: keep a supervised pair (t -> t+L) only when day t+L exists EXACTLY
+    # L calendar days after t. M is warm-season-only, so without this mask a naive shift(-lead)
+    # would wrap a label from the FOLLOWING summer onto late-season origins (a cross-season
+    # target). Enforcing calendar contiguity honours the stated 7-day embargo at the boundaries.
     d=df[["date"]+feats+([extra] if extra else [])].copy(); d[tgt]=df[tgt].shift(-lead)
-    return d.dropna(subset=[tgt]).reset_index(drop=True)
+    keep=(df["date"].shift(-lead)-df["date"]).dt.days==lead
+    return d[keep].dropna(subset=[tgt]).reset_index(drop=True)
 # tail marginals (N3) + independence (N5)
 d0=M.dropna(subset=["ed_excess","grid_surplus"]).copy(); d0["grid_sev"]=-d0["grid_surplus"]
 def gpd_shape(x):
     x=x.dropna().values; u=np.quantile(x,0.9); e=x[x>u]-u
-    return genpareto.fit(e,floc=0)[0] if len(e)>=15 else 0.0
+    return genpareto.fit(e,floc=0)[0] if len(e)>=15 else np.nan  # nan, never a silent 0.0
 xi_h=gpd_shape(d0["ed_excess"]); xi_g=gpd_shape(d0["grid_sev"]); tau=kendalltau(d0["ed_excess"],d0["grid_sev"])[0]
 print(f"Phase1b tail: health GPD xi={xi_h:+.3f} (heavy if>0) | grid xi={xi_g:+.3f} | Kendall tau(health,grid)={tau:+.3f} (independence)")
 print("model rows", len(M), "| health_red", int(M['health_red'].sum()), "| grid_red", int(M['grid_red'].sum()))""")
@@ -166,13 +161,27 @@ from sklearn.ensemble import HistGradientBoostingClassifier, HistGradientBoostin
 from sklearn.metrics import average_precision_score, r2_score, mean_squared_error
 from scipy.stats import norm
 # within-summer heat->demand coupling (grid reframe justification)
-dd=M.dropna(subset=["cet_max","nd_peak"]).copy()
-dm=dd.groupby(dd["date"].dt.dayofweek)["nd_peak"].transform("mean")
-tr=dd["nd_peak"].rolling(14,min_periods=3,center=True).mean()
-rh=dd["cet_max"]-dd["cet_max"].rolling(14,min_periods=3,center=True).mean()
-rd=dd["nd_peak"]-dm-(tr-dd["nd_peak"].mean()); mask=rh.notna()&rd.notna()
-r_adj=pearsonr(rh[mask],rd[mask])[0]
-print(f"Phase2b within-summer heat->demand adjusted r = {r_adj:+.3f} (grid reframe: continuous demand)")
+# Uses the FULL warm-season demand record (2015 onward, ~11 summers), not just the
+# health-complete 2024-2026 window: the coupling question needs no health data, and the
+# longer record is far better powered. Day-of-week and 14-day-trend adjustments are computed
+# WITHIN each summer (groupby year), so no rolling window reaches across the off-season gap.
+# Uncertainty is a 14-day moving-block bootstrap CI, which respects daily autocorrelation.
+dd=pw.dropna(subset=["cet_max","nd_peak"]).copy(); dd["yr"]=dd["date"].dt.year
+dm=dd.groupby(["yr",dd["date"].dt.dayofweek])["nd_peak"].transform("mean")
+tr=dd.groupby("yr")["nd_peak"].transform(lambda s: s.rolling(14,min_periods=3,center=True).mean())
+th=dd.groupby("yr")["cet_max"].transform(lambda s: s.rolling(14,min_periods=3,center=True).mean())
+rh=(dd["cet_max"]-th); rd=(dd["nd_peak"]-dm)-(tr-dd.groupby("yr")["nd_peak"].transform("mean"))
+mask=rh.notna()&rd.notna(); xh=rh[mask].values; xd=rd[mask].values
+r_adj=pearsonr(xh,xd)[0]
+rngc=np.random.default_rng(SEED); nC=len(xh); blc=14; rboot=[]
+for _ in range(2000):
+    st=rngc.integers(0,nC,int(np.ceil(nC/blc))); ix=np.concatenate([np.arange(s,s+blc)%nC for s in st])[:nC]
+    rboot.append(pearsonr(xh[ix],xd[ix])[0])
+rlo,rhi=np.percentile(rboot,2.5),np.percentile(rboot,97.5)
+print(f"Phase2b within-summer heat->demand adjusted r = {r_adj:+.3f} "
+      f"[block-bootstrap 95% CI {rlo:+.3f},{rhi:+.3f}] (n={nC} summer days, {dd['yr'].nunique()} summers)")
+print("  read: no detectable within-summer heat->demand coupling in winter-peaking GB"
+      if rlo<=0<=rhi else "  read: detectable within-summer heat->demand coupling")
 # power/MDE
 def corr_mde(n): z=norm.ppf(0.975)+norm.ppf(0.8); return float(np.tanh(z/np.sqrt(n-3)))
 print(f"Phase2c MDE |r| @n=180: {corr_mde(180):.3f}; @n=360: {corr_mde(360):.3f}  (small-sample honesty)")""")
@@ -216,15 +225,27 @@ try:
     dev="cuda" if GPU else "cpu"
     pipe=BaseChronosPipeline.from_pretrained("amazon/chronos-bolt-small",device_map=dev,
             torch_dtype=torch.bfloat16 if GPU else torch.float32)
-    CTX=14; DRV=["cet_max","cet_mean"]; d=M.sort_values("date").reset_index(drop=True); drv=d[DRV].ffill().bfill().values
-    idx=[t for t in range(CTX,len(d)) if not np.isnan(drv[t-CTX:t]).any()]; Z=[]
-    for j in range(len(DRV)):
-        ctx=[torch.tensor(drv[t-CTX:t,j],dtype=torch.float32) for t in idx]; e=[]
+    # Context windows are the TRUE previous 14 calendar days of each driver, taken from the
+    # contiguous daily temperature record (which extends before each warm season). A window
+    # built in warm-season row space would wrap late September onto the following June for the
+    # first fortnight of every season, handing the encoder a corrupted context; the calendar
+    # windows below avoid that and give every modelling day a complete context, so the fair
+    # test runs on the identical row set and folds as the main analysis.
+    CTX=14; DRV=["cet_max","cet_mean"]
+    cal=p.set_index("date")[DRV].asfreq("D")   # contiguous daily calendar
+    dates=[dt for dt in M["date"]
+           if not cal.loc[dt-pd.Timedelta(days=CTX):dt-pd.Timedelta(days=1)].isna().any().any()
+           and len(cal.loc[dt-pd.Timedelta(days=CTX):dt-pd.Timedelta(days=1)])==CTX]
+    Z=[]
+    for j,dv in enumerate(DRV):
+        ctx=[torch.tensor(cal.loc[dt-pd.Timedelta(days=CTX):dt-pd.Timedelta(days=1),dv].values,
+                          dtype=torch.float32) for dt in dates]; e=[]
         for i in range(0,len(ctx),128): em,_=pipe.embed(ctx[i:i+128]); e.append(em.mean(dim=1).float().cpu().numpy())
         Z.append(np.concatenate(e,axis=0))
-    enc=pd.concat([d.loc[idx,["date"]].reset_index(drop=True),pd.DataFrame(np.concatenate(Z,axis=1)).add_prefix("z")],axis=1)
+    enc=pd.concat([pd.DataFrame({"date":dates}),pd.DataFrame(np.concatenate(Z,axis=1)).add_prefix("z")],axis=1)
     ZC=[c for c in enc.columns if c.startswith("z")]; ME=M.merge(enc,on="date",how="inner")
-    print("\nFOUNDATION-MODEL FAIR TEST (A=feat, B=emb, C=emb+feat, D=PCA-emb+feat):")
+    print(f"\nembedding rows {len(ME)} of {len(M)} model rows (calendar windows complete for all)")
+    print("FOUNDATION-MODEL FAIR TEST (A=feat, B=emb, C=emb+feat, D=PCA-emb+feat):")
     fair={}; ftrows=[]
     for L in (1,3,7):
         Af=cv_clf(ME,FEATS,"health_red",L); Bf=cv_clf(ME,ZC,"health_red",L)
@@ -242,12 +263,12 @@ md("## Phase 4 — SHAP shared-driver attribution (N2)")
 code(r"""import shap
 from sklearn.ensemble import GradientBoostingClassifier, GradientBoostingRegressor
 def grp(f): return "temp_heat" if any(k in f for k in("cet_","heat_","heatwave")) else ("season" if f in("sin_doy","cos_doy") else "other")
-Xh=M[FEATS].fillna(M[FEATS].median()); hm=GradientBoostingClassifier(max_depth=3,n_estimators=200,learning_rate=0.05).fit(Xh,M["health_red"])
+Xh=M[FEATS].fillna(M[FEATS].median()); hm=GradientBoostingClassifier(max_depth=3,n_estimators=200,learning_rate=0.05,random_state=SEED).fit(Xh,M["health_red"])
 svh=shap.TreeExplainer(hm).shap_values(Xh); svh=svh[-1] if isinstance(svh,list) else svh
 imp=np.abs(np.asarray(svh)).mean(0); s=pd.Series(imp,index=FEATS)
 share=100*s[[f for f in FEATS if grp(f)=="temp_heat"]].sum()/s.sum()
 dgd=M.dropna(subset=["nd_peak"]); Xg=dgd[FEATS].fillna(dgd[FEATS].median())
-gm=GradientBoostingRegressor(max_depth=3,n_estimators=200,learning_rate=0.05).fit(Xg,dgd["nd_peak"])
+gm=GradientBoostingRegressor(max_depth=3,n_estimators=200,learning_rate=0.05,random_state=SEED).fit(Xg,dgd["nd_peak"])
 svg=np.abs(np.asarray(shap.TreeExplainer(gm).shap_values(Xg))).mean(0); sg=pd.Series(svg,index=FEATS)
 share_g=100*sg[[f for f in FEATS if grp(f)=="temp_heat"]].sum()/sg.sum()
 print(f"N2 shared-driver: temperature/heat share of importance -> HEALTH {share:.0f}% | GRID {share_g:.0f}%")
@@ -596,8 +617,14 @@ try:
     # S1 tail
     xv=Su["excess"].dropna().values; uu=np.quantile(xv,0.9); ex=xv[xv>uu]-uu
     xi_sp=genpareto.fit(ex,floc=0)[0] if len(ex)>=15 else np.nan
-    # S2 heat->mortality + effect size
+    # S2 heat->mortality + effect size (+ pandemic-year sensitivity: the Serfling baseline is
+    # fitted excluding 2020-2022, but those summers still sit in the correlation sample, so we
+    # also report r with them removed)
     r_hm=pearsonr(Su["tmax"],Su["excess"]); rho_hm=spearmanr(Su["tmax"],Su["excess"])[0]
+    yrs_su=Su["monday"].dt.year
+    Sux=Su[~yrs_su.isin([2020,2021,2022])]
+    r_hx=pearsonr(Sux["tmax"],Sux["excess"])
+    print(f"  S2 sensitivity: excluding pandemic summers 2020-22, r={r_hx[0]:+.2f} (p={r_hx[1]:.1e}, n={len(Sux)})")
     hot=Su["tmax"].quantile(0.9); exc_hot=Su[Su["tmax"]>=hot]["excess"].mean(); exc_rest=Su[Su["tmax"]<hot]["excess"].mean()
     # S3 independence
     gg=Su.dropna(subset=["excess","demand_peak"]); tau_sp=kendalltau(gg["excess"],gg["demand_peak"])[0]
@@ -614,7 +641,9 @@ try:
     Ms=Mx[Mx["summer"]].dropna(subset=["tmax_lag1"]).reset_index(drop=True)
     FE=["tmax_lag1","tmax_lag2","app_lag1","rh_lag1","heat_cum2","sin","cos"]; HH=["tmax_lag1"]; DRY=["tmax_lag1","tmax_lag2","heat_cum2","sin","cos"]
     def sp_sup(df,cols,tgt,lead):
-        d=df[cols+[tgt]].copy(); d[tgt]=df[tgt].shift(-lead); return d.dropna().reset_index(drop=True)
+        d=df[cols+[tgt]].copy(); d[tgt]=df[tgt].shift(-lead)
+        keep=(df["monday"].shift(-lead)-df["monday"]).dt.days==7*lead  # contiguous weeks (no cross-summer wrap)
+        return d[keep].dropna().reset_index(drop=True)
     def sp_oof(df,cols,tgt,lead):
         d=sp_sup(df,cols,tgt,lead); Y=[];P=[]
         for a,b in TimeSeriesSplit(5,gap=2).split(d):
@@ -760,6 +789,10 @@ try:
     nsig = int(((MC.r>0) & (MC.p<0.05)).sum()); nheavy = int((MC.gpd_xi>0).sum())
     print(""); print(f"Heat drives summer mortality in {nsig}/{len(MC)} countries; heavy-tailed (GPD xi>0) in {nheavy}/{len(MC)}.")
     print("median r = %+.3f | median GPD xi = %+.2f" % (MC.r.median(), MC.gpd_xi.median()))
+    # Benjamini-Hochberg control across the 14 tests (backs the multiplicity statement in the paper)
+    srt = MC.sort_values("p").reset_index(drop=True)
+    bh_pass = [row.country for k,row in srt.iterrows() if row.p <= 0.05*(k+1)/len(srt) and row.r>0]
+    print(f"Benjamini-Hochberg (q=0.05): {len(bh_pass)}/{len(MC)} correlations survive FDR control")
     # figure
     MCs = MC.sort_values("r"); yv = np.arange(len(MCs))
     cols = ["#009E73" if pp<0.05 else "#7F7F7F" for pp in MCs.p]
@@ -811,18 +844,23 @@ try:
     savecsv(pd.DataFrame([{"quantile":q,"chi_upper":round(chi_u(d0['ed_excess'].values,d0['gs'].values,q),3)} for q in (0.80,0.85,0.90,0.95)]
                          +[{"quantile":"kendall_tau","chi_upper":round(tau,3)}]),"phase_tail_dependence.csv")
     print(f"tail dependence: tau={tau:+.3f}  chi@0.90={chi_u(d0['ed_excess'].values,d0['gs'].values,0.90):.3f}")
-    # (2) calibration slope/intercept
+    # (2) calibration slope/intercept — on the DEPLOYED (sigmoid-calibrated) alert's pooled
+    # out-of-fold predictions, the same prediction set scored by ECE and net benefit in Phase 5,
+    # so every calibration and decision metric in the paper describes one object.
     def logit(p): p=np.clip(p,1e-6,1-1e-6); return np.log(p/(1-p))
     cr=[]
     for L in (1,3,7):
-        Y,P,_=poof(M,FEATS,"health_red",L)
+        Y,P=oof(M,FEATS,"health_red",L)
         lr=LogisticRegression(max_iter=2000,C=1e6).fit(logit(P).reshape(-1,1),Y)
-        cr.append(dict(lead=L,cal_slope=round(float(lr.coef_[0,0]),3),cal_intercept=round(float(lr.intercept_[0]),3),n=len(Y),pos=int(Y.sum())))
+        cr.append(dict(lead=L,cal_slope=round(float(lr.coef_[0,0]),3),cal_intercept=round(float(lr.intercept_[0]),3),
+                       ece=round(float(ece(Y,P)),3),n=len(Y),pos=int(Y.sum())))
     savecsv(pd.DataFrame(cr),"phase5b_calibration.csv"); print("calibration:",cr)
     # (3) grid skill vs persistence
     gr=[]
     for L in (1,3,7):
-        dd=M.dropna(subset=["nd_peak"]).copy(); dd["fut"]=dd["nd_peak"].shift(-L); dd=dd.dropna(subset=["fut"])
+        dd=M.dropna(subset=["nd_peak"]).copy(); dd["fut"]=dd["nd_peak"].shift(-L)
+        keep=(dd["date"].shift(-L)-dd["date"]).dt.days==L  # calendar-contiguous target (no cross-season wrap)
+        dd=dd[keep].dropna(subset=["fut"])
         Yt=[];Pm=[];Pp=[]
         for a_i,b_i in TimeSeriesSplit(5,gap=7).split(dd):
             a,b=dd.iloc[a_i],dd.iloc[b_i]
@@ -846,6 +884,7 @@ try:
         for L in (1,3,7): row[f"AUPRC_L{L}"]=apc(*poof(M,FEATS,"_r",L)[:2],600)[0]
         sr.append(row)
     savecsv(pd.DataFrame(sr),"phase_threshold_sensitivity.csv")
+    M.drop(columns=["_r"],inplace=True,errors="ignore")   # scratch label, not a feature
     groups={"temp_lags":[f for f in FEATS if f.startswith("cet_max_lag")],
             "temp+cum":[f for f in FEATS if f.startswith("cet_max_lag")]+["heat_cum3","heat_cum7"],
             "temp+cum+season":[f for f in FEATS if f.startswith("cet_max_lag")]+["heat_cum3","heat_cum7","sin_doy","cos_doy"],"full":FEATS}
@@ -865,27 +904,33 @@ try:
     # (8) DLNM-style benchmark
     def nsb(x,kn):
         x=np.asarray(x,float); return np.column_stack([x]+[np.clip(x-k,0,None) for k in kn])
-    kn=[M["cet_max"].quantile(q) for q in (0.5,0.75,0.9)]; lags=list(range(8))
-    Mx=M.copy()
-    for L in lags: Mx[f"tl{L}"]=Mx["cet_max"].shift(L)  # note: uses within-M ordering
-    Mx=Mx.dropna(subset=[f"tl{L}" for L in lags]).reset_index(drop=True)
-    cb=np.hstack([nsb(Mx[f"tl{L}"],kn) for L in lags]); cc=[f"cb{i}" for i in range(cb.shape[1])]
-    Mcb=pd.concat([Mx[["date","health_red"]].reset_index(drop=True),pd.DataFrame(cb,columns=cc)],axis=1)
+    kn=[p["cet_max"].quantile(q) for q in (0.5,0.75,0.9)]; lags=list(range(8))
+    # build the DLNM cross-basis lags on the CONTIGUOUS daily calendar (p), then restrict to
+    # warm season — so temperature lags never reach across the off-season, matching the main features.
+    pf=p.copy()
+    for L in lags: pf[f"tl{L}"]=pf["cet_max"].shift(L)
+    pf=pf[pf["date"].dt.month.isin(WARM)].dropna(subset=[f"tl{L}" for L in lags]).reset_index(drop=True)
+    pf["ed_excess"]=pf["ed_heat_count"]-pf["ed_heat_baseline"]; pf=pf.dropna(subset=["ed_excess"]).reset_index(drop=True)
+    pf["health_red"]=(pf["ed_excess"]>=thr).astype(int)
+    cb=np.hstack([nsb(pf[f"tl{L}"],kn) for L in lags]); cc=[f"cb{i}" for i in range(cb.shape[1])]
+    Mcb=pd.concat([pf[["date","health_red"]].reset_index(drop=True),pd.DataFrame(cb,columns=cc)],axis=1)
     dl=[]
     for L in (1,3,7):
         dl.append(dict(lead=L,AUPRC_our_model=apc(*poof(M,FEATS,"health_red",L)[:2],600)[0],AUPRC_DLNM_style=apc(*poof(Mcb,cc,"health_red",L)[:2],600)[0]))
     savecsv(pd.DataFrame(dl),"phase_dlnm_benchmark.csv"); print("DLNM benchmark:",dl)
-    # (9) block bootstrap net benefit L7
+    # (9) block bootstrap net benefit L7 — on the same calibrated out-of-fold predictions as the
+    # primary endpoint, so the moving-block interval is a robustness check of THAT estimate, not
+    # of a different (uncalibrated) model.
     def nb(y,p,pt): pr=p>=pt; return (pr&(y==1)).sum()/len(y)-(pr&(y==0)).sum()/len(y)*(pt/(1-pt))
     hha=[c for c in FEATS if c.startswith("cet_max")] or ["heat_cum3"]
-    YF,PF,_=poof(M,FEATS,"health_red",7); YH,PH,_=poof(M,hha,"health_red",7); base=YF.mean(); pt=min(max(float(base),0.06),0.35)
+    YF,PF=oof(M,FEATS,"health_red",7); YH,PH=oof(M,hha,"health_red",7); base=YF.mean(); pt=min(max(float(base),0.06),0.35)
     rng=np.random.default_rng(SEED); n=len(YF); bl=14; iid=[];blk=[]
     for _ in range(3000):
         i=rng.integers(0,n,n); iid.append(nb(YF[i],PF[i],pt)-nb(YH[i],PH[i],pt))
         st=rng.integers(0,n,int(np.ceil(n/bl))); idx=np.concatenate([np.arange(s,s+bl)%n for s in st])[:n]
         blk.append(nb(YF[idx],PF[idx],pt)-nb(YH[idx],PH[idx],pt))
-    savecsv(pd.DataFrame([{"method":"iid","dNB":round(np.mean(iid),4),"lo":round(np.percentile(iid,2.5),4),"hi":round(np.percentile(iid,97.5),4)},
-                          {"method":"block14d","dNB":round(np.mean(blk),4),"lo":round(np.percentile(blk,2.5),4),"hi":round(np.percentile(blk,97.5),4)}]),"phase5c_blockboot.csv")
+    savecsv(pd.DataFrame([{"method":"iid_bootstrap","dNB":round(np.mean(iid),4),"lo":round(np.percentile(iid,2.5),4),"hi":round(np.percentile(iid,97.5),4)},
+                          {"method":"block_bootstrap_14d","dNB":round(np.mean(blk),4),"lo":round(np.percentile(blk,2.5),4),"hi":round(np.percentile(blk,97.5),4)}]),"phase5c_blockboot.csv")
     print(f"block bootstrap dNB L7: iid[{np.percentile(iid,2.5):+.3f},{np.percentile(iid,97.5):+.3f}] block[{np.percentile(blk,2.5):+.3f},{np.percentile(blk,97.5):+.3f}]")
     print("Phase 11 robustness analyses complete.")
 except Exception as e:
@@ -1070,7 +1115,7 @@ try:
     ax.bar(x-0.5*w,ft["B_emb"].values,w,color=BLUE,label="B: embedding")
     ax.bar(x+0.5*w,ft["C_emb_feat"].values,w,color=PURPLE,label="C: embedding + features")
     ax.bar(x+1.5*w,D,w,color=GREEN,label="D: PCA-embedding + features",yerr=[D-Dlo,Dhi-D],capsize=3,ecolor=GREY)
-    ax.axhline(0.11,color=GREY,ls=":",lw=1.1); ax.text(len(leads)-0.5,0.12,"base rate ~ 0.11",ha="right",fontsize=8,color=GREY)
+    ax.axhline(0.10,color=GREY,ls=":",lw=1.1); ax.text(len(leads)-0.5,0.11,"base rate ~ 0.10",ha="right",fontsize=8,color=GREY)
     ax.set_xticks(x); ax.set_xticklabels([f"{l}-day lead" for l in leads]); ax.set_ylabel("AUPRC (pooled out-of-fold)"); ax.set_ylim(0,0.85)
     ax.set_title("Foundation-model fair test: the embedding never clears features-alone"); ax.legend(fontsize=8.4,loc="upper right")
     _save(fig,"fig_fairtest_auprc.png")

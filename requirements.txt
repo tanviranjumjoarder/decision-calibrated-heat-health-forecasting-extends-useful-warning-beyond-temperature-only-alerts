@@ -1,0 +1,17 @@
+# F4 — decision-calibrated heat-health forecasting
+# Environment behind the committed results (results/*.csv, results/*.png).
+# Python 3.13.1. The notebook also runs on newer versions; these pins record
+# the exact configuration used for the published numbers.
+numpy==2.2.2
+pandas==3.0.3
+scikit-learn==1.6.1
+scipy==1.15.1
+matplotlib==3.11.0
+shap==0.52.0
+requests==2.32.3
+openpyxl==3.1.5
+# optional: foundation-model fair test (CPU suffices; GPU faster)
+torch==2.6.0
+chronos-forecasting==2.3.1
+# optional: manuscript build
+python-docx==1.2.0
