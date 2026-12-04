@@ -36,11 +36,10 @@ for L in LEADS:
     ya, pa, _, da = prospective_oof(ME, FEATS, L, hist=M)
     yh, ph, _, dh = prospective_oof(ME, FEATS + HUM, L, hist=M)
     assert (da == dh).all()
-    d_ap = ap(yh, ph) - ap(ya, pa)
-    lo, hi = boot_stat(lambda i: ap(yh[i], ph[i]) - ap(ya[i], pa[i]), len(ya), B=2000)
-    blo, bhi = boot_stat(lambda i: ap(yh[i], ph[i]) - ap(ya[i], pa[i]), len(ya), B=2000, block=14)
+    r_ap = paired_metric(yh, ph, dh, ya, pa, da, ap)
+    d_ap, lo, hi, blo, bhi = r_ap["diff"], r_ap["lo"], r_ap["hi"], r_ap["blk_lo"], r_ap["blk_hi"]
     r = paired_dnb(yh, ph, dh, ya, pa, da)
     rows.append(dict(lead=L, AUPRC_drybulb=round(ap(ya, pa), 3), AUPRC_plus_humidity=round(ap(yh, ph), 3),
                      dAUPRC=round(d_ap, 3), lo=round(lo, 3), hi=round(hi, 3), blk_lo=round(blo, 3), blk_hi=round(bhi, 3),
-                     dNB_humidity_minus_drybulb=r["dNB"], dNB_lo=r["lo"], dNB_hi=r["hi"]))
+                     dNB_humidity_minus_drybulb=r["dNB"], dNB_lo=r["lo"], dNB_hi=r["hi"], dNB_blk_lo=r["blk_lo"], dNB_blk_hi=r["blk_hi"]))
 out = pd.DataFrame(rows); save(out, "R7_humidity_incremental.csv"); print(out.to_string())

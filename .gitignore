@@ -28,3 +28,7 @@ results/*.zip
 results/*Trustworthy*
 _backup_stage8/
 _backup_stage9/
+
+# macOS
+.DS_Store
+manuscript/out/
