@@ -21,6 +21,7 @@ Run: python revision/r3_mechanism.py
 import numpy as np, pandas as pd
 from common import *
 from forecasts import forecast_features, forecast_skill
+from models import Tuned, C_GRID, GAM_COLS, add_crossbasis, gam_est
 
 Pp = P.copy()
 yr = Pp["date"].dt.year
@@ -31,16 +32,18 @@ for L in LEADS:
     Pp[f"or_tmax_{L}"] = Pp["cet_max"].shift(-L)
     Pp[f"or_cum3_{L}"] = Pp["heat_deg"].rolling(3, min_periods=1).sum().shift(-L)
 FC = forecast_features(P)
+P2, CB = add_crossbasis(P)
 MX = M.merge(Pp[["date", "heat_season_todate"] + [c for c in Pp.columns if c.startswith("or_")]], on="date", how="left") \
-      .merge(FC, on="date", how="left")
+      .merge(FC, on="date", how="left").merge(P2[["date"] + CB], on="date", how="left")
 save(forecast_skill(P, FC).assign(map_a=FC.attrs["map"]["a"], map_b=FC.attrs["map"]["b"], map_n=FC.attrs["map"]["n"]), "R3_forecast_skill.csv")
 
 NOSEASON = [c for c in FEATS if c not in SEASON]
 rows, drows = [], []
 
 
-def run(name, feats, L, df=MX, keep=True):
-    y, p_, f_, d_ = prospective_oof(df, feats, L, hist=M)
+def run(name, feats, L, df=MX, keep=True, make_est=None):
+    kw = dict(make_est=make_est, tag=name) if make_est else {}
+    y, p_, f_, d_ = prospective_oof(df, feats, L, hist=M, **kw)
     if keep:
         s = summarise(y, p_, d_); s.update(model=name, lead=L); rows.append(s)
     return y, p_, d_
@@ -61,6 +64,10 @@ for L in LEADS:
     AF = run("Archived forecast: proposed + forecast", FEATS + fcf, L)
     TF = run("Archived forecast: lagged Tmax + forecast", TMAX_LAGS + fcf, L)
     SF = run("Archived forecast: seasonality + forecast", SEASON + fcf, L)
+    GF = run("Archived forecast: GAM-style + forecast", GAM_COLS + SEASON + fcf, L,
+             make_est=lambda: Tuned(gam_est(extra=fcf), C_GRID, "gam_C_fc"))
+    DF = run("Archived forecast: DLNM-style + forecast", CB + fcf, L,
+             make_est=lambda: Tuned(base_logistic(), C_GRID, "dlnm_C_fc"))
     orc = [f"or_tmax_{L}", f"or_cum3_{L}"]
     AO = run("ORACLE perfect prognosis: proposed + observed target-day temperature", FEATS + orc, L)
     contrast(L, C, A, "acclimatisation proxy", "proposed")
@@ -68,6 +75,9 @@ for L in LEADS:
     contrast(L, AF, TF, "proposed + archived forecast", "lagged Tmax + archived forecast")
     contrast(L, TF, T, "lagged Tmax + archived forecast", "lagged Tmax")
     contrast(L, SF, S, "seasonality + archived forecast", "seasonality only")
+    contrast(L, AF, SF, "proposed + archived forecast", "seasonality + archived forecast")
+    contrast(L, AF, GF, "proposed + archived forecast", "GAM-style + archived forecast")
+    contrast(L, AF, DF, "proposed + archived forecast", "DLNM-style + archived forecast")
     contrast(L, AO, A, "ORACLE perfect prognosis", "proposed")
     # synthetic trajectories
     base_dates = MX["date"]

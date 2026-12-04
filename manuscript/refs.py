@@ -67,7 +67,7 @@ REFS = {
     "gneiting2007": "Gneiting T, Raftery AE. Strictly proper scoring rules, prediction, and estimation. J Am Stat Assoc. 2007;102(477):359-78. doi:10.1198/016214506000001437",
     "kunsch1989": "Künsch HR. The jackknife and the bootstrap for general stationary observations. Ann Stat. 1989;17(3):1217-41. doi:10.1214/aos/1176347265",
     "riley2020": "Riley RD, Ensor J, Snell KIE, Harrell FE Jr, Martin GP, Reitsma JB, et al. Calculating the sample size required for developing a clinical prediction model. BMJ. 2020;368:m441. doi:10.1136/bmj.m441",  # PMID 32188600
-    "zippenfeld2023": "Zippenfeld P. Open-Meteo.com Weather API [software]. Zenodo; 2023. doi:10.5281/zenodo.7970649",
+    "zippenfeld2023": "Zippenfenig P. Open-Meteo.com Weather API [software]. Zenodo; 2024. doi:10.5281/zenodo.7970649",
     "chronosbolt2024": "Amazon Science. chronos-forecasting: Chronos and Chronos-Bolt pretrained time-series forecasting models, version 2.3.2 [software]. Model weights amazon/chronos-bolt-tiny, -mini, -small and -base from the Hugging Face Hub (revisions recorded in results_revision/R4_model_revisions.csv). https://github.com/amazon-science/chronos-forecasting",
     "wilks2019": "Wilks DS. Statistical methods in the atmospheric sciences. 4th ed. Amsterdam: Elsevier; 2019.",
     "collins2024": "Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378",

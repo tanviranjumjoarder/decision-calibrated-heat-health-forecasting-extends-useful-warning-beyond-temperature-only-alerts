@@ -47,7 +47,7 @@ SAMPLES = {"all": "all test summers 2017-2025",
            "excl_test_train": "excluding 2020-22 test summers and pandemic-era training outcomes"}
 
 
-def es_oof(feats, L, sample="excl_test"):
+def es_oof(feats, L, sample="excl_test", delay_wk=1):
     Y, Pp, D, meta = [], [], [], []
     d = sp.copy(); d["y_date"] = d["monday"].shift(-L)
     tgt_summer = pd.Series(summer).shift(-L, fill_value=False).values
@@ -58,19 +58,20 @@ def es_oof(feats, L, sample="excl_test"):
         test = keep & (d["monday"].dt.year == s).values
         if test.sum() == 0: continue
         origin = d.loc[test, "monday"].min()
-        fitm = (d["monday"] < origin).values & ~covid
+        cut = origin - pd.Timedelta(weeks=delay_wk - 1)   # deaths published delay_wk weeks after the week ends
+        fitm = (d["monday"] < cut).values & ~covid
         beta = np.linalg.lstsq(XB[fitm], sp["deaths"].values[fitm], rcond=None)[0]
         exc = sp["deaths"].values - XB @ beta
         d["y_val"] = pd.Series(exc).shift(-L).values
-        thr = np.quantile(exc[(d["monday"] < origin).values & summer & ~covid], 0.90)
-        tr = keep & (d["y_date"] < origin).values & ~np.isnan(d["y_val"].values)
+        thr = np.quantile(exc[(d["monday"] < cut).values & summer & ~covid], 0.90)
+        tr = keep & (d["y_date"] < cut).values & ~np.isnan(d["y_val"].values)
         if sample == "excl_test_train": tr = tr & ~tgt_covid
         A, B = d[tr], d[test & ~np.isnan(d["y_val"].values)]
         ya = (A["y_val"] >= thr).astype(int).values; yb = (B["y_val"] >= thr).astype(int).values
         meta.append(dict(test_summer=s, origin_week_start=origin.date(), issue_date=(origin + pd.Timedelta(days=6)).date(),
                          first_target_week_start=B["y_date"].min().date(), last_target_week_end=(B["y_date"].max()+pd.Timedelta(days=6)).date(),
                          n_train=len(A), train_pos=int(ya.sum()), train_pandemic_targets=int(tgt_covid[tr].sum()),
-                         n_test=len(B), test_pos=int(yb.sum()), thr=round(float(thr), 0)))
+                         n_test=len(B), test_pos=int(yb.sum()), thr=round(float(thr), 0), delay_wk=delay_wk))
         if ya.sum() < 2: continue
         Xa, Xb = A[feats].copy(), B[feats].copy()
         Xa.index = pd.DatetimeIndex(A["monday"].values); Xb.index = pd.DatetimeIndex(B["monday"].values)
@@ -139,3 +140,16 @@ for sk in ("all", "excl_test"):
                 pr.append(dict(sample=SAMPLES[sk], lead_weeks=L, comparator=nm, pt=pt, base=round(yA.mean(), 3),
                                **{k: r[k] for k in ("dNB", "lo", "hi", "blk_lo", "blk_hi")}))
 save(pd.DataFrame(pr), "R6_spain_threshold_range.csv")
+
+# publication-delay sensitivity: deaths assumed published 1-4 weeks after the week ends
+dl = []
+for dw in (1, 2, 3, 4):
+    for L in (1, 2):
+        yA, pA, dA, mA = es_oof(SETS_ES["Proposed (temperature + calendar)"], L, "excl_test", delay_wk=dw)
+        for nm in ("Temp-only: weekly Tmax", "Seasonality only"):
+            yB, pB, dB, _ = es_oof(SETS_ES[nm], L, "excl_test", delay_wk=dw)
+            r = paired_dnb(yA, pA, dA, yB, pB, dB, **ES)
+            dl.append(dict(delay_weeks=dw, lead_weeks=L, comparator=f"[Proposed] minus [{nm}]", n=r["n"], events=r["events"],
+                           red_week_rate=round(float(yA.mean()), 3), mean_thr=round(float(mA.thr.mean()), 0),
+                           **{k: r[k] for k in ("dNB", "blk_lo", "blk_hi")}))
+save(pd.DataFrame(dl), "R6_spain_delay_sensitivity.csv"); print(pd.DataFrame(dl).to_string(index=False))

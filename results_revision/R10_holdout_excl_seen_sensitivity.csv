@@ -1,0 +1,13 @@
+n,events,dNB,lo,hi,blk_lo,blk_hi,TP_A,FP_A,TP_B,FP_B,lead,comparator,excluded_targets,reading
+78,11,0.0114,0.0043,0.0199,0.0057,0.0214,9,25,9,33,1,Temp-only: lagged Tmax,2026-09-16 to 2026-09-27,supported
+78,11,0.0442,0.0057,0.0912,0.0028,0.1097,9,25,6,29,1,Seasonality only (sin/cos day-of-year),2026-09-16 to 2026-09-27,supported
+78,11,0.0342,-0.01,0.067,0.0014,0.0783,9,25,11,67,1,Alert every day,2026-09-16 to 2026-09-27,supported
+78,11,0.0057,0.0014,0.0114,0.0014,0.0142,10,26,10,30,1,[Proposed + archived forecast] minus [Temp-only + archived forecast],2026-09-16 to 2026-09-27,supported
+76,11,0.0073,-0.0541,0.057,-0.0483,0.0643,6,18,10,59,3,Temp-only: lagged Tmax,2026-09-16 to 2026-09-27,inconclusive
+76,11,0.0146,-0.0219,0.0527,-0.0088,0.0409,6,18,6,28,3,Seasonality only (sin/cos day-of-year),2026-09-16 to 2026-09-27,inconclusive
+76,11,0.0029,-0.0614,0.0599,-0.076,0.0716,6,18,11,65,3,Alert every day,2026-09-16 to 2026-09-27,inconclusive
+76,11,0.0088,0.0015,0.0175,0.0044,0.019,10,28,10,34,3,[Proposed + archived forecast] minus [Temp-only + archived forecast],2026-09-16 to 2026-09-27,supported
+72,11,0.0679,0.0046,0.1358,-0.0448,0.1219,8,24,2,14,7,Temp-only: lagged Tmax,2026-09-16 to 2026-09-27,inconclusive
+72,11,0.0324,-0.0231,0.0864,-0.0139,0.1112,8,24,6,27,7,Seasonality only (sin/cos day-of-year),2026-09-16 to 2026-09-27,inconclusive
+72,11,0.0154,-0.0432,0.0586,-0.0216,0.071,8,24,11,61,7,Alert every day,2026-09-16 to 2026-09-27,inconclusive
+72,11,0.0031,-0.0046,0.0123,-0.0031,0.0108,9,33,9,35,7,[Proposed + archived forecast] minus [Temp-only + archived forecast],2026-09-16 to 2026-09-27,inconclusive

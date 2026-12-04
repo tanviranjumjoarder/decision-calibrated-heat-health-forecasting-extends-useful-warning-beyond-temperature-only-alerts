@@ -79,7 +79,7 @@ box(ax, 20, 38, 150, 18, "Shared retrospective temporal protocol (both case stud
     "published before each forecast origin (7-day delay); p$_t$ = 0.10 fixed in this revision",
     "#F2F2F2", tc="black", fs=7.2, ec=GREY)
 arr(ax, (46, 62), (70, 56.5)); arr(ax, (144, 62), (120, 56.5))
-cards = [("Discrimination\nAUPRC,\nblock bootstrap", BLUE), ("Calibration\nslope, intercept,\nreliability", SKY),
+cards = [("Discrimination\naverage precision,\nblock bootstrap", BLUE), ("Calibration\nslope, intercept,\nreliability", SKY),
          ("Decision value\nnet benefit vs\nmodels, rules", GREEN), ("Forecasts\narchived NWP\nand oracle", ORANGE),
          ("Hold-out\nJul-Sep 2026,\nfrozen models", BLACK), ("Frozen encoder\nChronos-Bolt,\npaired tests", PURPLE),
          ("Health-grid\ndependence,\njoint alerts", GREY)]
@@ -99,7 +99,7 @@ gb = [("Merged daily GB panel: 92,977 days (1772-2026)", "#DCEBF5", "black"),
       ("Warm season (Jun-Sep) with complete features\n2024: 83 d (from 10 Jul) | 2025: 122 d | 2026: 28 d (June)", "#DCEBF5", "black"),
       ("GB modelling set: 233 days\n(24 red days if one full-sample threshold were used)", BLUE, "white"),
       ("Pooled test days: 190 / 185 / 175 at leads 1 / 3 / 7\n23 / 24 / 24 red days (origin-specific thresholds)", BLUE, "white"),
-      ("Untouched hold-out, frozen models: 29 Jun - 27 Sep 2026\n90 / 88 / 84 origins, 11 red days at each lead", BLACK, "white")]
+      ("2026 hold-out, frozen models: 29 Jun - 27 Sep 2026\n90 / 88 / 84 origins, 11 red days at each lead", BLACK, "white")]
 es = [("Eurostat weekly deaths, Spain: 590 weeks (2015-2026)", "#F9E1D3", "black"),
       ("Serfling baseline refitted at each origin;\n2020-2022 weeks excluded from every baseline fit", "#F9E1D3", "black"),
       ("Summer weeks (Jun-Sep): 192 weeks\nERA5 population-weighted heat; REE demand", "#F9E1D3", "black"),
@@ -172,7 +172,7 @@ for j, L in enumerate((1, 3, 7)):
         ax.errorbar(x, r["AUPRC"], yerr=[[r["AUPRC"]-r["AUPRC_lo"]], [r["AUPRC_hi"]-r["AUPRC"]]], fmt="o", ms=3.2,
                     color=COL[mname], elinewidth=0.8, capsize=0, mfc=COL[mname] if k else "white", mew=1.0)
 ax.set_xticks([0, 1, 2]); ax.set_xticklabels(["1 day", "3 days", "7 days"]); ax.set_xlabel("Forecast lead")
-ax.set_ylabel("AUPRC (pooled out-of-fold, 95% CI)"); ax.set_ylim(0, 1); ax.set_title("Discrimination", loc="left")
+ax.set_ylabel("Average precision (pooled out-of-fold, 95% CI)"); ax.set_ylim(0, 1); ax.set_title("Discrimination", loc="left")
 h = [plt.Line2D([], [], marker="o", ls="", color=COL[m], mfc="white" if i == 0 else COL[m], ms=4, label=LAB[m]) for i, m in enumerate(models)]
 ax.legend(handles=h, loc="upper left", bbox_to_anchor=(-0.15, -0.2), fontsize=7, handletextpad=0.2, ncol=3)
 ax = fig.add_subplot(gs[1]); panel(ax, "b", x=-0.95)
@@ -289,19 +289,22 @@ ax = fig.add_subplot(gs[1, 0]); panel(ax, "b", x=-0.12)
 show = [("Temp-only: lagged Tmax", "Lagged Tmax", VERM, "o", False), ("Seasonality only", "Seasonality only", GREEN, "^", False),
         ("Proposed (temperature + calendar)", "Proposed", BLUE, "o", False),
         ("Archived forecast: lagged Tmax + forecast", "Lagged Tmax + archived forecast", VERM, "s", True),
+        ("Archived forecast: seasonality + forecast", "Seasonality + archived forecast", GREEN, "^", True),
         ("Archived forecast: proposed + forecast", "Proposed + archived forecast", BLUE, "s", True),
         ("ORACLE perfect prognosis: proposed + observed target-day temperature", "Oracle: observed target-day Tmax", BLACK, "D", True)]
 for k, (m, lab, c, mk, hollow) in enumerate(show):
-    s = r3[r3.model == m].sort_values("lead"); xx = np.array([0, 1, 2]) + (k-2.5)*0.09
+    s = r3[r3.model == m].sort_values("lead"); xx = np.array([0, 1, 2]) + (k-3)*0.08
     ax.errorbar(xx, s.AUPRC, yerr=[s.AUPRC-s.AUPRC_lo, s.AUPRC_hi-s.AUPRC], fmt=mk, color=c, ms=3.6, lw=0.9,
                 elinewidth=0.8, label=lab, mfc="white" if hollow else c)
 ax.set_xticks([0, 1, 2]); ax.set_xticklabels(["1 day", "3 days", "7 days"]); ax.set_ylim(0, 1.0)
-ax.set_ylabel("AUPRC (95% CI)"); ax.set_xlabel("Forecast lead"); ax.set_title("Discrimination with and without forecasts", loc="left")
+ax.set_ylabel("Average precision (95% CI)"); ax.set_xlabel("Forecast lead"); ax.set_title("With and without forecasts", loc="left")
 ax.legend(loc="upper center", fontsize=7, bbox_to_anchor=(0.5, -0.25), ncol=2)
 ax = fig.add_subplot(gs[1, 1]); panel(ax, "c", x=-0.95)
 sel = [("[lagged Tmax + archived forecast] minus [lagged Tmax]", "Forecast added to lagged Tmax"),
        ("[proposed + archived forecast] minus [proposed]", "Forecast added to proposed"),
-       ("[proposed + archived forecast] minus [lagged Tmax + archived forecast]", "Calendar added to forecast alert"),
+       ("[proposed + archived forecast] minus [lagged Tmax + archived forecast]", "Proposed vs lagged Tmax, both with forecast"),
+       ("[proposed + archived forecast] minus [seasonality + archived forecast]", "Proposed vs seasonality, both with forecast"),
+       ("[proposed + archived forecast] minus [GAM-style + archived forecast]", "Proposed vs GAM-style, both with forecast"),
        ("[ORACLE perfect prognosis] minus [proposed]", "Oracle target-day Tmax added"),
        ("[acclimatisation proxy] minus [proposed]", "Acclim. proxy instead of calendar")]
 c7 = c3[c3.lead == 7].set_index("contrast")
@@ -325,7 +328,7 @@ for j, L in enumerate((1, 3, 7)):
         col = ORANGE if s.strategy == "FC" else PURPLE
         ax.plot([s.dAUPRC_blk_lo, s.dAUPRC_blk_hi], [y, y], color=col, lw=1.6, solid_capstyle="butt"); ax.plot(s.dAUPRC_vs_A, y, "o", color="white", mec=col, ms=3.4)
     ax.axvline(0, color=BLUE, lw=1)
-    ax.set_title(f"{L}-day lead", loc="left"); ax.set_xlim(-0.55, 0.55); ax.set_xlabel("ΔAUPRC vs engineered features\n(paired, block 95% CI)")
+    ax.set_title(f"{L}-day lead", loc="left"); ax.set_xlim(-0.55, 0.55); ax.set_xlabel("ΔAP vs engineered features\n(paired, block 95% CI)")
 axs[0].set_yticks(range(len(cfgs), 0, -1)); axs[0].set_yticklabels([c.replace(" (as submitted)", "*").replace(", context ends t-1", ", ends t-1") for c in cfgs], fontsize=7)
 axs[2].legend(handles=[plt.Line2D([], [], color=PURPLE, lw=1.6, marker="o", mfc="white", label="features + PCA of frozen embedding"),
                        plt.Line2D([], [], color=ORANGE, lw=1.6, marker="o", mfc="white", label="features + zero-shot Tmax forecast")],
@@ -388,7 +391,7 @@ for k, (m, c) in enumerate(ms):
     ax.errorbar(xx, s.AUPRC, yerr=[s.AUPRC-s.AUPRC_lo, s.AUPRC_hi-s.AUPRC], fmt="o", color=c, ms=3.3, elinewidth=0.8,
                 label=m.replace("Temp-only: ", "").replace("ORACLE perfect prognosis (proposed + observed target-week Tmax)", "oracle target-week Tmax").replace(" (temperature + calendar)", ""))
 ax.axhline(sel.base.iloc[0], color=BLACK, lw=0.5, ls="--"); ax.set_xticks([0, 1]); ax.set_xticklabels(["1 week", "2 weeks"])
-ax.set_ylim(0, 1); ax.set_ylabel("AUPRC (95% CI)"); ax.set_title("Discrimination (excl. 2020-22)", loc="left"); ax.legend(fontsize=7, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2)
+ax.set_ylim(0, 1); ax.set_ylabel("Average precision (95% CI)"); ax.set_title("Discrimination (excl. 2020-22)", loc="left"); ax.legend(fontsize=7, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2)
 ax = axs[2]; panel(ax, "c", x=-0.25)
 for comp, c, mk in (("Temp-only: weekly Tmax", VERM, "o"), ("Seasonality only", GREEN, "^")):
     s = tr6[(tr6["sample"] == "excluding 2020-22 test summers") & (tr6.lead_weeks == 1) & (tr6.comparator == comp)]
@@ -457,7 +460,7 @@ ax = axs[0]; panel(ax, "a", x=-0.3)
 ax.errorbar([0, 1, 2], hum.dAUPRC, yerr=[hum.dAUPRC-hum.lo, hum.hi-hum.dAUPRC], fmt="o", color=BLUE, ms=3.5, elinewidth=1.6, capsize=0)  # iid
 ax.errorbar([0, 1, 2], hum.dAUPRC, yerr=[hum.dAUPRC-hum.blk_lo, hum.blk_hi-hum.dAUPRC], fmt="none", ecolor=BLUE, elinewidth=0.6, alpha=.6)
 ax.axhline(0, color=BLACK, lw=0.6); ax.set_xticks([0, 1, 2]); ax.set_xticklabels(["1 d", "3 d", "7 d"]); ax.set_xlim(-0.5, 2.5)
-ax.set_ylabel("ΔAUPRC (+ humidity − dry-bulb)"); ax.set_title("Humidity", loc="left")
+ax.set_ylabel("ΔAP (+ humidity − dry-bulb)"); ax.set_title("Humidity", loc="left")
 ax = axs[1]; panel(ax, "b", x=-0.45)
 ax.barh(np.arange(len(reg)), reg.rho_region_matched, color=np.where(reg.rho_region_matched > 0, VERM, SKY), height=0.6, label="region-matched")
 ax.plot(reg.rho_national_CET, np.arange(len(reg)), "|", color=BLACK, ms=7, mew=1.2, label="national CET")
@@ -473,7 +476,7 @@ ax.set_title("Deprivation (England)", loc="left"); ax.set_xticks(range(1, 11))
 fig.subplots_adjust(wspace=0.75); save(fig, "fig12_secondary.png")
 
 # ---------------------------------------------------------------------------
-# Fig 14 untouched 2026 hold-out
+# Fig 14 2026 hold-out scored with frozen models
 # ---------------------------------------------------------------------------
 hd = rd("R10_holdout_design.csv"); hp = rd("R10_holdout_predictions.csv"); hn = rd("R10_holdout_netbenefit.csv")
 cnt = pd.read_csv(os.path.join(ROOT, "data", "holdout_2026", "ed_heat_count.csv"), parse_dates=["date"])
@@ -516,14 +519,14 @@ save(fig, "fig14_holdout.png")
 fig = plt.figure(figsize=(13.28, 5.31)); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 133); ax.set_ylim(0, 53); ax.axis("off")
 box(ax, 1, 4, 30, 45, "", "#F2F2F2", ec=GREY)
 ax.text(16, 45, "Open data, two case studies", ha="center", weight="bold", fontsize=13)
-ax.text(16, 36, "Great Britain\n233 warm-season days\n+ untouched 2026 season", ha="center", fontsize=11.5, color=BLUE, linespacing=1.3)
+ax.text(16, 36, "Great Britain\n233 warm-season days\n+ 2026 hold-out season", ha="center", fontsize=11.5, color=BLUE, linespacing=1.3)
 ax.text(16, 21, "Spain\n9 test summers\nweekly mortality", ha="center", fontsize=11.5, color=VERM, linespacing=1.3)
 ax.text(16, 8, "+ archived weather forecasts", ha="center", fontsize=10.5, color=GREY)
 arr(ax, (31.5, 26.5), (36.5, 26.5), lw=2.4)
 box(ax, 37, 4, 30, 45, "", "#F2F2F2", ec=GREY)
 ax.text(52, 45, "Origin-fixed evaluation", ha="center", weight="bold", fontsize=13)
 for i, t in enumerate(["threshold, fit, tuning,\ncalibration: outcomes\npublished before origin", "p$_t$ = 0.10 fixed;\nnet benefit",
-                       "temperature alerts with\nand without forecasts,\nGAM, DLNM, boosting, LSTM", "frozen models on an\nunseen season"]):
+                       "temperature alerts with\nand without forecasts,\nGAM, DLNM, boosting, LSTM", "frozen models scored\non a later season"]):
     ax.text(52, 36-i*9.2, t, ha="center", va="center", fontsize=10.2, linespacing=1.2)
 arr(ax, (67.5, 26.5), (72.5, 26.5), lw=2.4)
 box(ax, 73, 4, 59, 45, "", "#F2F2F2", ec=GREY)
@@ -532,6 +535,7 @@ ax2 = fig.add_axes([0.655, 0.2, 0.13, 0.56])
 d7 = dnb[dnb.lead == 7].set_index("comparator"); c3_ = rd("R3_contrasts.csv"); c3_ = c3_[c3_.lead == 7].set_index("contrast")
 h10 = rd("R10_holdout_netbenefit.csv"); h10 = h10[h10.lead == 7].set_index("comparator")
 vals = [("vs lagged Tmax", d7.loc["Temp-only: lagged Tmax"], BLUE), ("vs seasonality", d7.loc["Seasonality only (sin/cos day-of-year)"], GREEN),
+        ("vs GAM-style", d7.loc["GAM-style spline logistic"], PURPLE),
         ("vs forecast alert*", c3_.loc["[proposed + archived forecast] minus [lagged Tmax + archived forecast]"], ORANGE),
         ("2026: vs lagged Tmax", h10.loc["Temp-only: lagged Tmax"], BLACK)]
 for i, (l, r, c) in enumerate(vals):
@@ -541,7 +545,7 @@ ax2.axvline(0, color=BLACK, lw=0.8); ax2.set_yticks(range(len(vals), 0, -1)); ax
 ax2.set_xlabel("ΔNB, block 95% CI\n(*both given archived forecasts)", fontsize=9.5); ax2.tick_params(labelsize=9)
 r_t = d7.loc["Temp-only: lagged Tmax"]; r_f = c3_.loc["[proposed + archived forecast] minus [lagged Tmax + archived forecast]"]
 ax.text(120.5, 39, f"Beats alerts on observed\ntemperature (+{r_t.dNB:.3f})", ha="center", fontsize=10.2, color=BLUE, linespacing=1.2)
-ax.text(120.5, 29.5, f"...but a forecast-driven\ntemperature alert nearly\nmatches it (+{r_f.dNB:.3f})", ha="center", fontsize=10.2, color=ORANGE, linespacing=1.2)
+ax.text(120.5, 29.5, f"...but gains over seasonality,\nGAM and a forecast-driven\nalert are small (≤ +{max(d7.loc['Seasonality only (sin/cos day-of-year)'].dNB, r_f.dNB):.3f})", ha="center", fontsize=10.2, color=ORANGE, linespacing=1.2)
 ax.text(120.5, 18.5, "2026 hold-out: same\ndirection, inconclusive", ha="center", fontsize=10.2, color=BLACK, linespacing=1.2)
 ax.text(120.5, 9, "Spain: small differences,\nsign not consistent", ha="center", fontsize=10.2, color=VERM, linespacing=1.2)
 fig.savefig(os.path.join(FIG, "graphical_abstract.png"), dpi=300); plt.close(fig); print("wrote graphical_abstract.png")

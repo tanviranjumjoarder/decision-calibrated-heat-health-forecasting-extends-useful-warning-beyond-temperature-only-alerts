@@ -1,0 +1,25 @@
+n,events,dNB,lo,hi,blk_lo,blk_hi,TP_A,FP_A,TP_B,FP_B,lead,comparator,inner_threshold
+190,23,-0.0064,-0.0123,-0.0006,-0.0129,0.0006,22.0,88.0,22.0,77.0,1,"Proposed, C tuned",re-estimated at each inner origin
+190,23,-0.0053,,,-0.0117,0.0012,,,,,1,"Proposed, C tuned",outer fold threshold (primary)
+190,23,-0.0175,-0.0246,-0.0105,-0.0257,-0.0088,22.0,88.0,22.0,58.0,1,GAM-style spline logistic,re-estimated at each inner origin
+190,23,-0.0205,,,-0.0287,-0.0129,,,,,1,GAM-style spline logistic,outer fold threshold (primary)
+190,23,-0.0047,-0.0205,0.0164,-0.0263,0.0199,22.0,88.0,19.0,53.0,1,DLNM-style lagged-temperature logistic,re-estimated at each inner origin
+190,23,-0.0123,,,-0.0298,0.0035,,,,,1,DLNM-style lagged-temperature logistic,outer fold threshold (primary)
+190,23,-0.0117,-0.0187,-0.0053,-0.0216,-0.0035,22.0,88.0,22.0,68.0,1,"Gradient boosting, tuned",re-estimated at each inner origin
+190,23,-0.0111,,,-0.0211,-0.0023,,,,,1,"Gradient boosting, tuned",outer fold threshold (primary)
+185,24,0.0216,-0.0036,0.0499,-0.0078,0.0673,21.0,100.0,17.0,100.0,3,"Proposed, C tuned",re-estimated at each inner origin
+185,24,0.0162,,,-0.015,0.0631,,,,,3,"Proposed, C tuned",outer fold threshold (primary)
+185,24,0.0414,0.0138,0.0721,-0.0072,0.0829,21.0,100.0,13.0,97.0,3,GAM-style spline logistic,re-estimated at each inner origin
+185,24,0.0054,,,-0.0192,0.009,,,,,3,GAM-style spline logistic,outer fold threshold (primary)
+185,24,0.0324,0.0054,0.0601,-0.0018,0.0474,21.0,100.0,17.0,118.0,3,DLNM-style lagged-temperature logistic,re-estimated at each inner origin
+185,24,0.0366,,,0.0114,0.0595,,,,,3,DLNM-style lagged-temperature logistic,outer fold threshold (primary)
+185,24,0.024,-0.006,0.0565,-0.0138,0.0541,21.0,100.0,15.0,86.0,3,"Gradient boosting, tuned",re-estimated at each inner origin
+185,24,-0.0024,,,-0.0222,0.0126,,,,,3,"Gradient boosting, tuned",outer fold threshold (primary)
+175,24,0.0222,0.0025,0.0375,0.0114,0.0413,22.0,75.0,24.0,128.0,7,"Proposed, C tuned",re-estimated at each inner origin
+175,24,0.014,,,0.0038,0.0279,,,,,7,"Proposed, C tuned",outer fold threshold (primary)
+175,24,0.0146,-0.0038,0.0337,0.0,0.0292,22.0,75.0,22.0,98.0,7,GAM-style spline logistic,re-estimated at each inner origin
+175,24,0.0083,,,-0.007,0.021,,,,,7,GAM-style spline logistic,outer fold threshold (primary)
+175,24,0.0622,0.0254,0.1041,0.0197,0.1149,22.0,75.0,12.0,83.0,7,DLNM-style lagged-temperature logistic,re-estimated at each inner origin
+175,24,0.0622,,,0.0197,0.1149,,,,,7,DLNM-style lagged-temperature logistic,outer fold threshold (primary)
+175,24,0.019,0.0038,0.0305,0.0083,0.0356,22.0,75.0,23.0,114.0,7,"Gradient boosting, tuned",re-estimated at each inner origin
+175,24,0.0444,,,0.0159,0.0953,,,,,7,"Gradient boosting, tuned",outer fold threshold (primary)

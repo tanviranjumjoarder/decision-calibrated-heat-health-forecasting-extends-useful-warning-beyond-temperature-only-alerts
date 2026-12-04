@@ -13,7 +13,7 @@ PY="${PYTHON:-python}"
 
 "$PY" revision/verify_manifest.py
 for s in r1_main r2_sensitivity r3_mechanism r4_tsfm r5_dependence r6_spain \
-         r7_humidity r8_coefficients r9_classical_benchmarks r10_holdout_2026 add_fold_ids make_figures; do
+         r7_humidity r8_coefficients r9_classical_benchmarks r10_holdout_2026 add_fold_ids r11_robustness make_figures; do
   echo "=== revision/$s.py"
   "$PY" "revision/$s.py"
 done

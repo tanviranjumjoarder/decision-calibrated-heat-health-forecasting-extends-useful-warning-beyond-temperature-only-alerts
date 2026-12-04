@@ -1,0 +1,16 @@
+contrast,season,n,events,dNB,TP_A,FP_A,TP_B,FP_B
+Proposed minus lagged Tmax (designated primary),2024,39,1,0.0598,0,4,1,34
+Proposed minus lagged Tmax (designated primary),2025,115,15,0.0725,14,58,7,70
+Proposed minus lagged Tmax (designated primary),2026,21,8,0.0952,8,13,6,13
+Proposed minus Tmax + cumulative heat,2024,39,1,0.0598,0,4,1,34
+Proposed minus Tmax + cumulative heat,2025,115,15,0.0744,14,58,6,63
+Proposed minus Tmax + cumulative heat,2026,21,8,0.0265,8,13,6,0
+Proposed minus seasonality only,2024,39,1,0.0598,0,4,1,34
+Proposed minus seasonality only,2025,115,15,-0.001,14,58,14,57
+Proposed minus seasonality only,2026,21,8,0.0,8,13,8,13
+Proposed minus GAM-style,2024,39,1,0.0598,0,4,1,34
+Proposed minus GAM-style,2025,115,15,-0.0087,14,58,14,49
+Proposed minus GAM-style,2026,21,8,0.0053,8,13,7,5
+[Proposed + forecast] minus [lagged Tmax + forecast],2024,39,1,0.0456,1,2,1,18
+[Proposed + forecast] minus [lagged Tmax + forecast],2025,115,15,-0.0019,14,48,14,46
+[Proposed + forecast] minus [lagged Tmax + forecast],2026,21,8,0.0317,8,10,7,7

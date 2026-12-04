@@ -1,0 +1,36 @@
+contrast,bootstrap,dNB,lo,hi,includes_zero
+Proposed minus lagged Tmax (designated primary),iid,0.0724,0.0362,0.113,False
+Proposed minus lagged Tmax (designated primary),3-day blocks,0.0724,0.0305,0.1283,False
+Proposed minus lagged Tmax (designated primary),7-day blocks,0.0724,0.0267,0.1365,False
+Proposed minus lagged Tmax (designated primary),14-day blocks,0.0724,0.0248,0.1353,False
+Proposed minus lagged Tmax (designated primary),21-day blocks,0.0724,0.0273,0.1365,False
+Proposed minus lagged Tmax (designated primary),28-day blocks,0.0724,0.0229,0.1149,False
+Proposed minus lagged Tmax (designated primary),7-day circular blocks,0.0724,0.0254,0.1302,False
+Proposed minus Tmax + cumulative heat,iid,0.0654,0.0305,0.1035,False
+Proposed minus Tmax + cumulative heat,3-day blocks,0.0654,0.0228,0.1225,False
+Proposed minus Tmax + cumulative heat,7-day blocks,0.0654,0.0235,0.1346,False
+Proposed minus Tmax + cumulative heat,14-day blocks,0.0654,0.0241,0.127,False
+Proposed minus Tmax + cumulative heat,21-day blocks,0.0654,0.0267,0.1194,False
+Proposed minus Tmax + cumulative heat,28-day blocks,0.0654,0.0222,0.1086,False
+Proposed minus Tmax + cumulative heat,7-day circular blocks,0.0654,0.0197,0.1225,False
+Proposed minus seasonality only,iid,0.0127,-0.0025,0.0235,True
+Proposed minus seasonality only,3-day blocks,0.0127,-0.0,0.0241,True
+Proposed minus seasonality only,7-day blocks,0.0127,0.0013,0.0254,False
+Proposed minus seasonality only,14-day blocks,0.0127,0.0019,0.026,False
+Proposed minus seasonality only,21-day blocks,0.0127,0.007,0.0254,False
+Proposed minus seasonality only,28-day blocks,0.0127,0.0063,0.0203,False
+Proposed minus seasonality only,7-day circular blocks,0.0127,-0.0006,0.0241,True
+Proposed minus GAM-style,iid,0.0083,-0.0102,0.0267,True
+Proposed minus GAM-style,3-day blocks,0.0083,-0.0102,0.0286,True
+Proposed minus GAM-style,7-day blocks,0.0083,-0.0089,0.0292,True
+Proposed minus GAM-style,14-day blocks,0.0083,-0.007,0.021,True
+Proposed minus GAM-style,21-day blocks,0.0083,-0.0,0.0216,True
+Proposed minus GAM-style,28-day blocks,0.0083,-0.0019,0.0152,True
+Proposed minus GAM-style,7-day circular blocks,0.0083,-0.0089,0.0254,True
+[Proposed + forecast] minus [lagged Tmax + forecast],iid,0.0127,0.0013,0.0273,False
+[Proposed + forecast] minus [lagged Tmax + forecast],3-day blocks,0.0127,0.0019,0.0286,False
+[Proposed + forecast] minus [lagged Tmax + forecast],7-day blocks,0.0127,0.0025,0.0279,False
+[Proposed + forecast] minus [lagged Tmax + forecast],14-day blocks,0.0127,0.0038,0.0203,False
+[Proposed + forecast] minus [lagged Tmax + forecast],21-day blocks,0.0127,0.0083,0.0197,False
+[Proposed + forecast] minus [lagged Tmax + forecast],28-day blocks,0.0127,0.0114,0.0203,False
+[Proposed + forecast] minus [lagged Tmax + forecast],7-day circular blocks,0.0127,0.0013,0.0254,False

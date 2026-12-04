@@ -1,9 +1,10 @@
 """Build the revised manuscript (.docx) from manuscript_src.txt.
 
-Produces two files in manuscript/out/ (run: python manuscript/build_docx.py;
-needs python-docx, latex2mathml, lxml and Office's mathml2omml.xsl, path in MML2OMML_XSL):
+Produces three files in manuscript/out/ (run: python manuscript/build_docx.py; needs python-docx,
+latex2mathml, lxml and Office's mathml2omml.xsl, path in MML2OMML_XSL):
   Manuscript_Revised_SFTR-D-26-05615_marked.docx  (revised text highlighted in yellow)
   Manuscript_Revised_SFTR-D-26-05615_clean.docx
+  Supplementary_Material_SFTR-D-26-05615.docx     (from supplement_src.txt)
 Equations are native Word (OMML) equations converted from LaTeX via MathML using Word's own
 mathml2omml.xsl; line numbers are continuous; citations are numbered in order of first use.
 """
@@ -133,7 +134,8 @@ def cell_borders(table):
 
 
 # ---------------------------------------------------------------- build
-def build(marked):
+def build(marked, src=None, name=None, prefix=""):
+    src = SRC if src is None else src
     doc = Document(ORIG)
     body = doc.element.body
     sect = body[-1]
@@ -154,7 +156,7 @@ def build(marked):
             if rf.get(qn(a)) is not None: del rf.attrib[qn(a)]
     text_w = Cm(21.0 - 2 * 2.5)
     fig_n = tab_n = 0
-    lines = SRC.split("\n"); i = 0
+    lines = src.split("\n"); i = 0
     in_refs = False
 
     def para(text, hl, **kw):
@@ -203,14 +205,14 @@ def build(marked):
             p.add_run().add_picture(os.path.join(FIG, fn), width=Cm(16))
             no_line_numbers(p)
             c = doc.add_paragraph(); fmt(c, after=10, line=1.15)
-            r = c.add_run(f"Fig. {fig_n}. "); r.bold = True; set_highlight(r, hl); r.font.size = Pt(10)
+            r = c.add_run(f"Fig. {prefix}{fig_n}. "); r.bold = True; set_highlight(r, hl); r.font.size = Pt(10)
             add_text(c, cap, hl, size=Pt(10))
             continue
         if L.startswith("TABCAP: "):
             tab_n += 1
-            cap = re.sub(r"^Table \d+\.\s*", "", L[8:])
+            cap = re.sub(r"^Table S?\d+\.\s*", "", L[8:])
             c = doc.add_paragraph(); fmt(c, before=8, after=3, line=1.15, keep=True)
-            r = c.add_run(f"Table {tab_n}. "); r.bold = True; set_highlight(r, hl); r.font.size = Pt(10)
+            r = c.add_run(f"Table {prefix}{tab_n}. "); r.bold = True; set_highlight(r, hl); r.font.size = Pt(10)
             add_text(c, cap, hl, size=Pt(10))
             rows = []
             while i < len(lines) and lines[i].startswith("|"):
@@ -259,13 +261,13 @@ def build(marked):
             p = doc.add_paragraph(); add_text(p, L, False); fmt(p, before=8, after=2, keep=True); continue
         p = para(L, hl, align=WD_ALIGN_PARAGRAPH.JUSTIFY)
         # graphical abstract right after the keywords
-        if L.startswith("**Keywords:**"):
+        if L.startswith("**Keywords:**") and not prefix:
             g = doc.add_paragraph(); add_text(g, "Graphical abstract", False, bold=True); fmt(g, before=8, after=2, keep=True)
             gp = doc.add_paragraph(); fmt(gp, after=8, line=1.0, align=WD_ALIGN_PARAGRAPH.CENTER)
             gp.add_run().add_picture(os.path.join(FIG, "graphical_abstract.png"), width=Cm(16)); no_line_numbers(gp)
-    title = next(l[7:] for l in SRC.split("\n") if l.startswith("TITLE: "))
+    title = next(l[7:] for l in src.split("\n") if l.startswith("TITLE: "))
     cp = doc.core_properties; cp.title = title; cp.author = ""; cp.last_modified_by = ""; cp.comments = ""; cp.subject = ""; cp.keywords = ""
-    name = "Manuscript_Revised_SFTR-D-26-05615_" + ("marked" if marked else "clean") + ".docx"
+    name = name or ("Manuscript_Revised_SFTR-D-26-05615_" + ("marked" if marked else "clean") + ".docx")
     out = os.path.join(ROOT, name); doc.save(out)
     return out, fig_n, tab_n
 
@@ -274,3 +276,8 @@ for m in (True, False):
     order.clear() if False else None
     out, nf, nt = build(m)
     print("wrote", out, f"({nf} figures, {nt} tables, {len(order)} references)")
+
+# Supplementary material: same layout, figures and tables numbered S1, S2, ...; no citations or references
+SUPP = open(os.path.join(HERE, "supplement_src.txt"), encoding="utf-8").read()
+out, nf, nt = build(False, SUPP, "Supplementary_Material_SFTR-D-26-05615.docx", "S")
+print("wrote", out, f"({nf} figures, {nt} tables)")

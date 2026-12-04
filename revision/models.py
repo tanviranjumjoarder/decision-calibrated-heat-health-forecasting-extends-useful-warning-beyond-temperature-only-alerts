@@ -17,8 +17,10 @@ _SUBFIT = {"n": 0}
 
 class Tuned(ClassifierMixin, BaseEstimator):
     """Grid search scored by log-loss with purged inner rolling-origin CV on the training rows
-    only (X.index carries the origin dates). Inner labels use the outer fold's threshold, which
-    is itself fixed from information published by the outer origin."""
+    only (X.index carries the origin dates). By default inner labels use the outer fold's threshold,
+    which is itself fixed from information published by the outer origin. With CTX["inner_thr"]
+    (sensitivity analysis) each inner split is relabelled with the q-quantile of the outcomes published
+    by its own validation origin, so the inner validation mimics an evolving threshold."""
     def __init__(self, est, grid, name="", inner=3):
         self.est, self.grid, self.name, self.inner = est, grid, name, inner
 
@@ -26,18 +28,30 @@ class Tuned(ClassifierMixin, BaseEstimator):
         y = np.asarray(y); keys = list(self.grid); best, best_s = None, np.inf
         splits = purged_time_splits(X.index, self.inner)
         usable = [(a, b) for a, b in splits if len(a) >= 10 and len(np.unique(y[a])) > 1]
+        labels = {}
+        if CTX.get("inner_thr"):
+            yv = CTX["yval"].reindex(X.index).to_numpy(); H = CTX["hist"]; usable = []
+            for a, b in splits:
+                v0 = X.index[b].min() - pd.Timedelta(days=CTX.get("delay", 7))
+                h = H.loc[H["date"] <= v0, "v"]
+                if len(h) < 10 or len(a) < 10:
+                    continue
+                thr = h.quantile(CTX.get("q", 0.9)); ya, yb = (yv[a] >= thr).astype(int), (yv[b] >= thr).astype(int)
+                if len(np.unique(ya)) > 1:
+                    usable.append((a, b)); labels[(a[0], b[0])] = (ya, yb)
         for combo in itertools.product(*[self.grid[k] for k in keys]):
             prm = dict(zip(keys, combo)); sc = []
             for a, b in usable:
-                m = clone(self.est).set_params(**prm).fit(X.iloc[a], y[a])
-                sc.append(log_loss(y[b], m.predict_proba(X.iloc[b])[:, 1], labels=[0, 1]))
+                ya, yb = labels.get((a[0], b[0]), (y[a], y[b]))
+                m = clone(self.est).set_params(**prm).fit(X.iloc[a], ya)
+                sc.append(log_loss(yb, m.predict_proba(X.iloc[b])[:, 1], labels=[0, 1]))
             if sc and np.mean(sc) < best_s: best_s, best = np.mean(sc), prm
         self.best_params_ = best or {}
         _SUBFIT["n"] += 1
         TUNE_LOG.append(dict(model=self.name, tag=CTX.get("tag", ""), lead=CTX.get("lead"), outer_fold=CTX.get("fold"),
                              subfit=_SUBFIT["n"], n=len(y), events=int(y.sum()), inner_splits_used=len(usable),
                              inner_logloss=round(best_s, 4) if np.isfinite(best_s) else np.nan,
-                             default_used=best is None, **{k: v for k, v in self.best_params_.items()}))
+                             default_used=best is None, inner_thr=bool(CTX.get("inner_thr")), **{k: v for k, v in self.best_params_.items()}))
         self.model_ = clone(self.est).set_params(**self.best_params_).fit(X, y)
         self.classes_ = self.model_.classes_
         return self
@@ -64,9 +78,10 @@ def add_crossbasis(P):
     return P, cb
 
 
-def gam_est():
+def gam_est(extra=()):
+    """GAM-style spline logistic; `extra` columns (e.g. archived forecast features) also get splines."""
     pre = ColumnTransformer([("sp", Pipeline([("i", SimpleImputer(strategy="median")),
-                                              ("b", SplineTransformer(n_knots=4, degree=3))]), GAM_COLS),
+                                              ("b", SplineTransformer(n_knots=4, degree=3))]), GAM_COLS + list(extra)),
                              ("ss", SimpleImputer(strategy="median"), SEASON)])
     return Pipeline([("pre", pre), ("s", StandardScaler()), ("m", LogisticRegression(max_iter=5000, C=0.5))])
 
