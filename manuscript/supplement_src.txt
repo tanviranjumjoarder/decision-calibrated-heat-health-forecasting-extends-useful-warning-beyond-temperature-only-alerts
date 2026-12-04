@@ -8,11 +8,11 @@ The regional, deprivation and fourteen-country analyses below were moved from th
 
 Region-matched heat–ED coupling varied across the nine English regions, from −0.28 in the North East to +0.21 in the South West (Fig. S1b). A single national temperature series may therefore hide regional differences in exposure or reporting. Across deprivation deciles in England, the summer heat–mortality slope was not associated with deprivation rank (Spearman ρ = 0.16, p = 0.65; Fig. S1c). With weekly ecological data from three summers this analysis has little power.
 
-FIG: fig12_secondary.png || Secondary analyses. (a) Change in average precision (AP) from adding humidity predictors in Great Britain, by lead (thick bars: iid bootstrap 95% intervals; thin bars: block bootstrap); reproducible from the archived ERA5 snapshot. (b) Within-summer correlation between daily maximum temperature and heat-related ED excess in the nine UKHSA regions of England, using region-matched temperature (bars) or national CET (ticks). (c) Summer heat–mortality slope by Index of Multiple Deprivation decile in England (ONS weekly deaths, 2024–2026). Panels b and c come from aggregate tables whose raw inputs were not archived.
+FIG: fig12_secondary.png || Secondary analyses. (a) Change in average precision (AP) from adding humidity predictors in England, by lead (thick bars: iid bootstrap 95% intervals; thin bars: block bootstrap); reproducible from the archived ERA5 snapshot. (b) Within-summer correlation between daily maximum temperature and heat-related ED excess in the nine UKHSA regions of England, using region-matched temperature (bars) or national CET (ticks). (c) Summer heat–mortality slope by Index of Multiple Deprivation decile in England (ONS weekly deaths, 2024–2026). Panels b and c come from aggregate tables whose raw inputs were not archived.
 
 ## S1.2 Fourteen-country context
 
-As context for the heat–mortality association only, summer weekly heat was positively correlated with excess mortality in 12 of 14 European countries, and all 12 associations remained significant after Benjamini–Hochberg control (median r = 0.33; Table S1, Fig. S2). The exceptions were Finland and Norway. These correlations use weekly data and ignore autocorrelation in their p-values. They say nothing about the decision value of an alert and do not validate the British model.
+As context for the heat–mortality association only, summer weekly heat was positively correlated with excess mortality in 12 of 14 European countries, and all 12 associations remained significant after Benjamini–Hochberg control (median r = 0.33; Table S1, Fig. S2). The exceptions were Finland and Norway. These correlations use weekly data and ignore autocorrelation in their p-values. They say nothing about the decision value of an alert and do not validate the English model.
 
 TABCAP: Table S1. Summer heat–excess mortality association in 14 European countries (weekly, 2015–2024, pandemic years excluded; about 180 summer weeks per country).
 | Country | Pearson r | p | Significant after Benjamini–Hochberg |
@@ -34,7 +34,7 @@ TABNOTE: The Spanish correlation here (0.32) differs from Section 3.1 of the mai
 
 FIG: fig13_multicountry.png || Summer heat–excess mortality correlation in 14 European countries with 95% intervals (weekly, 2015–2024, pandemic years excluded). Blue: significant after Benjamini–Hochberg control. Raw downloads were not archived.
 
-# S2. Additional robustness results for Great Britain
+# S2. Additional robustness results for England
 
 All results in this section are exploratory and come from revision/r11_robustness.py and revision/r10_holdout_2026.py (files results_revision/R11_*.csv and R10_holdout_excl_seen_sensitivity.csv). Net-benefit differences (ΔNB) are at p_t = 0.10, proposed model minus comparator, with 14-day calendar block-bootstrap 95% intervals.
 

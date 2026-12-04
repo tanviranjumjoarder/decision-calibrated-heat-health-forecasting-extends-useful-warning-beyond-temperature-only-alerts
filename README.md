@@ -95,4 +95,6 @@ after scoring.
 leads of 1–7 days (valid time in Europe/London and the model identifier on every row), retrieved from the
 Open-Meteo Previous Runs API. Only valid hours up to 17:00 local time are used, so each value comes from a run
 initialised no later than 17:00 on the issue day. The series is a fixed-lead retrospective approximation, not the
-output of the single run available at each forecast origin (`revision/forecasts.py`).
+output of the single run available at each forecast origin (`revision/forecasts.py`). Complete single-initialisation runs
+are openly archived (Open-Meteo Single Runs API) only for the ECMWF IFS HRES 9 km product from 14 March 2024; for the
+0.25° product used here they start in April 2026, and ECMWF's open-data distribution keeps only the most recent 12 runs.

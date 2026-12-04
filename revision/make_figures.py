@@ -67,19 +67,19 @@ def arr(ax, a, b, c=GREY, lw=0.9):
 # Fig 1 study design (two case studies, one protocol)
 # ---------------------------------------------------------------------------
 fig, ax = plt.subplots(figsize=(W2, 3.9)); ax.set_xlim(0, 190); ax.set_ylim(0, 100); ax.axis("off")
-ax.text(46, 97, "Case study 1: Great Britain (daily)", ha="center", weight="bold", fontsize=8.5, color=BLUE)
+ax.text(46, 97, "Case study 1: England (daily)", ha="center", weight="bold", fontsize=8.5, color=BLUE)
 ax.text(144, 97, "Case study 2: Spain (weekly)", ha="center", weight="bold", fontsize=8.5, color=VERM)
-box(ax, 2, 80, 88, 12, "CET temperature | NESO demand, surplus | UKHSA ED visits\nDaily overlap: 10 Jul 2024 - 28 Jun 2026", "#DCEBF5", tc="black", fs=7)
+box(ax, 2, 80, 88, 12, "HadCET temperature | UKHSA ED visits | NESO surplus (GB)\nDaily overlap: 10 Jul 2024 - 28 Jun 2026", "#DCEBF5", tc="black", fs=7)
 box(ax, 100, 80, 88, 12, "Eurostat deaths | REE demand | ERA5 heat (4 cities)\nWeekly overlap: Jan 2015 - Apr 2026 (590 weeks)", "#F9E1D3", tc="black", fs=7)
 box(ax, 2, 62, 88, 12, "233 warm-season days (83 + 122 + 28)\ntop-decile ED excess at 1, 3, 7 days", BLUE, fs=7.2)
 box(ax, 100, 62, 88, 12, "192 summer weeks; 9 test summers\ntop-decile mortality excess at 1, 2 weeks", VERM, fs=7.2)
 arr(ax, (46, 80), (46, 74.5)); arr(ax, (144, 80), (144, 74.5))
 box(ax, 20, 38, 150, 18, "Shared retrospective temporal protocol (both case studies)\n"
     "threshold, imputation, scaling, coefficients, tuning, calibration: fitted only on outcomes\n"
-    "published before each forecast origin (7-day delay); p$_t$ = 0.10 fixed in this revision",
+    "assumed published before each forecast origin (7-day delay); p$_t$ = 0.10 fixed in this revision",
     "#F2F2F2", tc="black", fs=7.2, ec=GREY)
 arr(ax, (46, 62), (70, 56.5)); arr(ax, (144, 62), (120, 56.5))
-cards = [("Discrimination\naverage precision,\nblock bootstrap", BLUE), ("Calibration\nslope, intercept,\nreliability", SKY),
+cards = [("Discrimination\nAP with block-\nbootstrap CIs", BLUE), ("Calibration\nslope, intercept,\nreliability", SKY),
          ("Decision value\nnet benefit vs\nmodels, rules", GREEN), ("Forecasts\narchived NWP\nand oracle", ORANGE),
          ("Hold-out\nJul-Sep 2026,\nfrozen models", BLACK), ("Frozen encoder\nChronos-Bolt,\npaired tests", PURPLE),
          ("Health-grid\ndependence,\njoint alerts", GREY)]
@@ -94,10 +94,10 @@ save(fig, "fig01_study_design.png")
 # Fig 2 data flow
 # ---------------------------------------------------------------------------
 fig, ax = plt.subplots(figsize=(W2, 4.3)); ax.set_xlim(0, 190); ax.set_ylim(0, 100); ax.axis("off")
-gb = [("Merged daily GB panel: 92,977 days (1772-2026)", "#DCEBF5", "black"),
+gb = [("Merged daily panel: 92,977 days (1772-2026)", "#DCEBF5", "black"),
       ("Daily ED surveillance available from 7 Jul 2024\n(excluded: all days before the health series starts)", "#DCEBF5", "black"),
       ("Warm season (Jun-Sep) with complete features\n2024: 83 d (from 10 Jul) | 2025: 122 d | 2026: 28 d (June)", "#DCEBF5", "black"),
-      ("GB modelling set: 233 days\n(24 red days if one full-sample threshold were used)", BLUE, "white"),
+      ("England modelling set: 233 days\n(24 red days if one full-sample threshold were used)", BLUE, "white"),
       ("Pooled test days: 190 / 185 / 175 at leads 1 / 3 / 7\n23 / 24 / 24 red days (origin-specific thresholds)", BLUE, "white"),
       ("2026 hold-out, frozen models: 29 Jun - 27 Sep 2026\n90 / 88 / 84 origins, 11 red days at each lead", BLACK, "white")]
 es = [("Eurostat weekly deaths, Spain: 590 weeks (2015-2026)", "#F9E1D3", "black"),
@@ -110,7 +110,7 @@ for col, xs in ((gb, 4), (es, 100)):
     for i, (t, c, tc) in enumerate(col):
         y = 84 - i*16.2; box(ax, xs, y, 86, 11.8, t, c, tc=tc, fs=6.8)
         if i: arr(ax, (xs+43, y+16.2), (xs+43, y+12.3))
-ax.text(47, 98.5, "Great Britain (daily morbidity)", ha="center", weight="bold", color=BLUE, fontsize=8.5)
+ax.text(47, 98.5, "England (daily morbidity)", ha="center", weight="bold", color=BLUE, fontsize=8.5)
 ax.text(143, 98.5, "Spain (weekly mortality)", ha="center", weight="bold", color=VERM, fontsize=8.5)
 save(fig, "fig02_data_flow.png")
 
@@ -349,12 +349,12 @@ t = dep[(dep.country == "GB") & (dep.stat == "Kendall tau")].iloc[0]
 c9 = dep[(dep.country == "GB") & (dep.stat == "chi (q=0.90)")].iloc[0]
 ax.text(0.5, -0.3, f"τ = {t.value:+.3f} (block 95% CI {t.blk_lo:+.2f} to {t.blk_hi:+.2f})\njoint >90th: {int(c9.joint_obs)} observed, {c9.joint_expected_indep:.1f} expected",
         transform=ax.transAxes, va="top", ha="center", fontsize=7)
-ax.set_xlabel("Health excess (rank)"); ax.set_ylabel("Grid stress (rank)"); ax.set_title("Joint distribution (GB)", loc="left")
+ax.set_xlabel("Health excess (rank)"); ax.set_ylabel("Grid stress (rank)"); ax.set_title("Joint distribution (England)", loc="left")
 ax = axs[1]; panel(ax, "b", x=-0.22)
 for ctry, cc, mk, off in (("GB", BLUE, "o", -0.006), ("ES", VERM, "s", 0.006)):
     c = dep[dep.stat.str.startswith("chi") & (dep.country == ctry)].copy(); c["q"] = c.stat.str.extract(r"q=([0-9.]+)").astype(float)
     ax.errorbar(c.q+off, c.value, yerr=[c.value-c.blk_lo, c.blk_hi-c.value], fmt=mk, color=cc, ms=3.5, elinewidth=0.9,
-                label=("Great Britain" if ctry == "GB" else "Spain") + ", χ(q) (block 95% CI)")
+                label=("England" if ctry == "GB" else "Spain") + ", χ(q) (block 95% CI)")
 qq = np.array([0.78, 0.97]); ax.plot(qq, 1-qq, color=BLACK, lw=0.8, ls="--", label="independence, χ = 1 − q")
 ax.set_xlabel("Quantile q"); ax.set_ylabel("Co-exceedance χ(q)")
 ax.set_ylim(-0.02, 0.5); ax.legend(fontsize=7, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=1); ax.set_title("χ(q) vs independence", loc="left")
@@ -399,7 +399,7 @@ for comp, c, mk in (("Temp-only: weekly Tmax", VERM, "o"), ("Seasonality only", 
                 label=f"vs {comp.replace('Temp-only: ', '')}")
 ax.axhline(0, color=BLACK, lw=0.6); ax.set_xlabel("Threshold probability p$_t$"); ax.set_ylabel("ΔNB (proposed − comparator)")
 ax.set_title("Decision value, 1-week lead", loc="left"); ax.legend(fontsize=7, loc="upper left")
-# row 2: decision curves (1 and 2 weeks) and reliability (1 week), as Figs. 5-6 for Great Britain
+# row 2: decision curves (1 and 2 weeks) and reliability (1 week), as Figs. 5-6 for England
 o6 = rd("R6_spain_oof_predictions.csv"); gsp = np.round(np.arange(0.03, 0.41, 0.01), 2)
 for j, L in enumerate((1, 2)):
     ax = axs2[1, j]; panel(ax, "de"[j], x=-0.25)
@@ -447,7 +447,7 @@ ax.text(0.83, len(mc)-0.2, "GPD ξ", ha="center", fontsize=7, weight="bold")
 ax.set_yticks(yy); ax.set_yticklabels(mc.country); ax.axvline(0, color=BLACK, lw=0.6); ax.set_xlim(-0.3, 0.9)
 ax.set_xlabel("Summer heat-excess mortality correlation r (95% CI; weekly, 2015-2024, pandemic years excluded)")
 ax.legend(handles=[plt.Line2D([], [], color=BLUE, lw=2, label="significant after Benjamini-Hochberg (q = 0.05)"),
-                   plt.Line2D([], [], color=GREY, lw=2, label="not significant")], loc="lower right", fontsize=7)
+                   plt.Line2D([], [], color=GREY, lw=2, label="not significant")], loc="upper left", bbox_to_anchor=(0.5, -0.22), ncol=2, fontsize=7, frameon=False)
 save(fig, "fig13_multicountry.png")
 
 # ---------------------------------------------------------------------------
@@ -518,19 +518,19 @@ save(fig, "fig14_holdout.png")
 # ---------------------------------------------------------------------------
 fig = plt.figure(figsize=(13.28, 5.31)); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 133); ax.set_ylim(0, 53); ax.axis("off")
 box(ax, 1, 4, 30, 45, "", "#F2F2F2", ec=GREY)
-ax.text(16, 45, "Open data, two case studies", ha="center", weight="bold", fontsize=13)
-ax.text(16, 36, "Great Britain\n233 warm-season days\n+ 2026 hold-out season", ha="center", fontsize=11.5, color=BLUE, linespacing=1.3)
-ax.text(16, 21, "Spain\n9 test summers\nweekly mortality", ha="center", fontsize=11.5, color=VERM, linespacing=1.3)
-ax.text(16, 8, "+ archived weather forecasts", ha="center", fontsize=10.5, color=GREY)
+ax.text(16, 45, "Open data, two case studies", ha="center", weight="bold", fontsize=15)
+ax.text(16, 36, "England\n233 warm-season days\n+ 2026 hold-out season", ha="center", fontsize=12.5, color=BLUE, linespacing=1.3)
+ax.text(16, 21, "Spain\n9 test summers\nweekly mortality", ha="center", fontsize=12.5, color=VERM, linespacing=1.3)
+ax.text(16, 8, "+ archived weather forecasts", ha="center", fontsize=11.5, color="#404040")
 arr(ax, (31.5, 26.5), (36.5, 26.5), lw=2.4)
 box(ax, 37, 4, 30, 45, "", "#F2F2F2", ec=GREY)
-ax.text(52, 45, "Origin-fixed evaluation", ha="center", weight="bold", fontsize=13)
-for i, t in enumerate(["threshold, fit, tuning,\ncalibration: outcomes\npublished before origin", "p$_t$ = 0.10 fixed;\nnet benefit",
+ax.text(52, 45, "Origin-fixed evaluation", ha="center", weight="bold", fontsize=15)
+for i, t in enumerate(["threshold, fit, tuning,\ncalibration: outcomes\nassumed published\nbefore origin", "p$_t$ = 0.10 fixed;\nnet benefit",
                        "temperature alerts with\nand without forecasts,\nGAM, DLNM, boosting, LSTM", "frozen models scored\non a later season"]):
-    ax.text(52, 36-i*9.2, t, ha="center", va="center", fontsize=10.2, linespacing=1.2)
+    ax.text(52, 36-i*9.2, t, ha="center", va="center", fontsize=11.5, linespacing=1.2)
 arr(ax, (67.5, 26.5), (72.5, 26.5), lw=2.4)
 box(ax, 73, 4, 59, 45, "", "#F2F2F2", ec=GREY)
-ax.text(102.5, 45, "7-day net-benefit difference", ha="center", weight="bold", fontsize=13)
+ax.text(102.5, 45, "7-day net-benefit difference", ha="center", weight="bold", fontsize=15)
 ax2 = fig.add_axes([0.655, 0.2, 0.13, 0.56])
 d7 = dnb[dnb.lead == 7].set_index("comparator"); c3_ = rd("R3_contrasts.csv"); c3_ = c3_[c3_.lead == 7].set_index("contrast")
 h10 = rd("R10_holdout_netbenefit.csv"); h10 = h10[h10.lead == 7].set_index("comparator")
@@ -541,11 +541,11 @@ vals = [("vs lagged Tmax", d7.loc["Temp-only: lagged Tmax"], BLUE), ("vs seasona
 for i, (l, r, c) in enumerate(vals):
     y = len(vals)-i
     ax2.plot([r.blk_lo, r.blk_hi], [y, y], color=c, lw=3, solid_capstyle="butt"); ax2.plot(r.dNB, y, "o", color="white", mec=c, ms=6, mew=1.5)
-ax2.axvline(0, color=BLACK, lw=0.8); ax2.set_yticks(range(len(vals), 0, -1)); ax2.set_yticklabels([v[0] for v in vals], fontsize=9.5)
-ax2.set_xlabel("ΔNB, block 95% CI\n(*both given archived forecasts)", fontsize=9.5); ax2.tick_params(labelsize=9)
+ax2.axvline(0, color=BLACK, lw=0.8); ax2.set_yticks(range(len(vals), 0, -1)); ax2.set_yticklabels([v[0] for v in vals], fontsize=10.5)
+ax2.set_xlabel("ΔNB, block 95% CI\n(*both given archived forecasts)", fontsize=10.5); ax2.tick_params(labelsize=10)
 r_t = d7.loc["Temp-only: lagged Tmax"]; r_f = c3_.loc["[proposed + archived forecast] minus [lagged Tmax + archived forecast]"]
-ax.text(120.5, 39, f"Beats alerts on observed\ntemperature (+{r_t.dNB:.3f})", ha="center", fontsize=10.2, color=BLUE, linespacing=1.2)
-ax.text(120.5, 29.5, f"...but gains over seasonality,\nGAM and a forecast-driven\nalert are small (≤ +{max(d7.loc['Seasonality only (sin/cos day-of-year)'].dNB, r_f.dNB):.3f})", ha="center", fontsize=10.2, color=ORANGE, linespacing=1.2)
-ax.text(120.5, 18.5, "2026 hold-out: same\ndirection, inconclusive", ha="center", fontsize=10.2, color=BLACK, linespacing=1.2)
-ax.text(120.5, 9, "Spain: small differences,\nsign not consistent", ha="center", fontsize=10.2, color=VERM, linespacing=1.2)
-fig.savefig(os.path.join(FIG, "graphical_abstract.png"), dpi=300); plt.close(fig); print("wrote graphical_abstract.png")
+ax.text(120.5, 39, f"Beats alerts on observed\ntemperature (+{r_t.dNB:.3f})", ha="center", fontsize=11.5, color=BLUE, linespacing=1.2)
+ax.text(120.5, 29.5, f"...but gains over seasonality,\nGAM and a forecast-driven\nalert are small (≤ +{max(d7.loc['Seasonality only (sin/cos day-of-year)'].dNB, r_f.dNB):.3f})", ha="center", fontsize=11.5, color="#A35A00", linespacing=1.2)
+ax.text(120.5, 18.5, "2026 hold-out: same\ndirection, inconclusive", ha="center", fontsize=11.5, color=BLACK, linespacing=1.2)
+ax.text(120.5, 9, "Spain: small differences,\nsign not consistent", ha="center", fontsize=11.5, color="#B84D00", linespacing=1.2)
+fig.savefig(os.path.join(FIG, "graphical_abstract.png"), dpi=600); plt.close(fig); print("wrote graphical_abstract.png")

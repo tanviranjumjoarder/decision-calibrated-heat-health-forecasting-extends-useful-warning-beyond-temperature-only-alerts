@@ -4,8 +4,9 @@ Source: Open-Meteo Previous Runs API (keyless), model ECMWF IFS 0.25 deg ("ecmwf
 52.5 N, 1.9 W (central England, the point used for the ERA5 humidity series). The API aligns past runs
 to fixed lead-time offsets: for a valid hour h, "temperature_2m_previous_dayk" is the value predicted
 k x 24 h before h, i.e. from a run initialised no later than h - 24k h. Historical single runs (fixed
-initialisation, all forecast hours) are not available from the open archive for 2024-2026, so the forecasts are a fixed-lead
-retrospective approximation rather than the output of one run.
+initialisation, all forecast hours) of this 0.25 deg product are openly archived (Open-Meteo Single Runs API) only from
+April 2026 (the 9 km IFS HRES product from 14 March 2024; ECMWF open data keep the last 12 runs), so for 2024-2025 the
+forecasts are a fixed-lead retrospective approximation rather than the output of one run.
 
 Issue-time rule. A forecast is issued at the end of day t (24:00 local). For a target day t+k only valid
 hours 00:00-17:00 local are used (the daily maximum in central England occurs before 17:00 on almost all
