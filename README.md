@@ -31,7 +31,7 @@ An open-data pilot that couples a daily heat-health alert and a grid-stress sign
 
 ## Reproducing the results
 
-The pipeline runs from fully open data (Central England Temperature; National Energy System Operator; UK Health Security Agency; Office for National Statistics; Eurostat; Red Eléctrica de España; Open-Meteo ERA5 — see `data_sources.md`). The specialised model trains on CPU in minutes; the optional Chronos-Bolt encoder needs a single GPU. Versions are pinned in the repository requirements; the global random seed is 42.
+The pipeline runs from fully open data (Central England Temperature; National Energy System Operator; UK Health Security Agency; Office for National Statistics; Eurostat; Red Eléctrica de España; Open-Meteo ERA5 — see `data_sources.md`). The specialised model trains on CPU in minutes; the optional Chronos-Bolt encoder also runs on a CPU (a GPU is faster but not required). Versions are pinned in the repository requirements; the global random seed is 42.
 
 ## Revision analyses (December 2026)
 
