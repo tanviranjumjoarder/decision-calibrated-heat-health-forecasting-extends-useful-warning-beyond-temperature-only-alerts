@@ -1,0 +1,95 @@
+Loading weights:   0%|          | 0/143 [00:00<?, ?it/s]Loading weights: 100%|██████████| 143/143 [00:00<00:00, 13072.35it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+small, 14 d, mean, k=5 (as submitted): 12s [(1, 'D', np.float64(0.562)), (1, 'B', np.float64(0.425)), (3, 'D', np.float64(0.216)), (3, 'B', np.float64(0.121)), (7, 'D', np.float64(0.241)), (7, 'B', np.float64(0.138))]
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]Loading weights: 100%|██████████| 101/101 [00:00<00:00, 17200.24it/s]
+tiny, 14 d, mean, k=5: 6s [(1, 'D', np.float64(0.554)), (1, 'B', np.float64(0.502)), (3, 'D', np.float64(0.262)), (3, 'B', np.float64(0.194)), (7, 'D', np.float64(0.253)), (7, 'B', np.float64(0.117))]
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]Loading weights: 100%|██████████| 101/101 [00:00<00:00, 17480.59it/s]
+mini, 14 d, mean, k=5: 8s [(1, 'D', np.float64(0.599)), (1, 'B', np.float64(0.436)), (3, 'D', np.float64(0.16)), (3, 'B', np.float64(0.125)), (7, 'D', np.float64(0.237)), (7, 'B', np.float64(0.141))]
+Loading weights:   0%|          | 0/269 [00:00<?, ?it/s]Loading weights: 100%|██████████| 269/269 [00:00<00:00, 12419.84it/s]
+base, 14 d, mean, k=5: 26s [(1, 'D', np.float64(0.575)), (1, 'B', np.float64(0.467)), (3, 'D', np.float64(0.203)), (3, 'B', np.float64(0.177)), (7, 'D', np.float64(0.243)), (7, 'B', np.float64(0.19))]
+small, 28 d, mean, k=5: 5s [(1, 'D', np.float64(0.595)), (1, 'B', np.float64(0.465)), (3, 'D', np.float64(0.127)), (3, 'B', np.float64(0.148)), (7, 'D', np.float64(0.142)), (7, 'B', np.float64(0.095))]
+small, 56 d, mean, k=5: 5s [(1, 'D', np.float64(0.55)), (1, 'B', np.float64(0.486)), (3, 'D', np.float64(0.153)), (3, 'B', np.float64(0.24)), (7, 'D', np.float64(0.154)), (7, 'B', np.float64(0.136))]
+small, 112 d, mean, k=5: 5s [(1, 'D', np.float64(0.549)), (1, 'B', np.float64(0.518)), (3, 'D', np.float64(0.259)), (3, 'B', np.float64(0.229)), (7, 'D', np.float64(0.182)), (7, 'B', np.float64(0.133))]
+small, 14 d, last token, k=5: 4s [(1, 'D', np.float64(0.497)), (1, 'B', np.float64(0.505)), (3, 'D', np.float64(0.223)), (3, 'B', np.float64(0.162)), (7, 'D', np.float64(0.237)), (7, 'B', np.float64(0.106))]
+small, 14 d, mean, k=2: 4s [(1, 'D', np.float64(0.625)), (1, 'B', np.float64(0.397)), (3, 'D', np.float64(0.201)), (3, 'B', np.float64(0.13)), (7, 'D', np.float64(0.296)), (7, 'B', np.float64(0.151))]
+small, 14 d, mean, k=10: 4s [(1, 'D', np.float64(0.512)), (1, 'B', np.float64(0.329)), (3, 'D', np.float64(0.139)), (3, 'B', np.float64(0.112)), (7, 'D', np.float64(0.181)), (7, 'B', np.float64(0.131))]
+base, 56 d, mean, k=5: 6s [(1, 'D', np.float64(0.663)), (1, 'B', np.float64(0.243)), (3, 'D', np.float64(0.177)), (3, 'B', np.float64(0.202)), (7, 'D', np.float64(0.195)), (7, 'B', np.float64(0.165))]
+forecast strategy small [(1, np.float64(0.771), 1.71), (3, np.float64(0.151), 2.74), (7, np.float64(0.277), 3.22)]
+forecast strategy base [(1, np.float64(0.781), 1.68), (3, np.float64(0.149), 2.75), (7, np.float64(0.275), 3.23)]
+  csv: R4_tsfm_sensitivity.csv
+                                           config strategy  lead  AUPRC  AUPRC_lo  AUPRC_hi      NB  dNB_vs_A
+0              A: engineered features (reference)        A     1  0.718     0.532     0.880  0.0731       NaN
+1              A: engineered features (reference)        A     3  0.143     0.096     0.213  0.0577       NaN
+2              A: engineered features (reference)        A     7  0.264     0.167     0.433  0.0610       NaN
+3           small, 14 d, mean, k=5 (as submitted)        D     1  0.562     0.365     0.749  0.0439   -0.0292
+4           small, 14 d, mean, k=5 (as submitted)        B     1  0.425     0.243     0.612  0.0304       NaN
+5           small, 14 d, mean, k=5 (as submitted)        D     3  0.216     0.102     0.365  0.0366   -0.0210
+6           small, 14 d, mean, k=5 (as submitted)        B     3  0.121     0.066     0.234 -0.0078       NaN
+7           small, 14 d, mean, k=5 (as submitted)        D     7  0.241     0.151     0.404  0.0527   -0.0083
+8           small, 14 d, mean, k=5 (as submitted)        B     7  0.138     0.074     0.270  0.0000       NaN
+9                           tiny, 14 d, mean, k=5        D     1  0.554     0.355     0.739  0.0421   -0.0310
+10                          tiny, 14 d, mean, k=5        B     1  0.502     0.314     0.685  0.0310       NaN
+11                          tiny, 14 d, mean, k=5        D     3  0.262     0.115     0.425  0.0336   -0.0240
+12                          tiny, 14 d, mean, k=5        B     3  0.194     0.078     0.329  0.0210       NaN
+13                          tiny, 14 d, mean, k=5        D     7  0.253     0.164     0.416  0.0495   -0.0114
+14                          tiny, 14 d, mean, k=5        B     7  0.117     0.069     0.219 -0.0032       NaN
+15                          mini, 14 d, mean, k=5        D     1  0.599     0.406     0.780  0.0433   -0.0298
+16                          mini, 14 d, mean, k=5        B     1  0.436     0.259     0.620  0.0298       NaN
+17                          mini, 14 d, mean, k=5        D     3  0.160     0.107     0.242  0.0517   -0.0060
+18                          mini, 14 d, mean, k=5        B     3  0.125     0.081     0.202  0.0408       NaN
+19                          mini, 14 d, mean, k=5        D     7  0.237     0.151     0.386  0.0451   -0.0159
+20                          mini, 14 d, mean, k=5        B     7  0.141     0.081     0.292 -0.0083       NaN
+21                          base, 14 d, mean, k=5        D     1  0.575     0.381     0.753  0.0573   -0.0158
+22                          base, 14 d, mean, k=5        B     1  0.467     0.271     0.686  0.0292       NaN
+23                          base, 14 d, mean, k=5        D     3  0.203     0.120     0.338  0.0577    0.0000
+24                          base, 14 d, mean, k=5        B     3  0.177     0.068     0.308 -0.0108       NaN
+25                          base, 14 d, mean, k=5        D     7  0.243     0.156     0.390  0.0527   -0.0083
+26                          base, 14 d, mean, k=5        B     7  0.190     0.107     0.376  0.0108       NaN
+27                         small, 28 d, mean, k=5        D     1  0.595     0.405     0.774  0.0632   -0.0099
+28                         small, 28 d, mean, k=5        B     1  0.465     0.291     0.645  0.0544       NaN
+29                         small, 28 d, mean, k=5        D     3  0.127     0.084     0.188  0.0444   -0.0132
+30                         small, 28 d, mean, k=5        B     3  0.148     0.083     0.288  0.0072       NaN
+31                         small, 28 d, mean, k=5        D     7  0.142     0.089     0.250  0.0203   -0.0406
+32                         small, 28 d, mean, k=5        B     7  0.095     0.063     0.143  0.0121       NaN
+33                         small, 56 d, mean, k=5        D     1  0.550     0.359     0.734  0.0684   -0.0047
+34                         small, 56 d, mean, k=5        B     1  0.486     0.287     0.680  0.0456       NaN
+35                         small, 56 d, mean, k=5        D     3  0.153     0.100     0.236  0.0535   -0.0042
+36                         small, 56 d, mean, k=5        B     3  0.240     0.130     0.424  0.0492       NaN
+37                         small, 56 d, mean, k=5        D     7  0.154     0.096     0.284  0.0381   -0.0229
+38                         small, 56 d, mean, k=5        B     7  0.136     0.082     0.258  0.0292       NaN
+39                        small, 112 d, mean, k=5        D     1  0.549     0.353     0.731  0.0608   -0.0123
+40                        small, 112 d, mean, k=5        B     1  0.518     0.334     0.727  0.0532       NaN
+41                        small, 112 d, mean, k=5        D     3  0.259     0.126     0.441  0.0535   -0.0042
+42                        small, 112 d, mean, k=5        B     3  0.229     0.136     0.374  0.0420       NaN
+43                        small, 112 d, mean, k=5        D     7  0.182     0.108     0.335  0.0457   -0.0152
+44                        small, 112 d, mean, k=5        B     7  0.133     0.079     0.272  0.0146       NaN
+45                   small, 14 d, last token, k=5        D     1  0.497     0.315     0.677  0.0439   -0.0292
+46                   small, 14 d, last token, k=5        B     1  0.505     0.324     0.691  0.0216       NaN
+47                   small, 14 d, last token, k=5        D     3  0.223     0.114     0.365  0.0270   -0.0306
+48                   small, 14 d, last token, k=5        B     3  0.162     0.079     0.281  0.0108       NaN
+49                   small, 14 d, last token, k=5        D     7  0.237     0.153     0.388  0.0463   -0.0146
+50                   small, 14 d, last token, k=5        B     7  0.106     0.067     0.200 -0.0013       NaN
+51                         small, 14 d, mean, k=2        D     1  0.625     0.432     0.806  0.0719   -0.0012
+52                         small, 14 d, mean, k=2        B     1  0.397     0.226     0.607  0.0275       NaN
+53                         small, 14 d, mean, k=2        D     3  0.201     0.130     0.324  0.0571   -0.0006
+54                         small, 14 d, mean, k=2        B     3  0.130     0.085     0.198  0.0360       NaN
+55                         small, 14 d, mean, k=2        D     7  0.296     0.185     0.486  0.0762    0.0152
+56                         small, 14 d, mean, k=2        B     7  0.151     0.084     0.294  0.0025       NaN
+57                        small, 14 d, mean, k=10        D     1  0.512     0.332     0.694  0.0292   -0.0439
+58                        small, 14 d, mean, k=10        B     1  0.329     0.159     0.522  0.0304       NaN
+59                        small, 14 d, mean, k=10        D     3  0.139     0.086     0.247  0.0342   -0.0234
+60                        small, 14 d, mean, k=10        B     3  0.112     0.067     0.202  0.0000       NaN
+61                        small, 14 d, mean, k=10        D     7  0.181     0.105     0.321  0.0419   -0.0190
+62                        small, 14 d, mean, k=10        B     7  0.131     0.077     0.248  0.0095       NaN
+63                          base, 56 d, mean, k=5        D     1  0.663     0.474     0.831  0.0813    0.0082
+64                          base, 56 d, mean, k=5        B     1  0.243     0.141     0.427  0.0415       NaN
+65                          base, 56 d, mean, k=5        D     3  0.177     0.107     0.317  0.0192   -0.0384
+66                          base, 56 d, mean, k=5        B     3  0.202     0.114     0.373  0.0258       NaN
+67                          base, 56 d, mean, k=5        D     7  0.195     0.111     0.350  0.0254   -0.0356
+68                          base, 56 d, mean, k=5        B     7  0.165     0.101     0.297  0.0432       NaN
+69  small, 112 d context, zero-shot Tmax forecast       FC     1  0.771     0.591     0.923  0.0819    0.0088
+70  small, 112 d context, zero-shot Tmax forecast       FC     3  0.151     0.100     0.232  0.0547   -0.0030
+71  small, 112 d context, zero-shot Tmax forecast       FC     7  0.277     0.176     0.443  0.0686    0.0076
+72   base, 112 d context, zero-shot Tmax forecast       FC     1  0.781     0.609     0.927  0.0877    0.0146
+73   base, 112 d context, zero-shot Tmax forecast       FC     3  0.149     0.099     0.226  0.0547   -0.0030
+74   base, 112 d context, zero-shot Tmax forecast       FC     7  0.275     0.173     0.450  0.0648    0.0038

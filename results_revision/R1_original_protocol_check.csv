@@ -1,0 +1,4 @@
+lead,protocol,pt,n,events,dNB,lo,hi
+1,"original (full-sample threshold, test base-rate p_t)",0.111,190,21,0.012,-0.0136,0.0423
+3,"original (full-sample threshold, test base-rate p_t)",0.114,185,21,0.0693,0.0294,0.1132
+7,"original (full-sample threshold, test base-rate p_t)",0.12,175,21,0.0917,0.0506,0.139

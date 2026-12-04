@@ -1,0 +1,21 @@
+n,events,dNB,lo,hi,blk_lo,blk_hi,TP_A,FP_A,TP_B,FP_B,comparator,lead_weeks,sample
+157,64,-0.0085,-0.0142,-0.0035,-0.0191,-0.0007,58,86,58,74,Temp-only: weekly Tmax,1,all test summers 2017-2026
+157,64,-0.0078,-0.0127,-0.0035,-0.0177,-0.0007,58,86,58,75,Temp-only: Tmax + cumulative heat,1,all test summers 2017-2026
+157,64,0.0219,0.0035,0.0467,0.0,0.063,58,86,55,90,Seasonality only,1,all test summers 2017-2026
+157,64,0.0007,-0.0184,0.0163,-0.0191,0.0198,58,86,58,87,Proposed + humidity,1,all test summers 2017-2026
+157,64,0.0,0.0,0.0,0.0,0.0,58,86,58,86,Perfect-prognosis (proposed + target-week Tmax),1,all test summers 2017-2026
+157,67,0.0007,0.0,0.0021,0.0,0.0021,67,89,67,90,Temp-only: weekly Tmax,2,all test summers 2017-2026
+157,67,0.0007,0.0,0.0021,0.0,0.0021,67,89,67,90,Temp-only: Tmax + cumulative heat,2,all test summers 2017-2026
+157,67,0.0007,0.0,0.0021,0.0,0.0021,67,89,67,90,Seasonality only,2,all test summers 2017-2026
+157,67,0.005,-0.0028,0.0191,-0.0035,0.0191,67,89,66,87,Proposed + humidity,2,all test summers 2017-2026
+157,67,0.0071,0.0,0.0212,0.0,0.0205,67,89,66,90,Perfect-prognosis (proposed + target-week Tmax),2,all test summers 2017-2026
+105,22,-0.0127,-0.0201,-0.0053,-0.0265,-0.0021,22,78,22,66,Temp-only: weekly Tmax,1,excluding 2020-22 test summers
+105,22,-0.0116,-0.019,-0.0053,-0.0243,-0.0021,22,78,22,67,Temp-only: Tmax + cumulative heat,1,excluding 2020-22 test summers
+105,22,0.0021,-0.0042,0.0085,-0.0042,0.0106,22,78,22,80,Seasonality only,1,excluding 2020-22 test summers
+105,22,0.0106,-0.0011,0.0317,-0.0011,0.0307,22,78,21,79,Proposed + humidity,1,excluding 2020-22 test summers
+105,22,0.0,0.0,0.0,0.0,0.0,22,78,22,78,Perfect-prognosis (proposed + target-week Tmax),1,excluding 2020-22 test summers
+105,24,0.0011,0.0,0.0032,0.0,0.0032,24,80,24,81,Temp-only: weekly Tmax,2,excluding 2020-22 test summers
+105,24,0.0011,0.0,0.0032,0.0,0.0032,24,80,24,81,Temp-only: Tmax + cumulative heat,2,excluding 2020-22 test summers
+105,24,0.0011,0.0,0.0032,0.0,0.0032,24,80,24,81,Seasonality only,2,excluding 2020-22 test summers
+105,24,0.0074,-0.0042,0.0286,-0.0053,0.0275,24,80,23,78,Proposed + humidity,2,excluding 2020-22 test summers
+105,24,0.0011,0.0,0.0032,0.0,0.0032,24,80,24,81,Perfect-prognosis (proposed + target-week Tmax),2,excluding 2020-22 test summers
