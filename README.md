@@ -51,13 +51,14 @@ python revision/r1_main.py
 | `revision/r3_mechanism.py` | Seasonality, acclimatisation, perfect and noisy prognosis | `R3_mechanism.csv` | Section 3.6; Fig. 9 |
 | `revision/r4_tsfm.py` | Frozen Chronos-Bolt grid (size, context, pooling, PCA) and zero-shot forecasts | `R4_tsfm_sensitivity.csv` | Section 3.7; Table 9; Fig. 10 |
 | `revision/r5_dependence.py` | Health–grid dependence with uncertainty, copula sensitivity, grid skill | `R5_*.csv` | Section 3.8; Table 10; Fig. 11 |
-| `revision/r6_spain.py` | Spain case study under the same protocol; descriptive uncertainty | `R6_*.csv` | Sections 3.1, 3.4; Tables 4, 8; Fig. 7 |
+| `revision/r6_spain.py` | Spain case study under the same protocol (incl. out-of-fold predictions for decision curves and calibration); descriptive uncertainty | `R6_*.csv` | Sections 3.1, 3.4; Tables 4, 8; Fig. 7 |
 | `revision/r7_humidity.py` | Incremental value of ERA5 humidity / apparent temperature | `R7_humidity_incremental.csv` | Section 3.9; Fig. 12a |
 | `revision/r8_coefficients.py` | Standardised coefficients of the final logistic model | `R8_coefficients.csv` | Section 3.6 |
+| `revision/r9_classical_benchmarks.py` | Full count-based DLNM (negative binomial), SARIMAX and LSTM benchmarks under the same protocol | `R9_*.csv` | Sections 2.6, 3.2; Tables 5–7 |
 | `revision/make_figures.py` | All revised figures and the graphical abstract | `figures_revision/*.png` | Figs. 1–13 |
 
 `data/era5_humidity_cet.csv` caches the ERA5 series so `r7_humidity.py` runs offline. The Chronos-Bolt
-experiment runs on a CPU.
+and LSTM experiments run on a CPU.
 
 ## Access
 

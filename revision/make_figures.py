@@ -349,7 +349,7 @@ fig.subplots_adjust(wspace=0.42); save(fig, "fig11_dependence.png")
 sp = pd.read_csv(os.path.join(RES, "phase10_spain_weekly.csv"), parse_dates=["monday"])
 su = sp[sp.monday.dt.month.isin(WARM)].dropna(subset=["excess", "tmax"])
 r6 = rd("R6_spain_performance.csv"); tr6 = rd("R6_spain_threshold_range.csv")
-fig, axs = plt.subplots(1, 3, figsize=(W2, 2.6))
+fig, axs2 = plt.subplots(2, 3, figsize=(W2, 5.9)); axs = axs2[0]
 ax = axs[0]; panel(ax, "a", x=-0.25)
 for (lab, msk, c) in (("2015-2019", su.monday.dt.year < 2020, GREY), ("2020-2022", su.monday.dt.year.between(2020, 2022), LGREY),
                       ("2023-2026", su.monday.dt.year >= 2023, VERM)):
@@ -373,7 +373,37 @@ for comp, c, mk in (("Temp-only: weekly Tmax", VERM, "o"), ("Seasonality only", 
                 label=f"vs {comp.replace('Temp-only: ', '')}")
 ax.axhline(0, color=BLACK, lw=0.6); ax.set_xlabel("Threshold probability p$_t$"); ax.set_ylabel("ΔNB (proposed − comparator)")
 ax.set_title("Decision value, 1-week lead", loc="left"); ax.legend(fontsize=6.2, loc="upper left")
-fig.subplots_adjust(wspace=0.45); save(fig, "fig07_spain.png")
+# row 2: decision curves (1 and 2 weeks) and reliability (1 week), as Figs. 5-6 for Great Britain
+o6 = rd("R6_spain_oof_predictions.csv"); gsp = np.round(np.arange(0.03, 0.41, 0.01), 2)
+for j, L in enumerate((1, 2)):
+    ax = axs2[1, j]; panel(ax, "de"[j], x=-0.25)
+    for m, c, lab in (("Proposed (temperature + calendar)", BLUE, "Proposed"), ("Temp-only: weekly Tmax", VERM, "Weekly Tmax"),
+                      ("Seasonality only", GREEN, "Seasonality only")):
+        q_ = o6[(o6.model == m) & (o6.lead_weeks == L)]; y, p_ = q_.y.values, q_.p.values
+        ax.plot(gsp, [nb(y, p_, t) for t in gsp], color=c, lw=1.3 if lab == "Proposed" else 1.0, label=lab)
+        if lab == "Proposed":
+            bb = np.array([boot_stat(lambda i: nb(y[i], p_[i], t), len(y), B=400, block=4) for t in gsp])
+            ax.fill_between(gsp, bb[:, 0], bb[:, 1], color=BLUE, alpha=.10, lw=0)
+    base = y.mean(); ax.plot(gsp, base-(1-base)*gsp/(1-gsp), color=GREY, ls="--", lw=0.9, label="Treat all")
+    ax.axhline(0, color=BLACK, lw=0.6, label="Treat none"); ax.axvline(0.10, color=GREY, lw=0.5, ls=":")
+    ax.set_xlim(0.03, 0.40); ax.set_ylim(-0.05, 0.25); ax.set_xlabel("Threshold probability p$_t$"); ax.set_ylabel("Net benefit")
+    ax.set_title(f"Decision curves, {L}-week lead", loc="left")
+    if j == 0: ax.legend(fontsize=6.0, loc="upper right")
+ax = axs2[1, 2]; panel(ax, "f", x=-0.3)
+q_ = o6[(o6.model == "Proposed (temperature + calendar)") & (o6.lead_weeks == 1)]; y, p_ = q_.y.values, q_.p.values
+qq = pd.qcut(p_, 5, duplicates="drop"); g = pd.DataFrame({"y": y, "p": p_, "q": qq}).groupby("q", observed=True)
+pm, om, nn = g.p.mean().values, g.y.mean().values, g.y.size().values
+z = 1.96; lo = (om + z*z/(2*nn) - z*np.sqrt(om*(1-om)/nn + z*z/(4*nn*nn)))/(1+z*z/nn)
+hi = (om + z*z/(2*nn) + z*np.sqrt(om*(1-om)/nn + z*z/(4*nn*nn)))/(1+z*z/nn)
+ax.plot([0, 1], [0, 1], color=GREY, lw=0.6, ls="--")
+ax.errorbar(pm, om, yerr=[om-lo, hi-om], fmt="o-", color=BLUE, ms=3.5, lw=1, elinewidth=0.8, capsize=0)
+ax.plot(p_, np.full_like(p_, -0.04) + np.random.default_rng(0).uniform(-0.012, 0.012, len(p_)), "|", color=GREY, ms=4, alpha=.5)
+rr6 = sel[(sel.model == "Proposed (temperature + calendar)") & (sel.lead_weeks == 1)].iloc[0]
+ax.text(0.03, 0.97, f"slope {rr6.cal_slope:.2f}\nintercept {rr6.cal_int:+.2f}\nECE {rr6.ECE:.3f}\nBrier {rr6.brier:.3f}", transform=ax.transAxes,
+        ha="left", va="top", fontsize=6.5)
+ax.set_xlim(-0.01, 1.0); ax.set_ylim(-0.07, 1.0); ax.set_xlabel("Predicted probability"); ax.set_ylabel("Observed frequency")
+ax.set_title("Calibration, 1-week lead", loc="left")
+fig.subplots_adjust(wspace=0.5, hspace=0.78); save(fig, "fig07_spain.png")
 
 # ---------------------------------------------------------------------------
 # Fig 12 multi-country external consistency

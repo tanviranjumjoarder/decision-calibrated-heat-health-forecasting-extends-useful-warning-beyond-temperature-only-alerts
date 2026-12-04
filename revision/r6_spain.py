@@ -66,7 +66,7 @@ def es_oof(feats, L, exclude_covid_test=False):
     return np.array(Y), np.array(Pp), np.array(D), pd.DataFrame(meta)
 
 
-rows, dn = [], []
+rows, dn, oof = [], [], []
 for excl in (False, True):
     tag = "excluding 2020-22 test summers" if excl else "all test summers 2017-2026"
     for L in (1, 2):
@@ -80,8 +80,12 @@ for excl in (False, True):
         for nm in sets:
             if nm.startswith("Proposed (") : continue
             r = paired_dnb(yA, pA, dA, *res[nm], B=1000); r.update(comparator=nm, lead_weeks=L, sample=tag); dn.append(r)
+        if excl:  # out-of-fold predictions for the Spanish calibration and decision-curve panels (Fig. 7)
+            for nm, (y_, p__, d__) in res.items():
+                oof.append(pd.DataFrame({"model": nm, "lead_weeks": L, "monday": d__, "y": y_, "p": p__}))
 perf = pd.DataFrame(rows); dn = pd.DataFrame(dn)
 save(perf, "R6_spain_performance.csv"); save(dn, "R6_spain_netbenefit_differences.csv")
+save(pd.concat(oof), "R6_spain_oof_predictions.csv")
 print(perf[["sample", "lead_weeks", "model", "events", "AUPRC", "AUPRC_lo", "AUPRC_hi", "NB", "cal_slope"]].to_string())
 print(dn[["sample", "lead_weeks", "comparator", "dNB", "lo", "hi", "blk_lo", "blk_hi"]].to_string())
 
