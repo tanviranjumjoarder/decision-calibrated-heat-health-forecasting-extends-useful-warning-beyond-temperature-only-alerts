@@ -1,0 +1,46 @@
+model,lead,fold,n_train,converged,fcalls,gcalls,warnflag,family,alpha,fallback,order,seasonal,candidates_converged,candidates
+DLNM,1,0,33,False,47.0,43.0,2.0,penalised Poisson (fallback),0.0,NB optimiser did not converge,,,,
+DLNM,1,1,71,True,71.0,71.0,0.0,negative binomial,0.1788,,,,,
+DLNM,1,2,109,True,63.0,63.0,0.0,negative binomial,0.1611,,,,,
+DLNM,1,3,147,True,67.0,67.0,0.0,negative binomial,0.3128,,,,,
+DLNM,1,4,185,True,72.0,72.0,0.0,negative binomial,0.5629,,,,,
+DLNM (oracle baseline),1,0,33,False,47.0,43.0,2.0,penalised Poisson (fallback),0.0,NB optimiser did not converge,,,,
+DLNM (oracle baseline),1,1,71,True,71.0,71.0,0.0,negative binomial,0.1788,,,,,
+DLNM (oracle baseline),1,2,109,True,63.0,63.0,0.0,negative binomial,0.1611,,,,,
+DLNM (oracle baseline),1,3,147,True,67.0,67.0,0.0,negative binomial,0.3128,,,,,
+DLNM (oracle baseline),1,4,185,True,72.0,72.0,0.0,negative binomial,0.5629,,,,,
+SARIMAX,1,0,34,True,,,,,,,"(1, 0, 1)","(0, 0, 0, 0)",6.0,6.0
+SARIMAX,1,1,72,True,,,,,,,"(1, 0, 0)","(0, 0, 0, 0)",6.0,6.0
+SARIMAX,1,2,354,True,,,,,,,"(2, 0, 1)","(0, 0, 0, 0)",6.0,6.0
+SARIMAX,1,3,392,True,,,,,,,"(2, 0, 1)","(1, 0, 0, 7)",6.0,6.0
+SARIMAX,1,4,430,True,,,,,,,"(2, 0, 1)","(0, 0, 0, 0)",6.0,6.0
+DLNM,3,0,30,True,80.0,80.0,0.0,negative binomial,0.0,,,,,
+DLNM,3,1,67,True,79.0,79.0,0.0,negative binomial,0.5214,,,,,
+DLNM,3,2,104,True,67.0,67.0,0.0,negative binomial,0.6425,,,,,
+DLNM,3,3,141,True,75.0,75.0,0.0,negative binomial,0.8415,,,,,
+DLNM,3,4,178,True,77.0,77.0,0.0,negative binomial,1.1083,,,,,
+DLNM (oracle baseline),3,0,30,True,80.0,80.0,0.0,negative binomial,0.0,,,,,
+DLNM (oracle baseline),3,1,67,True,79.0,79.0,0.0,negative binomial,0.5214,,,,,
+DLNM (oracle baseline),3,2,104,True,67.0,67.0,0.0,negative binomial,0.6425,,,,,
+DLNM (oracle baseline),3,3,141,True,75.0,75.0,0.0,negative binomial,0.8415,,,,,
+DLNM (oracle baseline),3,4,178,True,77.0,77.0,0.0,negative binomial,1.1083,,,,,
+SARIMAX,3,0,33,True,,,,,,,"(2, 0, 1)","(0, 0, 0, 0)",6.0,6.0
+SARIMAX,3,1,70,True,,,,,,,"(2, 0, 1)","(0, 0, 0, 0)",6.0,6.0
+SARIMAX,3,2,353,True,,,,,,,"(2, 0, 1)","(0, 0, 0, 0)",5.0,6.0
+SARIMAX,3,3,390,True,,,,,,,"(1, 0, 1)","(0, 0, 0, 0)",6.0,6.0
+SARIMAX,3,4,427,True,,,,,,,"(1, 0, 0)","(0, 0, 0, 0)",6.0,6.0
+DLNM,7,0,24,True,81.0,81.0,0.0,penalised Poisson (fallback),0.0,unstable NB fit,,,,
+DLNM,7,1,59,True,81.0,81.0,0.0,negative binomial,0.481,,,,,
+DLNM,7,2,94,True,70.0,70.0,0.0,negative binomial,0.6543,,,,,
+DLNM,7,3,129,True,74.0,74.0,0.0,negative binomial,0.9087,,,,,
+DLNM,7,4,164,True,77.0,77.0,0.0,negative binomial,1.0416,,,,,
+DLNM (oracle baseline),7,0,24,True,81.0,81.0,0.0,penalised Poisson (fallback),0.0,unstable NB fit,,,,
+DLNM (oracle baseline),7,1,59,True,81.0,81.0,0.0,negative binomial,0.481,,,,,
+DLNM (oracle baseline),7,2,94,True,70.0,70.0,0.0,negative binomial,0.6543,,,,,
+DLNM (oracle baseline),7,3,129,True,74.0,74.0,0.0,negative binomial,0.9087,,,,,
+DLNM (oracle baseline),7,4,164,True,77.0,77.0,0.0,negative binomial,1.0416,,,,,
+SARIMAX,7,0,31,True,,,,,,,"(2, 0, 1)","(1, 0, 0, 7)",6.0,6.0
+SARIMAX,7,1,66,True,,,,,,,"(2, 0, 1)","(0, 0, 0, 0)",6.0,6.0
+SARIMAX,7,2,351,True,,,,,,,"(2, 0, 1)","(0, 0, 0, 0)",5.0,6.0
+SARIMAX,7,3,386,True,,,,,,,"(2, 0, 1)","(1, 0, 0, 7)",6.0,6.0
+SARIMAX,7,4,421,True,,,,,,,"(2, 0, 1)","(0, 0, 0, 0)",6.0,6.0

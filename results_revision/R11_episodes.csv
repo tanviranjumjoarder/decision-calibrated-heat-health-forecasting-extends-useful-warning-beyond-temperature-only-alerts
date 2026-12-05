@@ -1,0 +1,8 @@
+model,red_episodes,episode_days,onset_warned,any_day_warned,alert_episodes,false_alert_episodes,alert_days,forecast_days
+proposed,7,"[1, 5, 4, 4, 1, 1, 8]",5,5,4,2,97,175
+lagged,7,"[1, 5, 4, 4, 1, 1, 8]",5,6,23,14,131,175
+cumheat,7,"[1, 5, 4, 4, 1, 1, 8]",2,5,17,11,110,175
+season,7,"[1, 5, 4, 4, 1, 1, 8]",6,6,3,0,127,175
+gam,7,"[1, 5, 4, 4, 1, 1, 8]",5,6,9,4,110,175
+proposed_fc,7,"[1, 5, 4, 4, 1, 1, 8]",6,6,12,7,83,175
+lagged_fc,7,"[1, 5, 4, 4, 1, 1, 8]",6,6,18,11,93,175

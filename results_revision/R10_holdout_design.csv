@@ -1,0 +1,4 @@
+lead,threshold,n_train,train_events,last_train_outcome,n_holdout,holdout_events,first_origin,last_target
+1,5.818,224,23,2026-06-22,90,11,2026-06-29,2026-09-27
+3,5.818,218,23,2026-06-22,88,11,2026-06-29,2026-09-27
+7,5.818,206,23,2026-06-22,84,11,2026-06-29,2026-09-27

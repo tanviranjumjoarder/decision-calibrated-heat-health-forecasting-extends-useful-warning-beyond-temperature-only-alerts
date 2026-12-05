@@ -222,13 +222,15 @@ def platt_cv3(make_est, Xa, ya, Xb):
 def prospective_oof(df, feats, lead, make_est=lambda: base_logistic(0.5), calib="platt_cv3",
                     q=0.90, k=5, gap=7, fold_mode="rolling", threshold_mode="expanding",
                     target="ed_excess", date_col="date", step_days=1, min_train_pos=2,
-                    fixed_thr=None, hist=None, return_meta=False, delay=None, tag=""):
+                    fixed_thr=None, hist=None, return_meta=False, delay=None, tag="", inner_thr=False):
     """Pooled out-of-fold predictions with every quantity fixed at the fold origin.
 
     threshold_mode: 'expanding' -> q-quantile of `target` over history published by the origin
                     (dates <= origin - delay; primary); 'full' -> the original single
                     full-sample quantile (retrospective, for comparison only); 'fixed'.
     delay: outcome-publication delay in days (default DELAY).
+    inner_thr: if True, tuned estimators relabel each inner split with the threshold published by
+               that inner validation origin (sensitivity); default False uses the outer fold's c_k.
     """
     delay = DELAY if delay is None else delay
     d = make_sup(df, feats, lead, target=target, date_col=date_col, step_days=step_days)
@@ -262,7 +264,9 @@ def prospective_oof(df, feats, lead, make_est=lambda: base_logistic(0.5), calib=
             row["skipped"] = "too few training events"; meta.append(row); continue
         Xa, Xb = a[feats].copy(), b[feats].copy()
         Xa.index = pd.DatetimeIndex(a[date_col].values); Xb.index = pd.DatetimeIndex(b[date_col].values)
-        CTX.update(lead=lead, fold=fi, delay=delay, step_days=step_days, tag=tag)
+        CTX.update(lead=lead, fold=fi, delay=delay, step_days=step_days, tag=tag, inner_thr=inner_thr, q=q,
+                   yval=pd.Series(a["y_val"].values, index=pd.DatetimeIndex(a[date_col].values)),
+                   hist=hist.loc[hist[date_col] <= avail, [date_col, target]].dropna().rename(columns={date_col: "date", target: "v"}))
         if calib == "platt_temporal":
             pb, used = platt_temporal(make_est, Xa, ya, Xb)
         elif calib == "platt_cv3":

@@ -1,0 +1,5 @@
+model,searches,defaults,default_setting
+dlnm_C,45,5,C = 0.5
+gam_C,45,5,C = 0.5
+gbm,45,5,"depth 3, 100 trees, learning rate 0.1 (scikit-learn defaults)"
+logistic_C,45,5,C = 0.5

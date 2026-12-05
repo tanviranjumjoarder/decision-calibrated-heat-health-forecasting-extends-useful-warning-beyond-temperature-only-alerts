@@ -11,7 +11,7 @@ from sklearn.metrics import brier_score_loss
 from common import *
 
 np.random.seed(SEED)
-from models import Tuned, TUNE_LOG, C_GRID, GBM_GRID, GAM_COLS, add_crossbasis, gam_est, gbm_est
+from models import Tuned, TUNE_LOG, INNER_LOG, C_GRID, GBM_GRID, GAM_COLS, add_crossbasis, gam_est, gbm_est
 
 P2, CB = add_crossbasis(P)
 MM = M.merge(P2[["date"] + CB], on="date", how="left")
@@ -67,6 +67,7 @@ for L in LEADS:
 perf = pd.DataFrame(perf); dnb = pd.DataFrame(dnb_rows); metas = pd.concat(metas)
 save(perf, "R1_model_performance.csv"); save(dnb, "R1_netbenefit_differences.csv")
 save(metas, "R1_fold_origins_thresholds.csv"); save(pd.DataFrame(TUNE_LOG), "R1_tuning_log.csv")
+save(pd.DataFrame(INNER_LOG), "R1_inner_split_log.csv")
 
 # --- does calibration help? calibrated versus uncalibrated fits on identical test rows
 cal = []

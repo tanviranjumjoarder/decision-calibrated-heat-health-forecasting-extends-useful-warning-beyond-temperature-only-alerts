@@ -1,52 +1,51 @@
-# F4 — Data Sources Manifest (GB pilot)
+# Data sources
 
-Every source below is **Open Government Licence or free public API** — no credentialing.
-Status legend: ✅ verified fetch (tested 2026-07-10) · 🟩 open download, loader documented · 🟨 needs free registration / Kaggle "Add Data".
+All data used in the article are aggregate, openly licensed and available without credentials. The exact
+files read by the code, with retrieval dates and SHA-256 hashes, are listed in `data/MANIFEST.csv`. This note
+describes where each series comes from and how it was retrieved.
 
-## Daily backbone — fetched over open APIs (no account) ✅
+## England (daily)
 
-| Layer | Source | Endpoint | Resolution | Verified span |
-|---|---|---|---|---|
-| Climate | **HadCET** daily mean/min/max (Met Office) | `https://www.metoffice.gov.uk/hadobs/hadcet/data/{meantemp,mintemp,maxtemp}_daily_totals.txt` | daily | mean 1772→now; min/max 1878→now |
-| Grid | **NESO Historic Demand** (ND, TSD, England&Wales, embedded wind/solar) | datapackage: `https://api.neso.energy/api/3/action/package_show?id=historic-demand-data` → per-year CSV resources | ½-hourly → daily | 2009 → now |
-| Health | **UKHSA dashboard** heat/sunstroke **ED** counts + baseline | `.../topics/heat-or-sunstroke/.../metrics/heat-or-sunstroke_syndromic_emergencyDepartment_countsByDay` | **daily** | **2024-07-07 → present** |
-| Health | **UKHSA dashboard** **NHS 111** heat calls + baseline | `.../topics/heat-or-sunburn/.../heat-or-sunburn_syndromic_NHS111triagedcalls_countsByDay` | daily | 2024-07-07 → present |
-| Health | **UKHSA dashboard** **GP-in-hours** heat rate | `.../topics/heat-or-sunstroke/.../heat-or-sunstroke_syndromic_GPInHours_rateByDay` | daily | 2024-07-06 → present |
-| Carbon | **GB Carbon Intensity API** (national actual gCO₂/kWh) | `https://api.carbonintensity.org.uk/intensity/{from}/{to}` (≤14-day chunks, no auth) | ½-hourly → daily | 2018 → now |
-
-**UKHSA API base:** `https://api.ukhsa-dashboard.data.gov.uk` — theme `climate_and_environment` → sub-theme `seasonal_environmental`. Geography types available: **Nation (England)** and **UKHSA Region** (→ enables the spatial/equity layer N13). No API key. Paginated (`page_size`, `next`).
-
-## Long-history + enrichment — open download, loader documented 🟩
-
-| Layer | Source | How to get | Resolution |
+| Series | Provider and licence | How it was retrieved | Used for |
 |---|---|---|---|
-| Health (mortality) | **ONS weekly deaths** (England & Wales, by age/sex/region/**IMD**) | ONS dataset `weeklyprovisionalfiguresondeathsregisteredinenglandandwales` (xlsx/csv) | weekly, ~2010→ |
-| Health (mortality) | **ONS excess mortality during heat-periods (UKHSA)** | ONS dataset `estimatedexcessmortality…heatperiodsenglandukhsa` (xlsx) | per heat-period, 65+ |
-| Health (mortality) | **UKHSA Heat Mortality reports** daily heat-associated deaths | report tables (Table 1 = deaths/day by episode; Fig 1 = daily deaths + CET) — extract | daily-in-episode, 2016→ |
-| Grid (stress) | **NESO margin / operating reserve (OPMR)** | NESO Data Portal datapackage (de-rated margin / reserve requirement) | daily/settlement |
-| Equity | **English Indices of Deprivation 2019 (IMD)** | GOV.UK `english-indices-of-deprivation-2019` / OpenDataCommunities (csv) | LSOA/LA (static) |
+| Heat or sunstroke ED attendances and the expected (baseline) count, England, daily from 7 July 2024 | UK Health Security Agency data dashboard, Emergency Department Syndromic Surveillance System (Open Government Licence) | Dashboard API, theme `climate_and_environment`, sub-theme `seasonal_environmental`, topic `heat-or-sunstroke`, metric `heat-or-sunstroke_syndromic_emergencyDepartment_countsByDay` and its baseline. No key is needed; results are paginated. | Health outcome and excess (observed minus expected) |
+| Daily maximum and mean temperature, central England | Met Office Hadley Centre Central England Temperature, HadCET (Open Government Licence) | `https://www.metoffice.gov.uk/hadobs/hadcet/data/` daily totals files | Temperature predictors |
+| Day-ahead national surplus and daily peak demand, Great Britain | National Energy System Operator (NESO) historic demand and operating plan data (Open Government Licence) | NESO data portal, package `historic-demand-data`, per-year CSV files | Grid stress variables |
+| Apparent temperature and relative humidity at 52.5° N, 1.9° W | ERA5 reanalysis through the Open-Meteo archive API (CC BY 4.0) | `https://archive-api.open-meteo.com/v1/archive` | Humidity sensitivity analysis |
+| Hourly 2-m temperature forecasts of the ECMWF IFS 0.25° model at the same point, fixed leads of 1 to 7 days | Open-Meteo Previous Runs API (CC BY 4.0) | Hourly values with valid time and model identifier on every row | Forecast-driven alerts |
 
-## Needs free registration or Kaggle "Add Data" 🟨
+The development snapshot of the daily England panel is `results/f4_daily_panel.csv` (data to 28 June 2026).
+The 2026 hold-out files in `data/holdout_2026/` were downloaded after the hold-out protocol was committed;
+each has a `.meta.json` file with its retrieval time and hash.
 
-| Layer | Source | Access | Why |
+## Spain (weekly)
+
+| Series | Provider and licence | How it was retrieved | Used for |
 |---|---|---|---|
-| Climate | **ERA5 / ERA5-HEAT (UTCI)** — humidity, dewpoint, heat index | Kaggle `lviameinhardt/temperature-era5` (Add Data) **or** free CDS API key | HadCET has no humidity; needed for heat-index / UTCI |
-| Climate | **HadUK-Grid** gridded/regional daily temp | CEDA free registration | sub-national resolution for spatial coupling (N13) |
-| Grid (alt) | GB demand on **Kaggle** | `tomfarnell/national-grid-energy-consumption-2009-2025` (Add Data) | offline alternative if NESO API is slow |
+| Weekly all-cause deaths, Spain, 2015 to 2026 | Eurostat, dataset `demo_r_mwk_ts` (CC BY 4.0) | Eurostat bulk download | Health outcome, Serfling baseline and excess |
+| Daily maximum temperature, apparent temperature and relative humidity for Madrid, Barcelona, Valencia and Seville, weighted by population | ERA5 through the Open-Meteo archive API (CC BY 4.0) | Same endpoint as above, one call per city | Temperature predictors |
+| National electricity demand, daily, aggregated to weekly peaks | Red Eléctrica de España, REData API (open) | REData API | Grid variable |
 
-## Binding constraint (from the Phase 0 audit)
+The Spanish snapshot is `results/phase10_spain_weekly.csv`.
 
-- **Daily multi-outcome health** (ED + 111 + GP) exists only **2024-07 → present (~2 summers)** → use **zero/few-shot pretrained TSFMs (N6)**, not from-scratch supervised training, for the daily model.
-- **Long-history coupling** (temperature ↔ grid demand ↔ ONS weekly mortality) is modelable **2009–2026**.
-- Design implication: a **two-track model** — long-history weekly/annual coupling backbone + a recent daily high-resolution overlay for the compound-day alert (N5).
+## Context panel (Supplementary material only)
 
-## Blocked — do NOT plan around (record only)
+The fourteen-country panel uses Eurostat weekly deaths and ERA5 temperature for one city per country,
+2015 to 2024. It is used only as context for the heat–mortality association. Its raw downloads were not
+archived; the aggregate table `results/phase11_multicountry.csv` was produced by the original notebook in
+`legacy/`. The same applies to the regional coupling table (`results/phase9_regional_coupling.csv`, UKHSA
+regional ED series) and the deprivation table (`results/phase6_equity_by_decile.csv`, ONS weekly deaths by
+Index of Multiple Deprivation decile). None of the conclusions of the article depends on these three tables.
 
-- **MCC Network** (multi-country mortality) — consortium/membership only.
-- **Raw NSSP / ESSENCE / BioSense** (US) — restricted to public-health officials. (US path is Paper 2 anyway.)
+## Sources used only by the original submission
 
-## Data-hygiene notes
+The code in `legacy/` also downloaded NHS 111 heat calls and GP in-hours heat consultation rates from the
+UKHSA dashboard, national carbon intensity from the GB Carbon Intensity API, ONS weekly deaths by deprivation
+decile, and the English Indices of Deprivation 2019. These series are not used in the revised analyses.
 
-- NESO 2026 demand CSV can contain forward-dated settlement rows → **cap demand at `today`** before modelling.
-- HadCET min/max start 1878 (mean starts 1772) — align on the common window per task.
-- UKHSA `baseline*` series give the expected count → build **excess** = observed − baseline for the health-red-day label.
+## Notes
+
+- NESO demand files can contain forward-dated settlement rows. The loader drops rows after the retrieval date.
+- HadCET daily maximum and minimum series start in 1878; the daily mean series starts in 1772.
+- The UKHSA baseline series gives the expected count for each day. The health excess is the observed count
+  minus this baseline.

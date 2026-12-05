@@ -1,0 +1,5 @@
+model,searches,defaults
+dlnm_C,45,5
+gam_C,45,5
+gbm,45,5
+logistic_C,45,5

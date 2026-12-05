@@ -1,1261 +1,1153 @@
-model,lead_weeks,monday,y,p
-Proposed (temperature + calendar),1,2017-06-05,1,0.23873574862509564
-Proposed (temperature + calendar),1,2017-06-12,1,0.2582631726123119
-Proposed (temperature + calendar),1,2017-06-19,0,0.2832997767211536
-Proposed (temperature + calendar),1,2017-06-26,0,0.2687104001248048
-Proposed (temperature + calendar),1,2017-07-03,0,0.23450737717776104
-Proposed (temperature + calendar),1,2017-07-10,0,0.22133873129543424
-Proposed (temperature + calendar),1,2017-07-17,0,0.26397338194241166
-Proposed (temperature + calendar),1,2017-07-24,1,0.20897742761401436
-Proposed (temperature + calendar),1,2017-07-31,0,0.19929355682953073
-Proposed (temperature + calendar),1,2017-08-07,0,0.24922123898154533
-Proposed (temperature + calendar),1,2017-08-14,0,0.1774671357301575
-Proposed (temperature + calendar),1,2017-08-21,0,0.19626838206823996
-Proposed (temperature + calendar),1,2017-08-28,0,0.22360003989851115
-Proposed (temperature + calendar),1,2017-09-04,0,0.1718622574506311
-Proposed (temperature + calendar),1,2017-09-11,1,0.1539917973317817
-Proposed (temperature + calendar),1,2017-09-18,1,0.18596761670190312
-Proposed (temperature + calendar),1,2017-09-25,1,0.19407274900181834
-Proposed (temperature + calendar),1,2018-06-04,0,0.111250327685443
-Proposed (temperature + calendar),1,2018-06-11,0,0.11033066615200167
-Proposed (temperature + calendar),1,2018-06-18,0,0.12058609098501184
-Proposed (temperature + calendar),1,2018-06-25,0,0.12467800352497821
-Proposed (temperature + calendar),1,2018-07-02,0,0.15128753671369924
-Proposed (temperature + calendar),1,2018-07-09,0,0.17265510405809706
-Proposed (temperature + calendar),1,2018-07-16,0,0.15225314069147702
-Proposed (temperature + calendar),1,2018-07-23,0,0.17498045292409817
-Proposed (temperature + calendar),1,2018-07-30,1,0.2390817083139947
-Proposed (temperature + calendar),1,2018-08-06,0,0.17205130608054367
-Proposed (temperature + calendar),1,2018-08-13,0,0.12852284018734245
-Proposed (temperature + calendar),1,2018-08-20,0,0.134564476370546
-Proposed (temperature + calendar),1,2018-08-27,0,0.11913676576235761
-Proposed (temperature + calendar),1,2018-09-03,0,0.11613148940916383
-Proposed (temperature + calendar),1,2018-09-10,0,0.13097469395194336
-Proposed (temperature + calendar),1,2018-09-17,0,0.12877429501473814
-Proposed (temperature + calendar),1,2018-09-24,0,0.13218658788457646
-Proposed (temperature + calendar),1,2019-06-03,0,0.09804421262170822
-Proposed (temperature + calendar),1,2019-06-10,0,0.07067665709380878
-Proposed (temperature + calendar),1,2019-06-17,0,0.10144609564903638
-Proposed (temperature + calendar),1,2019-06-24,1,0.2496060576426676
-Proposed (temperature + calendar),1,2019-07-01,0,0.07004341515572145
-Proposed (temperature + calendar),1,2019-07-08,0,0.11351218807095138
-Proposed (temperature + calendar),1,2019-07-15,0,0.09137868072602441
-Proposed (temperature + calendar),1,2019-07-22,0,0.1109596667549732
-Proposed (temperature + calendar),1,2019-07-29,0,0.08843678373107673
-Proposed (temperature + calendar),1,2019-08-05,0,0.10328730130791759
-Proposed (temperature + calendar),1,2019-08-12,0,0.10910587442600182
-Proposed (temperature + calendar),1,2019-08-19,0,0.10027988631776404
-Proposed (temperature + calendar),1,2019-08-26,0,0.12476264586002805
-Proposed (temperature + calendar),1,2019-09-02,0,0.11325511110466012
-Proposed (temperature + calendar),1,2019-09-09,0,0.1115623310062586
-Proposed (temperature + calendar),1,2019-09-16,0,0.12585665571389007
-Proposed (temperature + calendar),1,2019-09-23,0,0.15501698741763106
-Proposed (temperature + calendar),1,2019-09-30,0,0.1583525166020149
-Proposed (temperature + calendar),1,2023-06-05,0,0.148009651566883
-Proposed (temperature + calendar),1,2023-06-12,0,0.2563062740823534
-Proposed (temperature + calendar),1,2023-06-19,0,0.3575259465253881
-Proposed (temperature + calendar),1,2023-06-26,0,0.36213749017099506
-Proposed (temperature + calendar),1,2023-07-03,0,0.3016901971408337
-Proposed (temperature + calendar),1,2023-07-10,0,0.3616072179472441
-Proposed (temperature + calendar),1,2023-07-17,0,0.44803513806718803
-Proposed (temperature + calendar),1,2023-07-24,0,0.3795511345739506
-Proposed (temperature + calendar),1,2023-07-31,0,0.40985020011497775
-Proposed (temperature + calendar),1,2023-08-07,1,0.5325152643285066
-Proposed (temperature + calendar),1,2023-08-14,1,0.5429671261348983
-Proposed (temperature + calendar),1,2023-08-21,1,0.6262331414339731
-Proposed (temperature + calendar),1,2023-08-28,1,0.3964538598464384
-Proposed (temperature + calendar),1,2023-09-04,0,0.28977684685851207
-Proposed (temperature + calendar),1,2023-09-11,0,0.2996238617849106
-Proposed (temperature + calendar),1,2023-09-18,1,0.28113606823974036
-Proposed (temperature + calendar),1,2023-09-25,1,0.49835225972540265
-Proposed (temperature + calendar),1,2024-06-03,0,0.2474526434545278
-Proposed (temperature + calendar),1,2024-06-10,0,0.12627915159561823
-Proposed (temperature + calendar),1,2024-06-17,0,0.13100022349340246
-Proposed (temperature + calendar),1,2024-06-24,0,0.16842790827522025
-Proposed (temperature + calendar),1,2024-07-01,0,0.20554985754150987
-Proposed (temperature + calendar),1,2024-07-08,0,0.2690722510703114
-Proposed (temperature + calendar),1,2024-07-15,0,0.36656497921366
-Proposed (temperature + calendar),1,2024-07-22,1,0.41243641534903924
-Proposed (temperature + calendar),1,2024-07-29,1,0.5297538847264301
-Proposed (temperature + calendar),1,2024-08-05,0,0.48774559939509193
-Proposed (temperature + calendar),1,2024-08-12,0,0.42294221533883203
-Proposed (temperature + calendar),1,2024-08-19,0,0.4375762454794871
-Proposed (temperature + calendar),1,2024-08-26,0,0.4425824262716663
-Proposed (temperature + calendar),1,2024-09-02,0,0.34657862075435925
-Proposed (temperature + calendar),1,2024-09-09,0,0.31713459926798626
-Proposed (temperature + calendar),1,2024-09-16,0,0.4061625232586872
-Proposed (temperature + calendar),1,2024-09-23,1,0.3386587607187219
-Proposed (temperature + calendar),1,2024-09-30,0,0.42904087472152835
-Proposed (temperature + calendar),1,2025-06-02,0,0.1439828115009825
-Proposed (temperature + calendar),1,2025-06-09,0,0.16950827960426687
-Proposed (temperature + calendar),1,2025-06-16,1,0.29341125954599073
-Proposed (temperature + calendar),1,2025-06-23,1,0.4988096688192785
-Proposed (temperature + calendar),1,2025-06-30,0,0.4500983837340244
-Proposed (temperature + calendar),1,2025-07-07,0,0.20017015118224135
-Proposed (temperature + calendar),1,2025-07-14,0,0.31624380495728516
-Proposed (temperature + calendar),1,2025-07-21,0,0.22872411867443074
-Proposed (temperature + calendar),1,2025-07-28,0,0.23169619176977244
-Proposed (temperature + calendar),1,2025-08-04,1,0.4830199225181209
-Proposed (temperature + calendar),1,2025-08-11,1,0.7709520648599435
-Proposed (temperature + calendar),1,2025-08-18,0,0.5788980809782508
-Proposed (temperature + calendar),1,2025-08-25,0,0.4197938470680775
-Proposed (temperature + calendar),1,2025-09-01,0,0.3201522470570059
-Proposed (temperature + calendar),1,2025-09-08,0,0.2311413520239318
-Proposed (temperature + calendar),1,2025-09-15,0,0.4808554488311126
-Proposed (temperature + calendar),1,2025-09-22,1,0.17542779875388925
-Proposed (temperature + calendar),1,2025-09-29,0,0.35361583816958525
-Temp-only: weekly Tmax,1,2017-06-05,1,0.15699892800625256
-Temp-only: weekly Tmax,1,2017-06-12,1,0.24818113204460465
-Temp-only: weekly Tmax,1,2017-06-19,0,0.24897870794846946
-Temp-only: weekly Tmax,1,2017-06-26,0,0.2060529627798978
-Temp-only: weekly Tmax,1,2017-07-03,0,0.1494890974690131
-Temp-only: weekly Tmax,1,2017-07-10,0,0.2276474018378275
-Temp-only: weekly Tmax,1,2017-07-17,0,0.2403501162677211
-Temp-only: weekly Tmax,1,2017-07-24,1,0.19384004901525556
-Temp-only: weekly Tmax,1,2017-07-31,0,0.29135122220174164
-Temp-only: weekly Tmax,1,2017-08-07,0,0.2679990862888046
-Temp-only: weekly Tmax,1,2017-08-14,0,0.22413043777710226
-Temp-only: weekly Tmax,1,2017-08-21,0,0.2222655511877044
-Temp-only: weekly Tmax,1,2017-08-28,0,0.21251819533966265
-Temp-only: weekly Tmax,1,2017-09-04,0,0.16329184931308016
-Temp-only: weekly Tmax,1,2017-09-11,1,0.15862033792558436
-Temp-only: weekly Tmax,1,2017-09-18,1,0.19156015550124916
-Temp-only: weekly Tmax,1,2017-09-25,1,0.20267901313297357
-Temp-only: weekly Tmax,1,2018-06-04,0,0.2502026081485958
-Temp-only: weekly Tmax,1,2018-06-11,0,0.14651348665817462
-Temp-only: weekly Tmax,1,2018-06-18,0,0.1024426050425898
-Temp-only: weekly Tmax,1,2018-06-25,0,0.09366609943952277
-Temp-only: weekly Tmax,1,2018-07-02,0,0.10533456535682217
-Temp-only: weekly Tmax,1,2018-07-09,0,0.12927614503137477
-Temp-only: weekly Tmax,1,2018-07-16,0,0.09304298968834886
-Temp-only: weekly Tmax,1,2018-07-23,0,0.11340587501931816
-Temp-only: weekly Tmax,1,2018-07-30,1,0.32627257172835405
-Temp-only: weekly Tmax,1,2018-08-06,0,0.21633484191740862
-Temp-only: weekly Tmax,1,2018-08-13,0,0.09943652875368221
-Temp-only: weekly Tmax,1,2018-08-20,0,0.11115305934165966
-Temp-only: weekly Tmax,1,2018-08-27,0,0.10052487280264866
-Temp-only: weekly Tmax,1,2018-09-03,0,0.09273915638259989
-Temp-only: weekly Tmax,1,2018-09-10,0,0.09927736208889548
-Temp-only: weekly Tmax,1,2018-09-17,0,0.0970549110575723
-Temp-only: weekly Tmax,1,2018-09-24,0,0.09039996925015253
-Temp-only: weekly Tmax,1,2019-06-03,0,0.06933297200974031
-Temp-only: weekly Tmax,1,2019-06-10,0,0.04772148971354443
-Temp-only: weekly Tmax,1,2019-06-17,0,0.1235409093707213
-Temp-only: weekly Tmax,1,2019-06-24,1,0.5370960502492561
-Temp-only: weekly Tmax,1,2019-07-01,0,0.06285316603049317
-Temp-only: weekly Tmax,1,2019-07-08,0,0.18704508724317548
-Temp-only: weekly Tmax,1,2019-07-15,0,0.11201989983570652
-Temp-only: weekly Tmax,1,2019-07-22,0,0.1749153472558835
-Temp-only: weekly Tmax,1,2019-07-29,0,0.08990017087926379
-Temp-only: weekly Tmax,1,2019-08-05,0,0.1240827920716054
-Temp-only: weekly Tmax,1,2019-08-12,0,0.12159787106956559
-Temp-only: weekly Tmax,1,2019-08-19,0,0.07803310883124147
-Temp-only: weekly Tmax,1,2019-08-26,0,0.12107531973198475
-Temp-only: weekly Tmax,1,2019-09-02,0,0.07064324748160633
-Temp-only: weekly Tmax,1,2019-09-09,0,0.05012754928364366
-Temp-only: weekly Tmax,1,2019-09-16,0,0.05369728435354226
-Temp-only: weekly Tmax,1,2019-09-23,0,0.0805175021975321
-Temp-only: weekly Tmax,1,2019-09-30,0,0.06253578779380646
-Temp-only: weekly Tmax,1,2023-06-05,0,0.24032961739438155
-Temp-only: weekly Tmax,1,2023-06-12,0,0.32160649575845074
-Temp-only: weekly Tmax,1,2023-06-19,0,0.3965587169371334
-Temp-only: weekly Tmax,1,2023-06-26,0,0.4104413298965572
-Temp-only: weekly Tmax,1,2023-07-03,0,0.3768313206117988
-Temp-only: weekly Tmax,1,2023-07-10,0,0.402115537301949
-Temp-only: weekly Tmax,1,2023-07-17,0,0.4464208721430065
-Temp-only: weekly Tmax,1,2023-07-24,0,0.409338871381707
-Temp-only: weekly Tmax,1,2023-07-31,0,0.4049882769312901
-Temp-only: weekly Tmax,1,2023-08-07,1,0.45454040238543314
-Temp-only: weekly Tmax,1,2023-08-14,1,0.4516859698260038
-Temp-only: weekly Tmax,1,2023-08-21,1,0.477561773344856
-Temp-only: weekly Tmax,1,2023-08-28,1,0.3548698324432598
-Temp-only: weekly Tmax,1,2023-09-04,0,0.27213301555818353
-Temp-only: weekly Tmax,1,2023-09-11,0,0.2553465123807592
-Temp-only: weekly Tmax,1,2023-09-18,1,0.24353557312879592
-Temp-only: weekly Tmax,1,2023-09-25,1,0.2819996686215403
-Temp-only: weekly Tmax,1,2024-06-03,0,0.30383932120856894
-Temp-only: weekly Tmax,1,2024-06-10,0,0.2515333825133516
-Temp-only: weekly Tmax,1,2024-06-17,0,0.2614978744999113
-Temp-only: weekly Tmax,1,2024-06-24,0,0.28638476365673654
-Temp-only: weekly Tmax,1,2024-07-01,0,0.30740271515968853
-Temp-only: weekly Tmax,1,2024-07-08,0,0.337859601041649
-Temp-only: weekly Tmax,1,2024-07-15,0,0.37657347696206894
-Temp-only: weekly Tmax,1,2024-07-22,1,0.3897796002078093
-Temp-only: weekly Tmax,1,2024-07-29,1,0.42462150406587584
-Temp-only: weekly Tmax,1,2024-08-05,0,0.3978019383387328
-Temp-only: weekly Tmax,1,2024-08-12,0,0.3569503609269187
-Temp-only: weekly Tmax,1,2024-08-19,0,0.34211007015131245
-Temp-only: weekly Tmax,1,2024-08-26,0,0.32484668707036474
-Temp-only: weekly Tmax,1,2024-09-02,0,0.27776612095605496
-Temp-only: weekly Tmax,1,2024-09-09,0,0.2539813819840268
-Temp-only: weekly Tmax,1,2024-09-16,0,0.26120702263631773
-Temp-only: weekly Tmax,1,2024-09-23,1,0.23360570735828223
-Temp-only: weekly Tmax,1,2024-09-30,0,0.24073863387272565
-Temp-only: weekly Tmax,1,2025-06-02,0,0.2323344036998484
-Temp-only: weekly Tmax,1,2025-06-09,0,0.258865806101313
-Temp-only: weekly Tmax,1,2025-06-16,1,0.34130091317683386
-Temp-only: weekly Tmax,1,2025-06-23,1,0.45013238458978017
-Temp-only: weekly Tmax,1,2025-06-30,0,0.43611779244302756
-Temp-only: weekly Tmax,1,2025-07-07,0,0.30371218143524986
-Temp-only: weekly Tmax,1,2025-07-14,0,0.35625729252920196
-Temp-only: weekly Tmax,1,2025-07-21,0,0.3048928744955481
-Temp-only: weekly Tmax,1,2025-07-28,0,0.2908379629558766
-Temp-only: weekly Tmax,1,2025-08-04,1,0.39214260340965074
-Temp-only: weekly Tmax,1,2025-08-11,1,0.5228660775487222
-Temp-only: weekly Tmax,1,2025-08-18,0,0.4006745187466782
-Temp-only: weekly Tmax,1,2025-08-25,0,0.29862359819580825
-Temp-only: weekly Tmax,1,2025-09-01,0,0.23378228659982989
-Temp-only: weekly Tmax,1,2025-09-08,0,0.18008736433609465
-Temp-only: weekly Tmax,1,2025-09-15,0,0.23538448647912139
-Temp-only: weekly Tmax,1,2025-09-22,1,0.13106840311483212
-Temp-only: weekly Tmax,1,2025-09-29,0,0.15760426305846897
-Temp-only: Tmax + cumulative heat,1,2017-06-05,1,0.15524191595229195
-Temp-only: Tmax + cumulative heat,1,2017-06-12,1,0.24599658368231248
-Temp-only: Tmax + cumulative heat,1,2017-06-19,0,0.2502954194805063
-Temp-only: Tmax + cumulative heat,1,2017-06-26,0,0.20285907293893288
-Temp-only: Tmax + cumulative heat,1,2017-07-03,0,0.15233071923223163
-Temp-only: Tmax + cumulative heat,1,2017-07-10,0,0.22203608875711278
-Temp-only: Tmax + cumulative heat,1,2017-07-17,0,0.240740305928292
-Temp-only: Tmax + cumulative heat,1,2017-07-24,1,0.19605759794557512
-Temp-only: Tmax + cumulative heat,1,2017-07-31,0,0.2849455809831542
-Temp-only: Tmax + cumulative heat,1,2017-08-07,0,0.2686870567495828
-Temp-only: Tmax + cumulative heat,1,2017-08-14,0,0.2247614282468767
-Temp-only: Tmax + cumulative heat,1,2017-08-21,0,0.2238791274247444
-Temp-only: Tmax + cumulative heat,1,2017-08-28,0,0.20749954297105533
-Temp-only: Tmax + cumulative heat,1,2017-09-04,0,0.16545471178992044
-Temp-only: Tmax + cumulative heat,1,2017-09-11,1,0.16088322565891564
-Temp-only: Tmax + cumulative heat,1,2017-09-18,1,0.19127387792622075
-Temp-only: Tmax + cumulative heat,1,2017-09-25,1,0.20367439356543715
-Temp-only: Tmax + cumulative heat,1,2018-06-04,0,0.23604298635287727
-Temp-only: Tmax + cumulative heat,1,2018-06-11,0,0.14235124464458726
-Temp-only: Tmax + cumulative heat,1,2018-06-18,0,0.10134495151117247
-Temp-only: Tmax + cumulative heat,1,2018-06-25,0,0.09340722541597035
-Temp-only: Tmax + cumulative heat,1,2018-07-02,0,0.10456939328158948
-Temp-only: Tmax + cumulative heat,1,2018-07-09,0,0.12836803793902915
-Temp-only: Tmax + cumulative heat,1,2018-07-16,0,0.09337486971693494
-Temp-only: Tmax + cumulative heat,1,2018-07-23,0,0.11233550491727069
-Temp-only: Tmax + cumulative heat,1,2018-07-30,1,0.3209081848808463
-Temp-only: Tmax + cumulative heat,1,2018-08-06,0,0.2218536156248758
-Temp-only: Tmax + cumulative heat,1,2018-08-13,0,0.10096274016847256
-Temp-only: Tmax + cumulative heat,1,2018-08-20,0,0.11042042185510548
-Temp-only: Tmax + cumulative heat,1,2018-08-27,0,0.10052594778958025
-Temp-only: Tmax + cumulative heat,1,2018-09-03,0,0.09144891868818066
-Temp-only: Tmax + cumulative heat,1,2018-09-10,0,0.09903655589804494
-Temp-only: Tmax + cumulative heat,1,2018-09-17,0,0.096390737686889
-Temp-only: Tmax + cumulative heat,1,2018-09-24,0,0.08979004468121028
-Temp-only: Tmax + cumulative heat,1,2019-06-03,0,0.06959523369366129
-Temp-only: Tmax + cumulative heat,1,2019-06-10,0,0.0491993973811243
-Temp-only: Tmax + cumulative heat,1,2019-06-17,0,0.12099916434850651
-Temp-only: Tmax + cumulative heat,1,2019-06-24,1,0.523299646407098
-Temp-only: Tmax + cumulative heat,1,2019-07-01,0,0.06502936070565109
-Temp-only: Tmax + cumulative heat,1,2019-07-08,0,0.1841987898725098
-Temp-only: Tmax + cumulative heat,1,2019-07-15,0,0.11257605987156853
-Temp-only: Tmax + cumulative heat,1,2019-07-22,0,0.17353836774715084
-Temp-only: Tmax + cumulative heat,1,2019-07-29,0,0.09103057196310187
-Temp-only: Tmax + cumulative heat,1,2019-08-05,0,0.12354518644917205
-Temp-only: Tmax + cumulative heat,1,2019-08-12,0,0.12131601324745922
-Temp-only: Tmax + cumulative heat,1,2019-08-19,0,0.07883699208963264
-Temp-only: Tmax + cumulative heat,1,2019-08-26,0,0.11994517570335857
-Temp-only: Tmax + cumulative heat,1,2019-09-02,0,0.07142700455210607
-Temp-only: Tmax + cumulative heat,1,2019-09-09,0,0.051579344821247736
-Temp-only: Tmax + cumulative heat,1,2019-09-16,0,0.05472634001132807
-Temp-only: Tmax + cumulative heat,1,2019-09-23,0,0.08006830474354866
-Temp-only: Tmax + cumulative heat,1,2019-09-30,0,0.06308120741586998
-Temp-only: Tmax + cumulative heat,1,2023-06-05,0,0.24203165923468994
-Temp-only: Tmax + cumulative heat,1,2023-06-12,0,0.32160774380104734
-Temp-only: Tmax + cumulative heat,1,2023-06-19,0,0.3955555203853369
-Temp-only: Tmax + cumulative heat,1,2023-06-26,0,0.40929947427633734
-Temp-only: Tmax + cumulative heat,1,2023-07-03,0,0.37603596135135237
-Temp-only: Tmax + cumulative heat,1,2023-07-10,0,0.4010556332740967
-Temp-only: Tmax + cumulative heat,1,2023-07-17,0,0.4449604418503686
-Temp-only: Tmax + cumulative heat,1,2023-07-24,0,0.40820664169582743
-Temp-only: Tmax + cumulative heat,1,2023-07-31,0,0.40389907345079656
-Temp-only: Tmax + cumulative heat,1,2023-08-07,1,0.45301172486494296
-Temp-only: Tmax + cumulative heat,1,2023-08-14,1,0.45018103759657485
-Temp-only: Tmax + cumulative heat,1,2023-08-21,1,0.47585307491812295
-Temp-only: Tmax + cumulative heat,1,2023-08-28,1,0.354445650920431
-Temp-only: Tmax + cumulative heat,1,2023-09-04,0,0.27319209712307607
-Temp-only: Tmax + cumulative heat,1,2023-09-11,0,0.2568412761570081
-Temp-only: Tmax + cumulative heat,1,2023-09-18,1,0.2456226213528749
-Temp-only: Tmax + cumulative heat,1,2023-09-25,1,0.2827610871162754
-Temp-only: Tmax + cumulative heat,1,2024-06-03,0,0.3037969708312214
-Temp-only: Tmax + cumulative heat,1,2024-06-10,0,0.2525451312289062
-Temp-only: Tmax + cumulative heat,1,2024-06-17,0,0.262514872711586
-Temp-only: Tmax + cumulative heat,1,2024-06-24,0,0.28674957429068143
-Temp-only: Tmax + cumulative heat,1,2024-07-01,0,0.30724738788373435
-Temp-only: Tmax + cumulative heat,1,2024-07-08,0,0.3371651857235713
-Temp-only: Tmax + cumulative heat,1,2024-07-15,0,0.3753157199481872
-Temp-only: Tmax + cumulative heat,1,2024-07-22,1,0.38831539744293725
-Temp-only: Tmax + cumulative heat,1,2024-07-29,1,0.4227872348814117
-Temp-only: Tmax + cumulative heat,1,2024-08-05,0,0.39619629511117677
-Temp-only: Tmax + cumulative heat,1,2024-08-12,0,0.35586810865257607
-Temp-only: Tmax + cumulative heat,1,2024-08-19,0,0.34127542448655196
-Temp-only: Tmax + cumulative heat,1,2024-08-26,0,0.32427974232425877
-Temp-only: Tmax + cumulative heat,1,2024-09-02,0,0.2780847738150602
-Temp-only: Tmax + cumulative heat,1,2024-09-09,0,0.2550137508783071
-Temp-only: Tmax + cumulative heat,1,2024-09-16,0,0.2621846527142448
-Temp-only: Tmax + cumulative heat,1,2024-09-23,1,0.23536922783317984
-Temp-only: Tmax + cumulative heat,1,2024-09-30,0,0.24254774862338802
-Temp-only: Tmax + cumulative heat,1,2025-06-02,0,0.23240709345892188
-Temp-only: Tmax + cumulative heat,1,2025-06-09,0,0.25844279519321117
-Temp-only: Tmax + cumulative heat,1,2025-06-16,1,0.34051830163995184
-Temp-only: Tmax + cumulative heat,1,2025-06-23,1,0.44925119565811156
-Temp-only: Tmax + cumulative heat,1,2025-06-30,0,0.4361494615968026
-Temp-only: Tmax + cumulative heat,1,2025-07-07,0,0.3043250305608583
-Temp-only: Tmax + cumulative heat,1,2025-07-14,0,0.3554602326816099
-Temp-only: Tmax + cumulative heat,1,2025-07-21,0,0.3051717426115528
-Temp-only: Tmax + cumulative heat,1,2025-07-28,0,0.2906502959951814
-Temp-only: Tmax + cumulative heat,1,2025-08-04,1,0.39115985898311895
-Temp-only: Tmax + cumulative heat,1,2025-08-11,1,0.5218591691263715
-Temp-only: Tmax + cumulative heat,1,2025-08-18,0,0.40147830881829655
-Temp-only: Tmax + cumulative heat,1,2025-08-25,0,0.2989014737756403
-Temp-only: Tmax + cumulative heat,1,2025-09-01,0,0.2339760638577945
-Temp-only: Tmax + cumulative heat,1,2025-09-08,0,0.18031445181721403
-Temp-only: Tmax + cumulative heat,1,2025-09-15,0,0.2346865700530377
-Temp-only: Tmax + cumulative heat,1,2025-09-22,1,0.13175668645048086
-Temp-only: Tmax + cumulative heat,1,2025-09-29,0,0.15718974564143057
-Seasonality only,1,2017-06-05,1,0.1474767873038033
-Seasonality only,1,2017-06-12,1,0.15987934738631182
-Seasonality only,1,2017-06-19,0,0.17361856842867832
-Seasonality only,1,2017-06-26,0,0.18755813181554304
-Seasonality only,1,2017-07-03,0,0.20009134359706326
-Seasonality only,1,2017-07-10,0,0.20966251186880658
-Seasonality only,1,2017-07-17,0,0.21526468027920065
-Seasonality only,1,2017-07-24,1,0.21662494185645864
-Seasonality only,1,2017-07-31,0,0.2140782884901041
-Seasonality only,1,2017-08-07,0,0.20832458211671093
-Seasonality only,1,2017-08-14,0,0.20026095059281
-Seasonality only,1,2017-08-21,0,0.19097972657591636
-Seasonality only,1,2017-08-28,0,0.1819005381839657
-Seasonality only,1,2017-09-04,0,0.17488177925263662
-Seasonality only,1,2017-09-11,1,0.17206812446049488
-Seasonality only,1,2017-09-18,1,0.17530458798832046
-Seasonality only,1,2017-09-25,1,0.18529222123735678
-Seasonality only,1,2018-06-04,0,0.15456298810630306
-Seasonality only,1,2018-06-11,0,0.15281959376369147
-Seasonality only,1,2018-06-18,0,0.15743865417100023
-Seasonality only,1,2018-06-25,0,0.16501513879862426
-Seasonality only,1,2018-07-02,0,0.17217270968310172
-Seasonality only,1,2018-07-09,0,0.1764682359395047
-Seasonality only,1,2018-07-16,0,0.17655147173015054
-Seasonality only,1,2018-07-23,0,0.1719837288490145
-Seasonality only,1,2018-07-30,1,0.16315522959390247
-Seasonality only,1,2018-08-06,0,0.15143983076068002
-Seasonality only,1,2018-08-13,0,0.13937569581322462
-Seasonality only,1,2018-08-20,0,0.13042030740207322
-Seasonality only,1,2018-08-27,0,0.12802659926901291
-Seasonality only,1,2018-09-03,0,0.1345016789659221
-Seasonality only,1,2018-09-10,0,0.15049339392531608
-Seasonality only,1,2018-09-17,0,0.17533374048841896
-Seasonality only,1,2018-09-24,0,0.20770730188223108
-Seasonality only,1,2019-06-03,0,0.14356231004294315
-Seasonality only,1,2019-06-10,0,0.1483430253559699
-Seasonality only,1,2019-06-17,0,0.15000523370450222
-Seasonality only,1,2019-06-24,1,0.1483946719319211
-Seasonality only,1,2019-07-01,0,0.1437080893751271
-Seasonality only,1,2019-07-08,0,0.13649584457711023
-Seasonality only,1,2019-07-15,0,0.12765143739830878
-Seasonality only,1,2019-07-22,0,0.11833698486720474
-Seasonality only,1,2019-07-29,0,0.1098070453172808
-Seasonality only,1,2019-08-05,0,0.10315866013154008
-Seasonality only,1,2019-08-12,0,0.09910699257317131
-Seasonality only,1,2019-08-19,0,0.09788956399805399
-Seasonality only,1,2019-08-26,0,0.0993240168388092
-Seasonality only,1,2019-09-02,0,0.10295791100255929
-Seasonality only,1,2019-09-09,0,0.10822516270668446
-Seasonality only,1,2019-09-16,0,0.11455752771509271
-Seasonality only,1,2019-09-23,0,0.1214431634240734
-Seasonality only,1,2019-09-30,0,0.12844747956689076
-Seasonality only,1,2023-06-05,0,0.3789738228671267
-Seasonality only,1,2023-06-12,0,0.3694637598559361
-Seasonality only,1,2023-06-19,0,0.361234092169987
-Seasonality only,1,2023-06-26,0,0.3543929757375854
-Seasonality only,1,2023-07-03,0,0.3489970986557463
-Seasonality only,1,2023-07-10,0,0.34506345052233245
-Seasonality only,1,2023-07-17,0,0.3425820030883462
-Seasonality only,1,2023-07-24,0,0.3415273001652879
-Seasonality only,1,2023-07-31,0,0.34186778771046916
-Seasonality only,1,2023-08-07,1,0.343572331247675
-Seasonality only,1,2023-08-14,1,0.34661369922408203
-Seasonality only,1,2023-08-21,1,0.35096890093022587
-Seasonality only,1,2023-08-28,1,0.35661628308775484
-Seasonality only,1,2023-09-04,0,0.3635293557853035
-Seasonality only,1,2023-09-11,0,0.37166757211103874
-Seasonality only,1,2023-09-18,1,0.3809648196962973
-Seasonality only,1,2023-09-25,1,0.39131719183081337
-Seasonality only,1,2024-06-03,0,0.35636802247354193
-Seasonality only,1,2024-06-10,0,0.3452601591002317
-Seasonality only,1,2024-06-17,0,0.3353410438270359
-Seasonality only,1,2024-06-24,0,0.3267381911824439
-Seasonality only,1,2024-07-01,0,0.3195342747087083
-Seasonality only,1,2024-07-08,0,0.31377634235586616
-Seasonality only,1,2024-07-15,0,0.30948613233367533
-Seasonality only,1,2024-07-22,1,0.30666968174474735
-Seasonality only,1,2024-07-29,1,0.305325114773479
-Seasonality only,1,2024-08-05,0,0.3054480838723528
-Seasonality only,1,2024-08-12,0,0.3070347099917213
-Seasonality only,1,2024-08-19,0,0.3100820332114172
-Seasonality only,1,2024-08-26,0,0.3145860145039981
-Seasonality only,1,2024-09-02,0,0.3205371217898272
-Seasonality only,1,2024-09-09,0,0.32791359386554825
-Seasonality only,1,2024-09-16,0,0.33667269761125745
-Seasonality only,1,2024-09-23,1,0.3467407316455185
-Seasonality only,1,2024-09-30,0,0.35800315516487474
-Seasonality only,1,2025-06-02,0,0.22555531528573206
-Seasonality only,1,2025-06-09,0,0.23457034415141229
-Seasonality only,1,2025-06-16,1,0.24373948150131344
-Seasonality only,1,2025-06-23,1,0.2529191054492598
-Seasonality only,1,2025-06-30,0,0.2619560695552306
-Seasonality only,1,2025-07-07,0,0.27069113762412655
-Seasonality only,1,2025-07-14,0,0.27896305465600646
-Seasonality only,1,2025-07-21,0,0.28661308952434056
-Seasonality only,1,2025-07-28,0,0.2934898322085857
-Seasonality only,1,2025-08-04,1,0.29945398888813596
-Seasonality only,1,2025-08-11,1,0.3043829017876948
-Seasonality only,1,2025-08-18,0,0.30817453343695134
-Seasonality only,1,2025-08-25,0,0.31075069659698445
-Seasonality only,1,2025-09-01,0,0.31205937457990046
-Seasonality only,1,2025-09-08,0,0.3120760509827017
-Seasonality only,1,2025-09-15,0,0.31080404136386247
-Seasonality only,1,2025-09-22,1,0.30827388294773334
-Seasonality only,1,2025-09-29,0,0.3045418865943924
-Proposed + humidity,1,2017-06-05,1,0.2941216630255165
-Proposed + humidity,1,2017-06-12,1,0.16538490860123203
-Proposed + humidity,1,2017-06-19,0,0.22079956955575544
-Proposed + humidity,1,2017-06-26,0,0.16542232840234325
-Proposed + humidity,1,2017-07-03,0,0.35766419602413
-Proposed + humidity,1,2017-07-10,0,0.298454097919763
-Proposed + humidity,1,2017-07-17,0,0.21721480985549216
-Proposed + humidity,1,2017-07-24,1,0.21079453306454746
-Proposed + humidity,1,2017-07-31,0,0.2141974197236893
-Proposed + humidity,1,2017-08-07,0,0.16049750689109196
-Proposed + humidity,1,2017-08-14,0,0.18428795029590783
-Proposed + humidity,1,2017-08-21,0,0.1861114870674648
-Proposed + humidity,1,2017-08-28,0,0.32029825590078276
-Proposed + humidity,1,2017-09-04,0,0.1896970527224647
-Proposed + humidity,1,2017-09-11,1,0.09806832617996415
-Proposed + humidity,1,2017-09-18,1,0.17575426576241937
-Proposed + humidity,1,2017-09-25,1,0.20821316304560764
-Proposed + humidity,1,2018-06-04,0,0.21826695890046546
-Proposed + humidity,1,2018-06-11,0,0.122465931302288
-Proposed + humidity,1,2018-06-18,0,0.10021826972058312
-Proposed + humidity,1,2018-06-25,0,0.12991801620857507
-Proposed + humidity,1,2018-07-02,0,0.12428055535470982
-Proposed + humidity,1,2018-07-09,0,0.1271160568311007
-Proposed + humidity,1,2018-07-16,0,0.12367112448948432
-Proposed + humidity,1,2018-07-23,0,0.12789740085251788
-Proposed + humidity,1,2018-07-30,1,0.18752034251711214
-Proposed + humidity,1,2018-08-06,0,0.14273310241336645
-Proposed + humidity,1,2018-08-13,0,0.1315100755671759
-Proposed + humidity,1,2018-08-20,0,0.12881735784605716
-Proposed + humidity,1,2018-08-27,0,0.12990681268584153
-Proposed + humidity,1,2018-09-03,0,0.17096490919075927
-Proposed + humidity,1,2018-09-10,0,0.16436879705947813
-Proposed + humidity,1,2018-09-17,0,0.14269521937761928
-Proposed + humidity,1,2018-09-24,0,0.1428827305124179
-Proposed + humidity,1,2019-06-03,0,0.130955734461791
-Proposed + humidity,1,2019-06-10,0,0.09877586497198798
-Proposed + humidity,1,2019-06-17,0,0.1068320554392564
-Proposed + humidity,1,2019-06-24,1,0.20750561463304107
-Proposed + humidity,1,2019-07-01,0,0.0821033856500558
-Proposed + humidity,1,2019-07-08,0,0.11088853404744425
-Proposed + humidity,1,2019-07-15,0,0.09629323844269967
-Proposed + humidity,1,2019-07-22,0,0.12500027893168683
-Proposed + humidity,1,2019-07-29,0,0.11080030974324506
-Proposed + humidity,1,2019-08-05,0,0.1108915625635013
-Proposed + humidity,1,2019-08-12,0,0.14102072661063136
-Proposed + humidity,1,2019-08-19,0,0.11609247798074314
-Proposed + humidity,1,2019-08-26,0,0.11365270303503405
-Proposed + humidity,1,2019-09-02,0,0.1143343533089836
-Proposed + humidity,1,2019-09-09,0,0.10312701570702647
-Proposed + humidity,1,2019-09-16,0,0.08247720741755075
-Proposed + humidity,1,2019-09-23,0,0.11430056729539058
-Proposed + humidity,1,2019-09-30,0,0.14383904828989982
-Proposed + humidity,1,2023-06-05,0,0.1377463054995702
-Proposed + humidity,1,2023-06-12,0,0.231042905021467
-Proposed + humidity,1,2023-06-19,0,0.3151997164256329
-Proposed + humidity,1,2023-06-26,0,0.33066298494229945
-Proposed + humidity,1,2023-07-03,0,0.28706762918746054
-Proposed + humidity,1,2023-07-10,0,0.33656545127614085
-Proposed + humidity,1,2023-07-17,0,0.4403310846536386
-Proposed + humidity,1,2023-07-24,0,0.38120184036879934
-Proposed + humidity,1,2023-07-31,0,0.4182716147966035
-Proposed + humidity,1,2023-08-07,1,0.531918439324495
-Proposed + humidity,1,2023-08-14,1,0.5369142591487098
-Proposed + humidity,1,2023-08-21,1,0.627237672413587
-Proposed + humidity,1,2023-08-28,1,0.41628842437166297
-Proposed + humidity,1,2023-09-04,0,0.26123623199161866
-Proposed + humidity,1,2023-09-11,0,0.2614583474625482
-Proposed + humidity,1,2023-09-18,1,0.28968716818914775
-Proposed + humidity,1,2023-09-25,1,0.4926198841097145
-Proposed + humidity,1,2024-06-03,0,0.238769881264613
-Proposed + humidity,1,2024-06-10,0,0.1263085941488459
-Proposed + humidity,1,2024-06-17,0,0.13414285840068602
-Proposed + humidity,1,2024-06-24,0,0.15672104828294223
-Proposed + humidity,1,2024-07-01,0,0.18803421723401983
-Proposed + humidity,1,2024-07-08,0,0.2559253944689055
-Proposed + humidity,1,2024-07-15,0,0.3506125659675187
-Proposed + humidity,1,2024-07-22,1,0.3929946190192133
-Proposed + humidity,1,2024-07-29,1,0.5308182691440998
-Proposed + humidity,1,2024-08-05,0,0.46966207632051277
-Proposed + humidity,1,2024-08-12,0,0.38095149985750093
-Proposed + humidity,1,2024-08-19,0,0.41230072939395357
-Proposed + humidity,1,2024-08-26,0,0.36078368524335486
-Proposed + humidity,1,2024-09-02,0,0.31982695180908277
-Proposed + humidity,1,2024-09-09,0,0.3750421932676254
-Proposed + humidity,1,2024-09-16,0,0.3846844487075766
-Proposed + humidity,1,2024-09-23,1,0.3857083088300599
-Proposed + humidity,1,2024-09-30,0,0.46130799342901446
-Proposed + humidity,1,2025-06-02,0,0.13213613021548767
-Proposed + humidity,1,2025-06-09,0,0.13244054501184246
-Proposed + humidity,1,2025-06-16,1,0.31715531374899236
-Proposed + humidity,1,2025-06-23,1,0.5224674036786249
-Proposed + humidity,1,2025-06-30,0,0.4354820109389272
-Proposed + humidity,1,2025-07-07,0,0.14047601652376562
-Proposed + humidity,1,2025-07-14,0,0.31516279013735954
-Proposed + humidity,1,2025-07-21,0,0.2589476072457191
-Proposed + humidity,1,2025-07-28,0,0.2290392376662617
-Proposed + humidity,1,2025-08-04,1,0.4706213034637692
-Proposed + humidity,1,2025-08-11,1,0.8049494589467869
-Proposed + humidity,1,2025-08-18,0,0.5525364936675641
-Proposed + humidity,1,2025-08-25,0,0.4237107685771848
-Proposed + humidity,1,2025-09-01,0,0.4370891758512668
-Proposed + humidity,1,2025-09-08,0,0.2904773880206409
-Proposed + humidity,1,2025-09-15,0,0.4697749089358018
-Proposed + humidity,1,2025-09-22,1,0.4329573631387778
-Proposed + humidity,1,2025-09-29,0,0.3927082383639962
-Perfect-prognosis (proposed + target-week Tmax),1,2017-06-05,1,0.22650449180593304
-Perfect-prognosis (proposed + target-week Tmax),1,2017-06-12,1,0.25898404698862665
-Perfect-prognosis (proposed + target-week Tmax),1,2017-06-19,0,0.3290922591119004
-Perfect-prognosis (proposed + target-week Tmax),1,2017-06-26,0,0.27129524398288396
-Perfect-prognosis (proposed + target-week Tmax),1,2017-07-03,0,0.1976450458833573
-Perfect-prognosis (proposed + target-week Tmax),1,2017-07-10,0,0.22431004239722915
-Perfect-prognosis (proposed + target-week Tmax),1,2017-07-17,0,0.2521891162842517
-Perfect-prognosis (proposed + target-week Tmax),1,2017-07-24,1,0.16145317973893278
-Perfect-prognosis (proposed + target-week Tmax),1,2017-07-31,0,0.19668273510481413
-Perfect-prognosis (proposed + target-week Tmax),1,2017-08-07,0,0.220521983531723
-Perfect-prognosis (proposed + target-week Tmax),1,2017-08-14,0,0.1606565558719847
-Perfect-prognosis (proposed + target-week Tmax),1,2017-08-21,0,0.25137362387693185
-Perfect-prognosis (proposed + target-week Tmax),1,2017-08-28,0,0.21883344561925808
-Perfect-prognosis (proposed + target-week Tmax),1,2017-09-04,0,0.14493559706477455
-Perfect-prognosis (proposed + target-week Tmax),1,2017-09-11,1,0.16874917027661285
-Perfect-prognosis (proposed + target-week Tmax),1,2017-09-18,1,0.19141116419902893
-Perfect-prognosis (proposed + target-week Tmax),1,2017-09-25,1,0.1644835950597863
-Perfect-prognosis (proposed + target-week Tmax),1,2018-06-04,0,0.12882719868369624
-Perfect-prognosis (proposed + target-week Tmax),1,2018-06-11,0,0.12509742034063007
-Perfect-prognosis (proposed + target-week Tmax),1,2018-06-18,0,0.11958406213237711
-Perfect-prognosis (proposed + target-week Tmax),1,2018-06-25,0,0.13097468257799286
-Perfect-prognosis (proposed + target-week Tmax),1,2018-07-02,0,0.16027722718569307
-Perfect-prognosis (proposed + target-week Tmax),1,2018-07-09,0,0.1553062551220343
-Perfect-prognosis (proposed + target-week Tmax),1,2018-07-16,0,0.16298584584149756
-Perfect-prognosis (proposed + target-week Tmax),1,2018-07-23,0,0.22974311071729606
-Perfect-prognosis (proposed + target-week Tmax),1,2018-07-30,1,0.21930044277746533
-Perfect-prognosis (proposed + target-week Tmax),1,2018-08-06,0,0.14558323599376358
-Perfect-prognosis (proposed + target-week Tmax),1,2018-08-13,0,0.14018634862185195
-Perfect-prognosis (proposed + target-week Tmax),1,2018-08-20,0,0.13874349293974989
-Perfect-prognosis (proposed + target-week Tmax),1,2018-08-27,0,0.11722726305152135
-Perfect-prognosis (proposed + target-week Tmax),1,2018-09-03,0,0.12803714418524137
-Perfect-prognosis (proposed + target-week Tmax),1,2018-09-10,0,0.1362155281352813
-Perfect-prognosis (proposed + target-week Tmax),1,2018-09-17,0,0.12552545515030622
-Perfect-prognosis (proposed + target-week Tmax),1,2018-09-24,0,0.13585981899578092
-Perfect-prognosis (proposed + target-week Tmax),1,2019-06-03,0,0.0885820240698637
-Perfect-prognosis (proposed + target-week Tmax),1,2019-06-10,0,0.07509927076683255
-Perfect-prognosis (proposed + target-week Tmax),1,2019-06-17,0,0.14164385942426685
-Perfect-prognosis (proposed + target-week Tmax),1,2019-06-24,1,0.241113861029256
-Perfect-prognosis (proposed + target-week Tmax),1,2019-07-01,0,0.07631434138242671
-Perfect-prognosis (proposed + target-week Tmax),1,2019-07-08,0,0.11273219084278818
-Perfect-prognosis (proposed + target-week Tmax),1,2019-07-15,0,0.09622962848478532
-Perfect-prognosis (proposed + target-week Tmax),1,2019-07-22,0,0.10391326531967525
-Perfect-prognosis (proposed + target-week Tmax),1,2019-07-29,0,0.08964169670444784
-Perfect-prognosis (proposed + target-week Tmax),1,2019-08-05,0,0.1030085655500299
-Perfect-prognosis (proposed + target-week Tmax),1,2019-08-12,0,0.10227706434709828
-Perfect-prognosis (proposed + target-week Tmax),1,2019-08-19,0,0.10170006608030373
-Perfect-prognosis (proposed + target-week Tmax),1,2019-08-26,0,0.11637413744775182
-Perfect-prognosis (proposed + target-week Tmax),1,2019-09-02,0,0.10565530373721592
-Perfect-prognosis (proposed + target-week Tmax),1,2019-09-09,0,0.11081594955605195
-Perfect-prognosis (proposed + target-week Tmax),1,2019-09-16,0,0.1251161457941177
-Perfect-prognosis (proposed + target-week Tmax),1,2019-09-23,0,0.14973906401626477
-Perfect-prognosis (proposed + target-week Tmax),1,2019-09-30,0,0.15309178062836967
-Perfect-prognosis (proposed + target-week Tmax),1,2023-06-05,0,0.15753692182263654
-Perfect-prognosis (proposed + target-week Tmax),1,2023-06-12,0,0.26511658638225477
-Perfect-prognosis (proposed + target-week Tmax),1,2023-06-19,0,0.353099896521281
-Perfect-prognosis (proposed + target-week Tmax),1,2023-06-26,0,0.3375939541392545
-Perfect-prognosis (proposed + target-week Tmax),1,2023-07-03,0,0.3066664284420573
-Perfect-prognosis (proposed + target-week Tmax),1,2023-07-10,0,0.38033388916968636
-Perfect-prognosis (proposed + target-week Tmax),1,2023-07-17,0,0.43140208731816565
-Perfect-prognosis (proposed + target-week Tmax),1,2023-07-24,0,0.38665018776484383
-Perfect-prognosis (proposed + target-week Tmax),1,2023-07-31,0,0.44885956239694114
-Perfect-prognosis (proposed + target-week Tmax),1,2023-08-07,1,0.5509682465111548
-Perfect-prognosis (proposed + target-week Tmax),1,2023-08-14,1,0.5920430128011814
-Perfect-prognosis (proposed + target-week Tmax),1,2023-08-21,1,0.5904527093134254
-Perfect-prognosis (proposed + target-week Tmax),1,2023-08-28,1,0.3654953827235283
-Perfect-prognosis (proposed + target-week Tmax),1,2023-09-04,0,0.2757703330341161
-Perfect-prognosis (proposed + target-week Tmax),1,2023-09-11,0,0.27568222649037394
-Perfect-prognosis (proposed + target-week Tmax),1,2023-09-18,1,0.32440555552179823
-Perfect-prognosis (proposed + target-week Tmax),1,2023-09-25,1,0.5166905807538865
-Perfect-prognosis (proposed + target-week Tmax),1,2024-06-03,0,0.1974976197891221
-Perfect-prognosis (proposed + target-week Tmax),1,2024-06-10,0,0.11700337141100774
-Perfect-prognosis (proposed + target-week Tmax),1,2024-06-17,0,0.1269847779018419
-Perfect-prognosis (proposed + target-week Tmax),1,2024-06-24,0,0.16402176055365889
-Perfect-prognosis (proposed + target-week Tmax),1,2024-07-01,0,0.20853466274693608
-Perfect-prognosis (proposed + target-week Tmax),1,2024-07-08,0,0.28606892818102564
-Perfect-prognosis (proposed + target-week Tmax),1,2024-07-15,0,0.38348974880640857
-Perfect-prognosis (proposed + target-week Tmax),1,2024-07-22,1,0.45620735922271743
-Perfect-prognosis (proposed + target-week Tmax),1,2024-07-29,1,0.5439101502189042
-Perfect-prognosis (proposed + target-week Tmax),1,2024-08-05,0,0.49070298531948486
-Perfect-prognosis (proposed + target-week Tmax),1,2024-08-12,0,0.43682743944311236
-Perfect-prognosis (proposed + target-week Tmax),1,2024-08-19,0,0.44811139540990413
-Perfect-prognosis (proposed + target-week Tmax),1,2024-08-26,0,0.42361159739389387
-Perfect-prognosis (proposed + target-week Tmax),1,2024-09-02,0,0.3332540833132094
-Perfect-prognosis (proposed + target-week Tmax),1,2024-09-09,0,0.3282664410838661
-Perfect-prognosis (proposed + target-week Tmax),1,2024-09-16,0,0.38406431206678565
-Perfect-prognosis (proposed + target-week Tmax),1,2024-09-23,1,0.3516722786894591
-Perfect-prognosis (proposed + target-week Tmax),1,2024-09-30,0,0.41164980617826624
-Perfect-prognosis (proposed + target-week Tmax),1,2025-06-02,0,0.14247142953384606
-Perfect-prognosis (proposed + target-week Tmax),1,2025-06-09,0,0.19051496850057728
-Perfect-prognosis (proposed + target-week Tmax),1,2025-06-16,1,0.3516507582352814
-Perfect-prognosis (proposed + target-week Tmax),1,2025-06-23,1,0.5113649208087847
-Perfect-prognosis (proposed + target-week Tmax),1,2025-06-30,0,0.37864419680466116
-Perfect-prognosis (proposed + target-week Tmax),1,2025-07-07,0,0.2218164252089686
-Perfect-prognosis (proposed + target-week Tmax),1,2025-07-14,0,0.27667118889866726
-Perfect-prognosis (proposed + target-week Tmax),1,2025-07-21,0,0.2160278509013153
-Perfect-prognosis (proposed + target-week Tmax),1,2025-07-28,0,0.2835087134484083
-Perfect-prognosis (proposed + target-week Tmax),1,2025-08-04,1,0.6014792355491179
-Perfect-prognosis (proposed + target-week Tmax),1,2025-08-11,1,0.7556286662508723
-Perfect-prognosis (proposed + target-week Tmax),1,2025-08-18,0,0.5713717294855342
-Perfect-prognosis (proposed + target-week Tmax),1,2025-08-25,0,0.40274416044337996
-Perfect-prognosis (proposed + target-week Tmax),1,2025-09-01,0,0.2893766398457867
-Perfect-prognosis (proposed + target-week Tmax),1,2025-09-08,0,0.29140435294637546
-Perfect-prognosis (proposed + target-week Tmax),1,2025-09-15,0,0.3872504008406786
-Perfect-prognosis (proposed + target-week Tmax),1,2025-09-22,1,0.2176873538867531
-Perfect-prognosis (proposed + target-week Tmax),1,2025-09-29,0,0.3337154873897091
-Proposed (temperature + calendar),2,2017-06-05,1,0.2125235488418351
-Proposed (temperature + calendar),2,2017-06-12,0,0.1958634397614886
-Proposed (temperature + calendar),2,2017-06-19,0,0.1689093125546507
-Proposed (temperature + calendar),2,2017-06-26,0,0.12918070937973
-Proposed (temperature + calendar),2,2017-07-03,0,0.19865612110538344
-Proposed (temperature + calendar),2,2017-07-10,0,0.2529639941365626
-Proposed (temperature + calendar),2,2017-07-17,1,0.19477135864800768
-Proposed (temperature + calendar),2,2017-07-24,0,0.22390061730460822
-Proposed (temperature + calendar),2,2017-07-31,0,0.299906402456589
-Proposed (temperature + calendar),2,2017-08-07,0,0.2462049618997811
-Proposed (temperature + calendar),2,2017-08-14,0,0.27538698375185616
-Proposed (temperature + calendar),2,2017-08-21,0,0.25713015653768145
-Proposed (temperature + calendar),2,2017-08-28,0,0.16608585987116148
-Proposed (temperature + calendar),2,2017-09-04,1,0.2154242960945366
-Proposed (temperature + calendar),2,2017-09-11,1,0.21224684496028015
-Proposed (temperature + calendar),2,2017-09-18,1,0.17697999117969157
-Proposed (temperature + calendar),2,2017-09-25,1,0.19402193321045721
-Proposed (temperature + calendar),2,2018-06-04,0,0.14452191622602892
-Proposed (temperature + calendar),2,2018-06-11,0,0.22776620304932052
-Proposed (temperature + calendar),2,2018-06-18,0,0.17913733764174603
-Proposed (temperature + calendar),2,2018-06-25,0,0.1299191164517098
-Proposed (temperature + calendar),2,2018-07-02,0,0.135787363293746
-Proposed (temperature + calendar),2,2018-07-09,0,0.1328766628457034
-Proposed (temperature + calendar),2,2018-07-16,0,0.11765985091723384
-Proposed (temperature + calendar),2,2018-07-23,1,0.126730784644266
-Proposed (temperature + calendar),2,2018-07-30,0,0.16372396455759822
-Proposed (temperature + calendar),2,2018-08-06,0,0.11961567547668457
-Proposed (temperature + calendar),2,2018-08-13,0,0.12483419508189819
-Proposed (temperature + calendar),2,2018-08-20,0,0.12898110813950428
-Proposed (temperature + calendar),2,2018-08-27,0,0.13104622958322978
-Proposed (temperature + calendar),2,2018-09-03,0,0.1455189842416626
-Proposed (temperature + calendar),2,2018-09-10,0,0.14994038779211896
-Proposed (temperature + calendar),2,2018-09-17,0,0.15162923638285197
-Proposed (temperature + calendar),2,2018-09-24,0,0.15574750013479569
-Proposed (temperature + calendar),2,2019-06-03,0,0.11965462164462064
-Proposed (temperature + calendar),2,2019-06-10,0,0.10180723839195638
-Proposed (temperature + calendar),2,2019-06-17,1,0.10011160985690265
-Proposed (temperature + calendar),2,2019-06-24,0,0.1167174339807141
-Proposed (temperature + calendar),2,2019-07-01,0,0.11365921446457744
-Proposed (temperature + calendar),2,2019-07-08,0,0.0998413177830934
-Proposed (temperature + calendar),2,2019-07-15,0,0.10523702600622035
-Proposed (temperature + calendar),2,2019-07-22,0,0.10562128725964402
-Proposed (temperature + calendar),2,2019-07-29,0,0.11440279406819405
-Proposed (temperature + calendar),2,2019-08-05,0,0.11367337797490783
-Proposed (temperature + calendar),2,2019-08-12,0,0.12179004149785473
-Proposed (temperature + calendar),2,2019-08-19,0,0.13164493885233203
-Proposed (temperature + calendar),2,2019-08-26,0,0.14052248302717282
-Proposed (temperature + calendar),2,2019-09-02,0,0.1561339009050741
-Proposed (temperature + calendar),2,2019-09-09,0,0.16711847293586024
-Proposed (temperature + calendar),2,2019-09-16,0,0.1860916176215676
-Proposed (temperature + calendar),2,2019-09-23,0,0.2300414147182739
-Proposed (temperature + calendar),2,2019-09-30,0,0.2651666590634087
-Proposed (temperature + calendar),2,2023-06-05,0,0.29984585543241143
-Proposed (temperature + calendar),2,2023-06-12,0,0.34922184105775317
-Proposed (temperature + calendar),2,2023-06-19,0,0.3696004564910372
-Proposed (temperature + calendar),2,2023-06-26,0,0.3640348045665001
-Proposed (temperature + calendar),2,2023-07-03,0,0.3450831464932815
-Proposed (temperature + calendar),2,2023-07-10,0,0.3754987941646674
-Proposed (temperature + calendar),2,2023-07-17,0,0.3986471516663616
-Proposed (temperature + calendar),2,2023-07-24,0,0.3691360364853815
-Proposed (temperature + calendar),2,2023-07-31,1,0.3905749259712605
-Proposed (temperature + calendar),2,2023-08-07,1,0.43120972207456704
-Proposed (temperature + calendar),2,2023-08-14,1,0.42331506970673144
-Proposed (temperature + calendar),2,2023-08-21,1,0.46185483814141176
-Proposed (temperature + calendar),2,2023-08-28,0,0.364996744222076
-Proposed (temperature + calendar),2,2023-09-04,0,0.35675707031155723
-Proposed (temperature + calendar),2,2023-09-11,1,0.3693496014242099
-Proposed (temperature + calendar),2,2023-09-18,1,0.3602919522143302
-Proposed (temperature + calendar),2,2023-09-25,1,0.44455272958898967
-Proposed (temperature + calendar),2,2024-06-03,0,0.3166609947728794
-Proposed (temperature + calendar),2,2024-06-10,0,0.3004693691602138
-Proposed (temperature + calendar),2,2024-06-17,0,0.31422385953349685
-Proposed (temperature + calendar),2,2024-06-24,0,0.316820227877113
-Proposed (temperature + calendar),2,2024-07-01,0,0.3160757885640338
-Proposed (temperature + calendar),2,2024-07-08,0,0.31894931904905416
-Proposed (temperature + calendar),2,2024-07-15,1,0.3223601014873689
-Proposed (temperature + calendar),2,2024-07-22,1,0.32064194367459364
-Proposed (temperature + calendar),2,2024-07-29,0,0.32911276336377077
-Proposed (temperature + calendar),2,2024-08-05,0,0.32119938916968516
-Proposed (temperature + calendar),2,2024-08-12,0,0.3233848943276392
-Proposed (temperature + calendar),2,2024-08-19,0,0.33239149700546217
-Proposed (temperature + calendar),2,2024-08-26,0,0.3354575423731036
-Proposed (temperature + calendar),2,2024-09-02,0,0.33219763155631127
-Proposed (temperature + calendar),2,2024-09-09,0,0.3411207074991352
-Proposed (temperature + calendar),2,2024-09-16,1,0.3544236099637419
-Proposed (temperature + calendar),2,2024-09-23,0,0.3468001462159747
-Proposed (temperature + calendar),2,2024-09-30,0,0.3638279428491398
-Proposed (temperature + calendar),2,2025-06-02,0,0.2387095336163719
-Proposed (temperature + calendar),2,2025-06-09,1,0.26078034778001297
-Proposed (temperature + calendar),2,2025-06-16,1,0.3058141891271531
-Proposed (temperature + calendar),2,2025-06-23,0,0.3574461182257531
-Proposed (temperature + calendar),2,2025-06-30,0,0.3292634008595356
-Proposed (temperature + calendar),2,2025-07-07,0,0.25815183076677956
-Proposed (temperature + calendar),2,2025-07-14,0,0.3205823939481776
-Proposed (temperature + calendar),2,2025-07-21,0,0.2764013682378584
-Proposed (temperature + calendar),2,2025-07-28,1,0.2884799694519445
-Proposed (temperature + calendar),2,2025-08-04,1,0.36720848669294986
-Proposed (temperature + calendar),2,2025-08-11,0,0.44423865733477186
-Proposed (temperature + calendar),2,2025-08-18,0,0.3495796843266823
-Proposed (temperature + calendar),2,2025-08-25,0,0.32439416143467886
-Proposed (temperature + calendar),2,2025-09-01,0,0.30275876171525573
-Proposed (temperature + calendar),2,2025-09-08,0,0.2785319802136308
-Proposed (temperature + calendar),2,2025-09-15,1,0.36360869319111583
-Proposed (temperature + calendar),2,2025-09-22,0,0.24242701009441667
-Proposed (temperature + calendar),2,2025-09-29,1,0.33117419950971255
-Temp-only: weekly Tmax,2,2017-06-05,1,0.25466427947034564
-Temp-only: weekly Tmax,2,2017-06-12,0,0.24339958991468916
-Temp-only: weekly Tmax,2,2017-06-19,0,0.2146653601702282
-Temp-only: weekly Tmax,2,2017-06-26,0,0.1656376504480687
-Temp-only: weekly Tmax,2,2017-07-03,0,0.21584021771179787
-Temp-only: weekly Tmax,2,2017-07-10,0,0.25484706542597735
-Temp-only: weekly Tmax,2,2017-07-17,1,0.20071425900257248
-Temp-only: weekly Tmax,2,2017-07-24,0,0.2160283482430799
-Temp-only: weekly Tmax,2,2017-07-31,0,0.26167748233446947
-Temp-only: weekly Tmax,2,2017-08-07,0,0.21070646840489304
-Temp-only: weekly Tmax,2,2017-08-14,0,0.2290971668820688
-Temp-only: weekly Tmax,2,2017-08-21,0,0.20705660298440332
-Temp-only: weekly Tmax,2,2017-08-28,0,0.15526893944961973
-Temp-only: weekly Tmax,2,2017-09-04,1,0.216873571043488
-Temp-only: weekly Tmax,2,2017-09-11,1,0.20452780456018474
-Temp-only: weekly Tmax,2,2017-09-18,1,0.18252596432770196
-Temp-only: weekly Tmax,2,2017-09-25,1,0.21987622356033013
-Temp-only: weekly Tmax,2,2018-06-04,0,0.18811824326777618
-Temp-only: weekly Tmax,2,2018-06-11,0,0.21334032001449052
-Temp-only: weekly Tmax,2,2018-06-18,0,0.16446839410239503
-Temp-only: weekly Tmax,2,2018-06-25,0,0.13313498025358125
-Temp-only: weekly Tmax,2,2018-07-02,0,0.13962551920712035
-Temp-only: weekly Tmax,2,2018-07-09,0,0.14130597251439517
-Temp-only: weekly Tmax,2,2018-07-16,0,0.13307730002467108
-Temp-only: weekly Tmax,2,2018-07-23,1,0.14403580979736105
-Temp-only: weekly Tmax,2,2018-07-30,0,0.24269504950058984
-Temp-only: weekly Tmax,2,2018-08-06,0,0.12485764871076231
-Temp-only: weekly Tmax,2,2018-08-13,0,0.13473981098665883
-Temp-only: weekly Tmax,2,2018-08-20,0,0.1386929865545031
-Temp-only: weekly Tmax,2,2018-08-27,0,0.13143851875652157
-Temp-only: weekly Tmax,2,2018-09-03,0,0.14987229653982373
-Temp-only: weekly Tmax,2,2018-09-10,0,0.14308792082649927
-Temp-only: weekly Tmax,2,2018-09-17,0,0.14284287964257522
-Temp-only: weekly Tmax,2,2018-09-24,0,0.13825343128664538
-Temp-only: weekly Tmax,2,2019-06-03,0,0.17682616020762396
-Temp-only: weekly Tmax,2,2019-06-10,0,0.18040233023017285
-Temp-only: weekly Tmax,2,2019-06-17,1,0.23165210958981083
-Temp-only: weekly Tmax,2,2019-06-24,0,0.17086439382525764
-Temp-only: weekly Tmax,2,2019-07-01,0,0.1083763088784462
-Temp-only: weekly Tmax,2,2019-07-08,0,0.12737431776129862
-Temp-only: weekly Tmax,2,2019-07-15,0,0.11203341911526088
-Temp-only: weekly Tmax,2,2019-07-22,0,0.11491354493957102
-Temp-only: weekly Tmax,2,2019-07-29,0,0.11120549873340191
-Temp-only: weekly Tmax,2,2019-08-05,0,0.12205894649548032
-Temp-only: weekly Tmax,2,2019-08-12,0,0.11928947260367671
-Temp-only: weekly Tmax,2,2019-08-19,0,0.12145514318319621
-Temp-only: weekly Tmax,2,2019-08-26,0,0.13603593889642485
-Temp-only: weekly Tmax,2,2019-09-02,0,0.12947570437942632
-Temp-only: weekly Tmax,2,2019-09-09,0,0.15152133243592872
-Temp-only: weekly Tmax,2,2019-09-16,0,0.1998307179739072
-Temp-only: weekly Tmax,2,2019-09-23,0,0.22301370509019236
-Temp-only: weekly Tmax,2,2019-09-30,0,0.1915632599854554
-Temp-only: weekly Tmax,2,2023-06-05,0,0.340584247594201
-Temp-only: weekly Tmax,2,2023-06-12,0,0.36919998541664517
-Temp-only: weekly Tmax,2,2023-06-19,0,0.3888741022099029
-Temp-only: weekly Tmax,2,2023-06-26,0,0.3882892910299868
-Temp-only: weekly Tmax,2,2023-07-03,0,0.37454853562522383
-Temp-only: weekly Tmax,2,2023-07-10,0,0.3896947785226919
-Temp-only: weekly Tmax,2,2023-07-17,0,0.40327659406730093
-Temp-only: weekly Tmax,2,2023-07-24,0,0.38327399171513266
-Temp-only: weekly Tmax,2,2023-07-31,1,0.38820299694149796
-Temp-only: weekly Tmax,2,2023-08-07,1,0.4074851486365647
-Temp-only: weekly Tmax,2,2023-08-14,1,0.3995659076409937
-Temp-only: weekly Tmax,2,2023-08-21,1,0.4138697137746317
-Temp-only: weekly Tmax,2,2023-08-28,0,0.35330808198915414
-Temp-only: weekly Tmax,2,2023-09-04,0,0.33904720704934416
-Temp-only: weekly Tmax,2,2023-09-11,1,0.3386248288079447
-Temp-only: weekly Tmax,2,2023-09-18,1,0.3324478028736146
-Temp-only: weekly Tmax,2,2023-09-25,1,0.3557686859910492
-Temp-only: weekly Tmax,2,2024-06-03,0,0.3204880479211623
-Temp-only: weekly Tmax,2,2024-06-10,0,0.35861405828268794
-Temp-only: weekly Tmax,2,2024-06-17,0,0.3410775424552237
-Temp-only: weekly Tmax,2,2024-06-24,0,0.32748185775911626
-Temp-only: weekly Tmax,2,2024-07-01,0,0.32057958289423133
-Temp-only: weekly Tmax,2,2024-07-08,0,0.31018397574027073
-Temp-only: weekly Tmax,2,2024-07-15,1,0.29954275224504556
-Temp-only: weekly Tmax,2,2024-07-22,1,0.3004772574341094
-Temp-only: weekly Tmax,2,2024-07-29,0,0.2892826440335546
-Temp-only: weekly Tmax,2,2024-08-05,0,0.3045915359959061
-Temp-only: weekly Tmax,2,2024-08-12,0,0.31532618287523495
-Temp-only: weekly Tmax,2,2024-08-19,0,0.31495174866675685
-Temp-only: weekly Tmax,2,2024-08-26,0,0.3209362506447433
-Temp-only: weekly Tmax,2,2024-09-02,0,0.3429948424759925
-Temp-only: weekly Tmax,2,2024-09-09,0,0.3503868032966729
-Temp-only: weekly Tmax,2,2024-09-16,1,0.3419320469658576
-Temp-only: weekly Tmax,2,2024-09-23,0,0.3663148566961792
-Temp-only: weekly Tmax,2,2024-09-30,0,0.3557932038776996
-Temp-only: weekly Tmax,2,2025-06-02,0,0.27683795912249215
-Temp-only: weekly Tmax,2,2025-06-09,1,0.29242285359217796
-Temp-only: weekly Tmax,2,2025-06-16,1,0.32412511481603606
-Temp-only: weekly Tmax,2,2025-06-23,0,0.3591565542236947
-Temp-only: weekly Tmax,2,2025-06-30,0,0.34537945087620714
-Temp-only: weekly Tmax,2,2025-07-07,0,0.29715835267632157
-Temp-only: weekly Tmax,2,2025-07-14,0,0.3290269044578568
-Temp-only: weekly Tmax,2,2025-07-21,0,0.3009863946306459
-Temp-only: weekly Tmax,2,2025-07-28,1,0.3010991417207613
-Temp-only: weekly Tmax,2,2025-08-04,1,0.3422352708969452
-Temp-only: weekly Tmax,2,2025-08-11,0,0.3837633360556811
-Temp-only: weekly Tmax,2,2025-08-18,0,0.3268216336483802
-Temp-only: weekly Tmax,2,2025-08-25,0,0.29885379776894255
-Temp-only: weekly Tmax,2,2025-09-01,0,0.27604107384632226
-Temp-only: weekly Tmax,2,2025-09-08,0,0.2525649724271346
-Temp-only: weekly Tmax,2,2025-09-15,1,0.2869134745253381
-Temp-only: weekly Tmax,2,2025-09-22,0,0.21987197264447345
-Temp-only: weekly Tmax,2,2025-09-29,1,0.24997307593003995
-Temp-only: Tmax + cumulative heat,2,2017-06-05,1,0.2520050190365504
-Temp-only: Tmax + cumulative heat,2,2017-06-12,0,0.2427212315217251
-Temp-only: Tmax + cumulative heat,2,2017-06-19,0,0.21617794714794528
-Temp-only: Tmax + cumulative heat,2,2017-06-26,0,0.16779621061681227
-Temp-only: Tmax + cumulative heat,2,2017-07-03,0,0.21553085458077195
-Temp-only: Tmax + cumulative heat,2,2017-07-10,0,0.2526191712257811
-Temp-only: Tmax + cumulative heat,2,2017-07-17,1,0.20265702635948243
-Temp-only: Tmax + cumulative heat,2,2017-07-24,0,0.2160894072465733
-Temp-only: Tmax + cumulative heat,2,2017-07-31,0,0.2604286404479222
-Temp-only: Tmax + cumulative heat,2,2017-08-07,0,0.21295484576170418
-Temp-only: Tmax + cumulative heat,2,2017-08-14,0,0.22898329700382272
-Temp-only: Tmax + cumulative heat,2,2017-08-21,0,0.20828135274115
-Temp-only: Tmax + cumulative heat,2,2017-08-28,0,0.15778378158093218
-Temp-only: Tmax + cumulative heat,2,2017-09-04,1,0.2178264202540284
-Temp-only: Tmax + cumulative heat,2,2017-09-11,1,0.2054355748497065
-Temp-only: Tmax + cumulative heat,2,2017-09-18,1,0.1851702199564241
-Temp-only: Tmax + cumulative heat,2,2017-09-25,1,0.2227752972434609
-Temp-only: Tmax + cumulative heat,2,2018-06-04,0,0.18460953753199774
-Temp-only: Tmax + cumulative heat,2,2018-06-11,0,0.21149569186918912
-Temp-only: Tmax + cumulative heat,2,2018-06-18,0,0.1633317984420643
-Temp-only: Tmax + cumulative heat,2,2018-06-25,0,0.13256959013098288
-Temp-only: Tmax + cumulative heat,2,2018-07-02,0,0.1391147679722097
-Temp-only: Tmax + cumulative heat,2,2018-07-09,0,0.1411699633328248
-Temp-only: Tmax + cumulative heat,2,2018-07-16,0,0.13239750466936384
-Temp-only: Tmax + cumulative heat,2,2018-07-23,1,0.14359289127605987
-Temp-only: Tmax + cumulative heat,2,2018-07-30,0,0.24510313118251212
-Temp-only: Tmax + cumulative heat,2,2018-08-06,0,0.1257403615189028
-Temp-only: Tmax + cumulative heat,2,2018-08-13,0,0.13391594471487264
-Temp-only: Tmax + cumulative heat,2,2018-08-20,0,0.1382972029256815
-Temp-only: Tmax + cumulative heat,2,2018-08-27,0,0.13097818494502567
-Temp-only: Tmax + cumulative heat,2,2018-09-03,0,0.14893973574807204
-Temp-only: Tmax + cumulative heat,2,2018-09-10,0,0.14238137047059
-Temp-only: Tmax + cumulative heat,2,2018-09-17,0,0.14209713315300923
-Temp-only: Tmax + cumulative heat,2,2018-09-24,0,0.13759756523725744
-Temp-only: Tmax + cumulative heat,2,2019-06-03,0,0.17552592997529748
-Temp-only: Tmax + cumulative heat,2,2019-06-10,0,0.18436434617584277
-Temp-only: Tmax + cumulative heat,2,2019-06-17,1,0.21680229710798385
-Temp-only: Tmax + cumulative heat,2,2019-06-24,0,0.15070637084715163
-Temp-only: Tmax + cumulative heat,2,2019-07-01,0,0.11328632380999144
-Temp-only: Tmax + cumulative heat,2,2019-07-08,0,0.1252374004135328
-Temp-only: Tmax + cumulative heat,2,2019-07-15,0,0.11463485286820585
-Temp-only: Tmax + cumulative heat,2,2019-07-22,0,0.11507297156602858
-Temp-only: Tmax + cumulative heat,2,2019-07-29,0,0.11486596908439461
-Temp-only: Tmax + cumulative heat,2,2019-08-05,0,0.1229845535318795
-Temp-only: Tmax + cumulative heat,2,2019-08-12,0,0.12067142355529802
-Temp-only: Tmax + cumulative heat,2,2019-08-19,0,0.12510555501276596
-Temp-only: Tmax + cumulative heat,2,2019-08-26,0,0.13522174258334999
-Temp-only: Tmax + cumulative heat,2,2019-09-02,0,0.13316732273476714
-Temp-only: Tmax + cumulative heat,2,2019-09-09,0,0.15718229884882662
-Temp-only: Tmax + cumulative heat,2,2019-09-16,0,0.1994442451715511
-Temp-only: Tmax + cumulative heat,2,2019-09-23,0,0.2139388508956248
-Temp-only: Tmax + cumulative heat,2,2019-09-30,0,0.18978215062547318
-Temp-only: Tmax + cumulative heat,2,2023-06-05,0,0.3397466685203116
-Temp-only: Tmax + cumulative heat,2,2023-06-12,0,0.3715757712567849
-Temp-only: Tmax + cumulative heat,2,2023-06-19,0,0.3882987044383108
-Temp-only: Tmax + cumulative heat,2,2023-06-26,0,0.386335167267745
-Temp-only: Tmax + cumulative heat,2,2023-07-03,0,0.3727672820134689
-Temp-only: Tmax + cumulative heat,2,2023-07-10,0,0.3887821139082506
-Temp-only: Tmax + cumulative heat,2,2023-07-17,0,0.40124568192424964
-Temp-only: Tmax + cumulative heat,2,2023-07-24,0,0.3803973640961181
-Temp-only: Tmax + cumulative heat,2,2023-07-31,1,0.386713370566037
-Temp-only: Tmax + cumulative heat,2,2023-08-07,1,0.4055727727025878
-Temp-only: Tmax + cumulative heat,2,2023-08-14,1,0.39635637619980396
-Temp-only: Tmax + cumulative heat,2,2023-08-21,1,0.4112662755678456
-Temp-only: Tmax + cumulative heat,2,2023-08-28,0,0.3502096310197374
-Temp-only: Tmax + cumulative heat,2,2023-09-04,0,0.34018318011310217
-Temp-only: Tmax + cumulative heat,2,2023-09-11,1,0.340839002130134
-Temp-only: Tmax + cumulative heat,2,2023-09-18,1,0.33494028057227165
-Temp-only: Tmax + cumulative heat,2,2023-09-25,1,0.35883966734622136
-Temp-only: Tmax + cumulative heat,2,2024-06-03,0,0.31771004004318976
-Temp-only: Tmax + cumulative heat,2,2024-06-10,0,0.36453546529681774
-Temp-only: Tmax + cumulative heat,2,2024-06-17,0,0.3394135074092787
-Temp-only: Tmax + cumulative heat,2,2024-06-24,0,0.32473600489781956
-Temp-only: Tmax + cumulative heat,2,2024-07-01,0,0.3186246007593459
-Temp-only: Tmax + cumulative heat,2,2024-07-08,0,0.3078552771311798
-Temp-only: Tmax + cumulative heat,2,2024-07-15,1,0.29711677912520246
-Temp-only: Tmax + cumulative heat,2,2024-07-22,1,0.3001399301092294
-Temp-only: Tmax + cumulative heat,2,2024-07-29,0,0.2874150524499001
-Temp-only: Tmax + cumulative heat,2,2024-08-05,0,0.3073164199293341
-Temp-only: Tmax + cumulative heat,2,2024-08-12,0,0.31829080327033404
-Temp-only: Tmax + cumulative heat,2,2024-08-19,0,0.3157173492041488
-Temp-only: Tmax + cumulative heat,2,2024-08-26,0,0.3222035751009792
-Temp-only: Tmax + cumulative heat,2,2024-09-02,0,0.34719345039923727
-Temp-only: Tmax + cumulative heat,2,2024-09-09,0,0.3525041765161578
-Temp-only: Tmax + cumulative heat,2,2024-09-16,1,0.3408776327862005
-Temp-only: Tmax + cumulative heat,2,2024-09-23,0,0.37003648294102365
-Temp-only: Tmax + cumulative heat,2,2024-09-30,0,0.35479222370348884
-Temp-only: Tmax + cumulative heat,2,2025-06-02,0,0.2769463558358085
-Temp-only: Tmax + cumulative heat,2,2025-06-09,1,0.2923645302076261
-Temp-only: Tmax + cumulative heat,2,2025-06-16,1,0.3237441987277973
-Temp-only: Tmax + cumulative heat,2,2025-06-23,0,0.358411312887657
-Temp-only: Tmax + cumulative heat,2,2025-06-30,0,0.3447803157363092
-Temp-only: Tmax + cumulative heat,2,2025-07-07,0,0.2970784330114313
-Temp-only: Tmax + cumulative heat,2,2025-07-14,0,0.32859554506917305
-Temp-only: Tmax + cumulative heat,2,2025-07-21,0,0.3008558340954373
-Temp-only: Tmax + cumulative heat,2,2025-07-28,1,0.30095723843108957
-Temp-only: Tmax + cumulative heat,2,2025-08-04,1,0.34166780298427435
-Temp-only: Tmax + cumulative heat,2,2025-08-11,0,0.3827588684523657
-Temp-only: Tmax + cumulative heat,2,2025-08-18,0,0.3264327374907996
-Temp-only: Tmax + cumulative heat,2,2025-08-25,0,0.2987452785925279
-Temp-only: Tmax + cumulative heat,2,2025-09-01,0,0.2761621439823688
-Temp-only: Tmax + cumulative heat,2,2025-09-08,0,0.2529180782873898
-Temp-only: Tmax + cumulative heat,2,2025-09-15,1,0.286906503886473
-Temp-only: Tmax + cumulative heat,2,2025-09-22,0,0.2205903686643368
-Temp-only: Tmax + cumulative heat,2,2025-09-29,1,0.25031675107677437
-Seasonality only,2,2017-06-05,1,0.1619489871298835
-Seasonality only,2,2017-06-12,0,0.16446640701781337
-Seasonality only,2,2017-06-19,0,0.16585202021886655
-Seasonality only,2,2017-06-26,0,0.1663063030466109
-Seasonality only,2,2017-07-03,0,0.1660627973285693
-Seasonality only,2,2017-07-10,0,0.16539318670582956
-Seasonality only,2,2017-07-17,1,0.16459484729058985
-Seasonality only,2,2017-07-24,0,0.1639548826517394
-Seasonality only,2,2017-07-31,0,0.16370172891836055
-Seasonality only,2,2017-08-07,0,0.16396637304707587
-Seasonality only,2,2017-08-14,0,0.16477044650938236
-Seasonality only,2,2017-08-21,0,0.1660426458861136
-Seasonality only,2,2017-08-28,0,0.16765163649606615
-Seasonality only,2,2017-09-04,1,0.16944115074218927
-Seasonality only,2,2017-09-11,1,0.17125879105235173
-Seasonality only,2,2017-09-18,1,0.1729763586619901
-Seasonality only,2,2017-09-25,1,0.17450150167345843
-Seasonality only,2,2018-06-04,0,0.18125323048336792
-Seasonality only,2,2018-06-11,0,0.17058044828816374
-Seasonality only,2,2018-06-18,0,0.16250309657666118
-Seasonality only,2,2018-06-25,0,0.15689356287166945
-Seasonality only,2,2018-07-02,0,0.1532735539432379
-Seasonality only,2,2018-07-09,0,0.15099315159683194
-Seasonality only,2,2018-07-16,0,0.14940940481065948
-Seasonality only,2,2018-07-23,1,0.1480158231886503
-Seasonality only,2,2018-07-30,0,0.14651344671599592
-Seasonality only,2,2018-08-06,0,0.1448356254166847
-Seasonality only,2,2018-08-13,0,0.14313993034320058
-Seasonality only,2,2018-08-20,0,0.14177192763882365
-Seasonality only,2,2018-08-27,0,0.14119861661841185
-Seasonality only,2,2018-09-03,0,0.14191231381123
-Seasonality only,2,2018-09-10,0,0.14431974366262443
-Seasonality only,2,2018-09-17,0,0.14864732969218605
-Seasonality only,2,2018-09-24,0,0.15489738572241793
-Seasonality only,2,2019-06-03,0,0.11203546248545627
-Seasonality only,2,2019-06-10,0,0.10564725175211291
-Seasonality only,2,2019-06-17,1,0.1023736887013224
-Seasonality only,2,2019-06-24,0,0.10156981140866024
-Seasonality only,2,2019-07-01,0,0.10265303779744878
-Seasonality only,2,2019-07-08,0,0.10514238671981928
-Seasonality only,2,2019-07-15,0,0.10866849382462233
-Seasonality only,2,2019-07-22,0,0.1129719676523394
-Seasonality only,2,2019-07-29,0,0.11790052882844737
-Seasonality only,2,2019-08-05,0,0.12341012508246936
-Seasonality only,2,2019-08-12,0,0.12957141493787516
-Seasonality only,2,2019-08-19,0,0.136579534628308
-Seasonality only,2,2019-08-26,0,0.144760775115894
-Seasonality only,2,2019-09-02,0,0.15456379113985072
-Seasonality only,2,2019-09-09,0,0.16651546126909123
-Seasonality only,2,2019-09-16,0,0.1811164855256362
-Seasonality only,2,2019-09-23,0,0.19866062327797063
-Seasonality only,2,2019-09-30,0,0.21900110761611025
-Seasonality only,2,2023-06-05,0,0.3718679976677748
-Seasonality only,2,2023-06-12,0,0.3705155391875259
-Seasonality only,2,2023-06-19,0,0.36937375851924364
-Seasonality only,2,2023-06-26,0,0.3684726403237903
-Seasonality only,2,2023-07-03,0,0.367836440956897
-Seasonality only,2,2023-07-10,0,0.36748250175136904
-Seasonality only,2,2023-07-17,0,0.3674203840524369
-Seasonality only,2,2023-07-24,0,0.3676514072388413
-Seasonality only,2,2023-07-31,1,0.3681686343813686
-Seasonality only,2,2023-08-07,1,0.36895730532170656
-Seasonality only,2,2023-08-14,1,0.36999567114467674
-Seasonality only,2,2023-08-21,1,0.37125614513450955
-Seasonality only,2,2023-08-28,0,0.3727066598102085
-Seasonality only,2,2023-09-04,0,0.3743121110259353
-Seasonality only,2,2023-09-11,1,0.3760357782518522
-Seasonality only,2,2023-09-18,1,0.37784063156072545
-Seasonality only,2,2023-09-25,1,0.37969046492994485
-Seasonality only,2,2024-06-03,0,0.3696506933638692
-Seasonality only,2,2024-06-10,0,0.35397050885527087
-Seasonality only,2,2024-06-17,0,0.340282851639365
-Seasonality only,2,2024-06-24,0,0.32879938050872654
-Seasonality only,2,2024-07-01,0,0.3195853174058339
-Seasonality only,2,2024-07-08,0,0.312608289447121
-Seasonality only,2,2024-07-15,1,0.30778675185251836
-Seasonality only,2,2024-07-22,1,0.30502912577387403
-Seasonality only,2,2024-07-29,0,0.3042610186124115
-Seasonality only,2,2024-08-05,0,0.3054413312218196
-Seasonality only,2,2024-08-12,0,0.3085689453295859
-Seasonality only,2,2024-08-19,0,0.31368099827334595
-Seasonality only,2,2024-08-26,0,0.32084243514012606
-Seasonality only,2,2024-09-02,0,0.3301253884915592
-Seasonality only,2,2024-09-09,0,0.3415768279593896
-Seasonality only,2,2024-09-16,1,0.35517484830056323
-Seasonality only,2,2024-09-23,0,0.3707787133864644
-Seasonality only,2,2024-09-30,0,0.3880848374943291
-Seasonality only,2,2025-06-02,0,0.28334525532550464
-Seasonality only,2,2025-06-09,1,0.2825198611747708
-Seasonality only,2,2025-06-16,1,0.2821688089973505
-Seasonality only,2,2025-06-23,0,0.28230160174999597
-Seasonality only,2,2025-06-30,0,0.2829172732347127
-Seasonality only,2,2025-07-07,0,0.28400436897243814
-Seasonality only,2,2025-07-14,0,0.2855413340699762
-Seasonality only,2,2025-07-21,0,0.28749729298537263
-Seasonality only,2,2025-07-28,1,0.28983317576685647
-Seasonality only,2,2025-08-04,1,0.29250311581828037
-Seasonality only,2,2025-08-11,0,0.29545602055243864
-Seasonality only,2,2025-08-18,0,0.298637203282854
-Seasonality only,2,2025-08-25,0,0.3019899656600661
-Seasonality only,2,2025-09-01,0,0.3054570355340765
-Seasonality only,2,2025-09-08,0,0.3089817929766006
-Seasonality only,2,2025-09-15,1,0.312509252439192
-Seasonality only,2,2025-09-22,0,0.315986805334965
-Seasonality only,2,2025-09-29,1,0.3193647583490497
-Proposed + humidity,2,2017-06-05,1,0.2511779427220506
-Proposed + humidity,2,2017-06-12,0,0.24692117165228092
-Proposed + humidity,2,2017-06-19,0,0.1680436737194747
-Proposed + humidity,2,2017-06-26,0,0.11143005933369665
-Proposed + humidity,2,2017-07-03,0,0.20215605215560886
-Proposed + humidity,2,2017-07-10,0,0.2550985134255768
-Proposed + humidity,2,2017-07-17,1,0.17781893049430333
-Proposed + humidity,2,2017-07-24,0,0.2307035434626955
-Proposed + humidity,2,2017-07-31,0,0.3327559784123806
-Proposed + humidity,2,2017-08-07,0,0.2247434974047794
-Proposed + humidity,2,2017-08-14,0,0.2738112786480628
-Proposed + humidity,2,2017-08-21,0,0.25683998931675595
-Proposed + humidity,2,2017-08-28,0,0.12089913387482247
-Proposed + humidity,2,2017-09-04,1,0.2373575429232697
-Proposed + humidity,2,2017-09-11,1,0.20964197784492136
-Proposed + humidity,2,2017-09-18,1,0.16078474968784331
-Proposed + humidity,2,2017-09-25,1,0.17228977147435667
-Proposed + humidity,2,2018-06-04,0,0.11300325466334525
-Proposed + humidity,2,2018-06-11,0,0.1445710481693387
-Proposed + humidity,2,2018-06-18,0,0.19539580022243927
-Proposed + humidity,2,2018-06-25,0,0.09299641173819788
-Proposed + humidity,2,2018-07-02,0,0.10346072648829112
-Proposed + humidity,2,2018-07-09,0,0.11079368863775872
-Proposed + humidity,2,2018-07-16,0,0.10421027856714865
-Proposed + humidity,2,2018-07-23,1,0.11983749367172153
-Proposed + humidity,2,2018-07-30,0,0.18346192448584797
-Proposed + humidity,2,2018-08-06,0,0.09223279736162189
-Proposed + humidity,2,2018-08-13,0,0.10829934061501885
-Proposed + humidity,2,2018-08-20,0,0.13974575709056444
-Proposed + humidity,2,2018-08-27,0,0.12036266587814204
-Proposed + humidity,2,2018-09-03,0,0.13876450267544224
-Proposed + humidity,2,2018-09-10,0,0.13794609478997868
-Proposed + humidity,2,2018-09-17,0,0.1350338665739137
-Proposed + humidity,2,2018-09-24,0,0.15698599854865133
-Proposed + humidity,2,2019-06-03,0,0.18160017057532618
-Proposed + humidity,2,2019-06-10,0,0.14642978501442824
-Proposed + humidity,2,2019-06-17,1,0.09681233602280902
-Proposed + humidity,2,2019-06-24,0,0.10463980812571023
-Proposed + humidity,2,2019-07-01,0,0.11509330989423179
-Proposed + humidity,2,2019-07-08,0,0.09392622251119813
-Proposed + humidity,2,2019-07-15,0,0.10168477045771372
-Proposed + humidity,2,2019-07-22,0,0.10525061836810845
-Proposed + humidity,2,2019-07-29,0,0.11945706396552076
-Proposed + humidity,2,2019-08-05,0,0.10835758496069385
-Proposed + humidity,2,2019-08-12,0,0.12913252636817432
-Proposed + humidity,2,2019-08-19,0,0.1321428389724158
-Proposed + humidity,2,2019-08-26,0,0.11548791302077271
-Proposed + humidity,2,2019-09-02,0,0.14075059438585244
-Proposed + humidity,2,2019-09-09,0,0.16415420008614445
-Proposed + humidity,2,2019-09-16,0,0.11468722756326759
-Proposed + humidity,2,2019-09-23,0,0.1488565095755875
-Proposed + humidity,2,2019-09-30,0,0.23725993072517168
-Proposed + humidity,2,2023-06-05,0,0.27961329495802645
-Proposed + humidity,2,2023-06-12,0,0.3356214460053322
-Proposed + humidity,2,2023-06-19,0,0.3532291903274998
-Proposed + humidity,2,2023-06-26,0,0.35436243857476235
-Proposed + humidity,2,2023-07-03,0,0.3419164881206324
-Proposed + humidity,2,2023-07-10,0,0.3571733320269999
-Proposed + humidity,2,2023-07-17,0,0.39715836961661366
-Proposed + humidity,2,2023-07-24,0,0.3750411705630918
-Proposed + humidity,2,2023-07-31,1,0.39333707495075826
-Proposed + humidity,2,2023-08-07,1,0.4322465091086971
-Proposed + humidity,2,2023-08-14,1,0.4191586677270371
-Proposed + humidity,2,2023-08-21,1,0.4569867404680161
-Proposed + humidity,2,2023-08-28,0,0.3909877718419191
-Proposed + humidity,2,2023-09-04,0,0.33986973409991766
-Proposed + humidity,2,2023-09-11,1,0.3477681290087013
-Proposed + humidity,2,2023-09-18,1,0.3667800186460805
-Proposed + humidity,2,2023-09-25,1,0.4358577514014561
-Proposed + humidity,2,2024-06-03,0,0.31978658448923514
-Proposed + humidity,2,2024-06-10,0,0.3159757123637026
-Proposed + humidity,2,2024-06-17,0,0.3201482458868114
-Proposed + humidity,2,2024-06-24,0,0.3229273563780828
-Proposed + humidity,2,2024-07-01,0,0.3176765914776076
-Proposed + humidity,2,2024-07-08,0,0.31614244029275146
-Proposed + humidity,2,2024-07-15,1,0.3193631976661179
-Proposed + humidity,2,2024-07-22,1,0.3127714757144311
-Proposed + humidity,2,2024-07-29,0,0.32346406601351635
-Proposed + humidity,2,2024-08-05,0,0.3164406774305235
-Proposed + humidity,2,2024-08-12,0,0.32429959095798944
-Proposed + humidity,2,2024-08-19,0,0.32619046789024697
-Proposed + humidity,2,2024-08-26,0,0.3478594310918477
-Proposed + humidity,2,2024-09-02,0,0.33924283836291963
-Proposed + humidity,2,2024-09-09,0,0.3333770403401237
-Proposed + humidity,2,2024-09-16,1,0.36953095010017806
-Proposed + humidity,2,2024-09-23,0,0.35322280292857094
-Proposed + humidity,2,2024-09-30,0,0.36293920401401397
-Proposed + humidity,2,2025-06-02,0,0.23158997289667616
-Proposed + humidity,2,2025-06-09,1,0.2242452100470641
-Proposed + humidity,2,2025-06-16,1,0.29851785293419125
-Proposed + humidity,2,2025-06-23,0,0.3692885586826118
-Proposed + humidity,2,2025-06-30,0,0.3262528447816297
-Proposed + humidity,2,2025-07-07,0,0.219934617953547
-Proposed + humidity,2,2025-07-14,0,0.3063985352168682
-Proposed + humidity,2,2025-07-21,0,0.2807056781223441
-Proposed + humidity,2,2025-07-28,1,0.2767195368043327
-Proposed + humidity,2,2025-08-04,1,0.3522541007058006
-Proposed + humidity,2,2025-08-11,0,0.5033356597720733
-Proposed + humidity,2,2025-08-18,0,0.3668520320149507
-Proposed + humidity,2,2025-08-25,0,0.3142032102572104
-Proposed + humidity,2,2025-09-01,0,0.34599040730005276
-Proposed + humidity,2,2025-09-08,0,0.29198425085120444
-Proposed + humidity,2,2025-09-15,1,0.35360126581428575
-Proposed + humidity,2,2025-09-22,0,0.339264847760729
-Proposed + humidity,2,2025-09-29,1,0.35009818921019126
-Perfect-prognosis (proposed + target-week Tmax),2,2017-06-05,1,0.22385985688573692
-Perfect-prognosis (proposed + target-week Tmax),2,2017-06-12,0,0.25302306769575644
-Perfect-prognosis (proposed + target-week Tmax),2,2017-06-19,0,0.20465592341083086
-Perfect-prognosis (proposed + target-week Tmax),2,2017-06-26,0,0.1210913152964936
-Perfect-prognosis (proposed + target-week Tmax),2,2017-07-03,0,0.2020941338697895
-Perfect-prognosis (proposed + target-week Tmax),2,2017-07-10,0,0.24726198248287293
-Perfect-prognosis (proposed + target-week Tmax),2,2017-07-17,1,0.1551226355207003
-Perfect-prognosis (proposed + target-week Tmax),2,2017-07-24,0,0.20442474994888418
-Perfect-prognosis (proposed + target-week Tmax),2,2017-07-31,0,0.2628911315630867
-Perfect-prognosis (proposed + target-week Tmax),2,2017-08-07,0,0.2193034175065082
-Perfect-prognosis (proposed + target-week Tmax),2,2017-08-14,0,0.2941046924726988
-Perfect-prognosis (proposed + target-week Tmax),2,2017-08-21,0,0.2550552604346424
-Perfect-prognosis (proposed + target-week Tmax),2,2017-08-28,0,0.1417961046102085
-Perfect-prognosis (proposed + target-week Tmax),2,2017-09-04,1,0.19682099140018883
-Perfect-prognosis (proposed + target-week Tmax),2,2017-09-11,1,0.19368999936446327
-Perfect-prognosis (proposed + target-week Tmax),2,2017-09-18,1,0.14448414190539702
-Perfect-prognosis (proposed + target-week Tmax),2,2017-09-25,1,0.16540370356912348
-Perfect-prognosis (proposed + target-week Tmax),2,2018-06-04,0,0.1482519294161838
-Perfect-prognosis (proposed + target-week Tmax),2,2018-06-11,0,0.13545399694477597
-Perfect-prognosis (proposed + target-week Tmax),2,2018-06-18,0,0.12856169998723724
-Perfect-prognosis (proposed + target-week Tmax),2,2018-06-25,0,0.1329885312509912
-Perfect-prognosis (proposed + target-week Tmax),2,2018-07-02,0,0.12724651900624953
-Perfect-prognosis (proposed + target-week Tmax),2,2018-07-09,0,0.13104434218888705
-Perfect-prognosis (proposed + target-week Tmax),2,2018-07-16,0,0.15751215502733
-Perfect-prognosis (proposed + target-week Tmax),2,2018-07-23,1,0.14720769105767154
-Perfect-prognosis (proposed + target-week Tmax),2,2018-07-30,0,0.12674080691337442
-Perfect-prognosis (proposed + target-week Tmax),2,2018-08-06,0,0.1372138033889567
-Perfect-prognosis (proposed + target-week Tmax),2,2018-08-13,0,0.14813023512223342
-Perfect-prognosis (proposed + target-week Tmax),2,2018-08-20,0,0.1449806274391027
-Perfect-prognosis (proposed + target-week Tmax),2,2018-08-27,0,0.15265389083865463
-Perfect-prognosis (proposed + target-week Tmax),2,2018-09-03,0,0.17125551620510407
-Perfect-prognosis (proposed + target-week Tmax),2,2018-09-10,0,0.17155500554051958
-Perfect-prognosis (proposed + target-week Tmax),2,2018-09-17,0,0.1649134704333656
-Perfect-prognosis (proposed + target-week Tmax),2,2018-09-24,0,0.17633715521298007
-Perfect-prognosis (proposed + target-week Tmax),2,2019-06-03,0,0.10654055404059526
-Perfect-prognosis (proposed + target-week Tmax),2,2019-06-10,0,0.13422374891174407
-Perfect-prognosis (proposed + target-week Tmax),2,2019-06-17,1,0.111416190125298
-Perfect-prognosis (proposed + target-week Tmax),2,2019-06-24,0,0.11394655151318735
-Perfect-prognosis (proposed + target-week Tmax),2,2019-07-01,0,0.12227675670139315
-Perfect-prognosis (proposed + target-week Tmax),2,2019-07-08,0,0.11917709796072827
-Perfect-prognosis (proposed + target-week Tmax),2,2019-07-15,0,0.1195367186575265
-Perfect-prognosis (proposed + target-week Tmax),2,2019-07-22,0,0.12116137147477173
-Perfect-prognosis (proposed + target-week Tmax),2,2019-07-29,0,0.12865895890464066
-Perfect-prognosis (proposed + target-week Tmax),2,2019-08-05,0,0.1264384650300374
-Perfect-prognosis (proposed + target-week Tmax),2,2019-08-12,0,0.1332573140324849
-Perfect-prognosis (proposed + target-week Tmax),2,2019-08-19,0,0.13703712237864552
-Perfect-prognosis (proposed + target-week Tmax),2,2019-08-26,0,0.13342789015802917
-Perfect-prognosis (proposed + target-week Tmax),2,2019-09-02,0,0.1421209624837569
-Perfect-prognosis (proposed + target-week Tmax),2,2019-09-09,0,0.14947110033465608
-Perfect-prognosis (proposed + target-week Tmax),2,2019-09-16,0,0.151752971599284
-Perfect-prognosis (proposed + target-week Tmax),2,2019-09-23,0,0.154537802790956
-Perfect-prognosis (proposed + target-week Tmax),2,2019-09-30,0,0.15246081945535675
-Perfect-prognosis (proposed + target-week Tmax),2,2023-06-05,0,0.32915972299866764
-Perfect-prognosis (proposed + target-week Tmax),2,2023-06-12,0,0.3621919702124132
-Perfect-prognosis (proposed + target-week Tmax),2,2023-06-19,0,0.3465346735888068
-Perfect-prognosis (proposed + target-week Tmax),2,2023-06-26,0,0.356592933189011
-Perfect-prognosis (proposed + target-week Tmax),2,2023-07-03,0,0.3605996391768939
-Perfect-prognosis (proposed + target-week Tmax),2,2023-07-10,0,0.367706957805157
-Perfect-prognosis (proposed + target-week Tmax),2,2023-07-17,0,0.3939545418722578
-Perfect-prognosis (proposed + target-week Tmax),2,2023-07-24,0,0.3982182932599014
-Perfect-prognosis (proposed + target-week Tmax),2,2023-07-31,1,0.41991524839372024
-Perfect-prognosis (proposed + target-week Tmax),2,2023-08-07,1,0.4787995954342162
-Perfect-prognosis (proposed + target-week Tmax),2,2023-08-14,1,0.38795376250720076
-Perfect-prognosis (proposed + target-week Tmax),2,2023-08-21,1,0.40306510052548766
-Perfect-prognosis (proposed + target-week Tmax),2,2023-08-28,0,0.33066946081352716
-Perfect-prognosis (proposed + target-week Tmax),2,2023-09-04,0,0.33706811809182824
-Perfect-prognosis (proposed + target-week Tmax),2,2023-09-11,1,0.42155641355944545
-Perfect-prognosis (proposed + target-week Tmax),2,2023-09-18,1,0.41199619598598575
-Perfect-prognosis (proposed + target-week Tmax),2,2023-09-25,1,0.48268120794584163
-Perfect-prognosis (proposed + target-week Tmax),2,2024-06-03,0,0.317603374855718
-Perfect-prognosis (proposed + target-week Tmax),2,2024-06-10,0,0.29897787626491706
-Perfect-prognosis (proposed + target-week Tmax),2,2024-06-17,0,0.30478121938129965
-Perfect-prognosis (proposed + target-week Tmax),2,2024-06-24,0,0.3004822264579993
-Perfect-prognosis (proposed + target-week Tmax),2,2024-07-01,0,0.29555795536853574
-Perfect-prognosis (proposed + target-week Tmax),2,2024-07-08,0,0.2997343000686668
-Perfect-prognosis (proposed + target-week Tmax),2,2024-07-15,1,0.308883775246763
-Perfect-prognosis (proposed + target-week Tmax),2,2024-07-22,1,0.30539771467894955
-Perfect-prognosis (proposed + target-week Tmax),2,2024-07-29,0,0.3174780915361953
-Perfect-prognosis (proposed + target-week Tmax),2,2024-08-05,0,0.3075176473291414
-Perfect-prognosis (proposed + target-week Tmax),2,2024-08-12,0,0.31224758998071916
-Perfect-prognosis (proposed + target-week Tmax),2,2024-08-19,0,0.32657908361386967
-Perfect-prognosis (proposed + target-week Tmax),2,2024-08-26,0,0.3338718626440131
-Perfect-prognosis (proposed + target-week Tmax),2,2024-09-02,0,0.33281757427259
-Perfect-prognosis (proposed + target-week Tmax),2,2024-09-09,0,0.35080332749827753
-Perfect-prognosis (proposed + target-week Tmax),2,2024-09-16,1,0.3718627549743254
-Perfect-prognosis (proposed + target-week Tmax),2,2024-09-23,0,0.3662735062059573
-Perfect-prognosis (proposed + target-week Tmax),2,2024-09-30,0,0.3945688337083529
-Perfect-prognosis (proposed + target-week Tmax),2,2025-06-02,0,0.2253885747606271
-Perfect-prognosis (proposed + target-week Tmax),2,2025-06-09,1,0.27291943137213787
-Perfect-prognosis (proposed + target-week Tmax),2,2025-06-16,1,0.317480618506151
-Perfect-prognosis (proposed + target-week Tmax),2,2025-06-23,0,0.3272944695434717
-Perfect-prognosis (proposed + target-week Tmax),2,2025-06-30,0,0.3289218556034849
-Perfect-prognosis (proposed + target-week Tmax),2,2025-07-07,0,0.21979748245762423
-Perfect-prognosis (proposed + target-week Tmax),2,2025-07-14,0,0.28099324829461564
-Perfect-prognosis (proposed + target-week Tmax),2,2025-07-21,0,0.27525485740155187
-Perfect-prognosis (proposed + target-week Tmax),2,2025-07-28,1,0.35150639520761523
-Perfect-prognosis (proposed + target-week Tmax),2,2025-08-04,1,0.4107752433579666
-Perfect-prognosis (proposed + target-week Tmax),2,2025-08-11,0,0.4982552474150683
-Perfect-prognosis (proposed + target-week Tmax),2,2025-08-18,0,0.3605896311897399
-Perfect-prognosis (proposed + target-week Tmax),2,2025-08-25,0,0.3071860331601615
-Perfect-prognosis (proposed + target-week Tmax),2,2025-09-01,0,0.3406698572023032
-Perfect-prognosis (proposed + target-week Tmax),2,2025-09-08,0,0.24606546872716414
-Perfect-prognosis (proposed + target-week Tmax),2,2025-09-15,1,0.4224839903026288
-Perfect-prognosis (proposed + target-week Tmax),2,2025-09-22,0,0.24566376071915416
-Perfect-prognosis (proposed + target-week Tmax),2,2025-09-29,1,0.348023534224491
+model,lead_weeks,monday,y,p,fold_test_summer,sample
+Proposed (temperature + calendar),1,2017-06-05,1,0.1364705029914135,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-06-12,1,0.14347733777359198,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-06-19,0,0.1595633591053455,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-06-26,0,0.16869343731353884,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-07-03,0,0.16435555928410564,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-07-10,0,0.16755390179639162,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-07-17,0,0.19207380246520375,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-07-24,1,0.18532948529084436,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-07-31,0,0.19083732743876172,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-08-07,0,0.21048384623253716,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-08-14,0,0.19603169885687208,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-08-21,0,0.20265244361398702,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-08-28,0,0.20712758074355117,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-09-04,0,0.1966903905200572,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-09-11,1,0.19454308441734716,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2017-09-18,1,0.20327737088897357,2017,excl_test (primary)
+Proposed (temperature + calendar),1,2018-06-04,0,0.07855557625549812,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-06-11,0,0.0695766221991085,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-06-18,0,0.09036732377725043,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-06-25,0,0.10164774978023967,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-07-02,0,0.09753955232245935,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-07-09,0,0.1150678299908411,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-07-16,0,0.09743430466125091,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-07-23,0,0.0883426516119068,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-07-30,1,0.24691121747494657,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-08-06,0,0.23945249465200924,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-08-13,0,0.11463703003723673,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-08-20,0,0.09308574299174066,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-08-27,0,0.09853977867262136,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-09-03,0,0.08751273910980872,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-09-10,0,0.08425303837222008,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2018-09-17,0,0.0973529805460029,2018,excl_test (primary)
+Proposed (temperature + calendar),1,2019-06-03,0,0.08002864074103955,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-06-10,0,0.05101001013015279,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-06-17,0,0.07800271271764998,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-06-24,1,0.34615104090671767,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-07-01,0,0.08794112325381385,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-07-08,0,0.14236794561366506,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-07-15,0,0.10921275216160857,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-07-22,0,0.13884712575007285,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-07-29,0,0.09051687841346501,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-08-05,0,0.0992955622031347,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-08-12,0,0.10169385701352507,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-08-19,0,0.07497568939631925,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-08-26,0,0.09264429359189201,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-09-02,0,0.0691886757050888,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-09-09,0,0.04926630031471566,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-09-16,0,0.04668001725427717,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2019-09-23,0,0.05699688955284377,2019,excl_test (primary)
+Proposed (temperature + calendar),1,2023-06-05,0,0.13764049298858094,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-06-12,0,0.23299141018206404,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-06-19,0,0.3635282024523152,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-06-26,0,0.38217646864076266,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-07-03,0,0.3127280305315205,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-07-10,0,0.3638101258159947,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-07-17,0,0.4644592699545697,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-07-24,0,0.4008850514582871,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-07-31,0,0.41311447493601455,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-08-07,1,0.5381236487506758,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-08-14,1,0.5616148378050659,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-08-21,1,0.6274371788403253,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-08-28,1,0.4150234115028894,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-09-04,0,0.2582341942880159,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-09-11,0,0.2521396654069011,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2023-09-18,1,0.23435370669460667,2023,excl_test (primary)
+Proposed (temperature + calendar),1,2024-06-03,0,0.24315611622732494,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-06-10,0,0.13660640888618544,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-06-17,0,0.1227286725334256,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-06-24,0,0.1566026646228734,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-07-01,0,0.19772843593181585,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-07-08,0,0.2641941847861568,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-07-15,0,0.3720357104358371,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-07-22,1,0.4332353994790244,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-07-29,1,0.5470514921041358,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-08-05,0,0.5213670464490887,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-08-12,0,0.43678932603506815,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-08-19,0,0.4267713181141784,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-08-26,0,0.4229446443386225,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-09-02,0,0.31883576330109326,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-09-09,0,0.2630176146189115,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-09-16,0,0.3253260706792261,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2024-09-23,1,0.2702486177218965,2024,excl_test (primary)
+Proposed (temperature + calendar),1,2025-06-02,0,0.15848589283458223,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-06-09,0,0.16617757575762948,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-06-16,1,0.29122205175455873,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-06-23,1,0.5284727684844902,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-06-30,0,0.5358132148896914,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-07-07,0,0.2518326822003952,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-07-14,0,0.2914440252540023,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-07-21,0,0.24920553955210892,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-07-28,0,0.21478576379366357,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-08-04,1,0.42187970453703083,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-08-11,1,0.7543693059412737,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-08-18,0,0.6361125449116707,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-08-25,0,0.39393511613924675,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-09-01,0,0.2610650774590024,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-09-08,0,0.16592005573250057,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-09-15,0,0.30681406356458535,2025,excl_test (primary)
+Proposed (temperature + calendar),1,2025-09-22,1,0.1327891584995207,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-06-05,1,0.1627191347211938,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-06-12,1,0.17107569691923455,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-06-19,0,0.18992061937771995,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-06-26,0,0.20028888737433803,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-07-03,0,0.17588878898462768,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-07-10,0,0.16125188516247926,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-07-17,0,0.19463969933779113,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-07-24,1,0.17525432293492993,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-07-31,0,0.16911221610497287,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-08-07,0,0.19959662275913234,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-08-14,0,0.17438075772025,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-08-21,0,0.1860360009529792,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-08-28,0,0.20853834841385357,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-09-04,0,0.1912315772166621,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-09-11,1,0.18818609893234095,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2017-09-18,1,0.209343639901832,2017,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-06-04,0,0.13695635689088856,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-06-11,0,0.10236944204750646,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-06-18,0,0.10291402293291368,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-06-25,0,0.10878591935692818,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-07-02,0,0.11258138582040185,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-07-09,0,0.12960512484567951,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-07-16,0,0.11640214798320314,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-07-23,0,0.11719233909453819,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-07-30,1,0.2744179899425272,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-08-06,0,0.21039114818994545,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-08-13,0,0.13018425758554883,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-08-20,0,0.11750675339074662,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-08-27,0,0.11591450771393906,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-09-03,0,0.1053043789960592,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-09-10,0,0.09809426236912654,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2018-09-17,0,0.1031600302738525,2018,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-06-03,0,0.040154894907832105,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-06-10,0,0.02041873407640728,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-06-17,0,0.06817451645813757,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-06-24,1,0.5474251513066447,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-07-01,0,0.061026455565289496,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-07-08,0,0.19801787816309444,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-07-15,0,0.12368617241412654,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-07-22,0,0.20285978912369682,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-07-29,0,0.09433612380499014,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-08-05,0,0.1266296604114475,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-08-12,0,0.1266982146504555,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-08-19,0,0.0685230967225387,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-08-26,0,0.10987503207354447,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-09-02,0,0.05474743995234657,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-09-09,0,0.025484714377497598,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-09-16,0,0.023986652412404354,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2019-09-23,0,0.04061222294125213,2019,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-06-05,0,0.16891669916295007,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-06-12,0,0.2523176302541444,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-06-19,0,0.39302414293000165,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-06-26,0,0.4387879882117824,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-07-03,0,0.3953651687070578,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-07-10,0,0.40668392143108445,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-07-17,0,0.4820638650168004,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-07-24,0,0.45741382832506766,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-07-31,0,0.4223778477572521,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-08-07,1,0.4889078812899552,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-08-14,1,0.5128814061827477,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-08-21,1,0.5286821036089348,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-08-28,1,0.39269435781080947,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-09-04,0,0.22621509752237054,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-09-11,0,0.19662919242718593,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2023-09-18,1,0.18387400437735957,2023,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-06-03,0,0.26456826643730386,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-06-10,0,0.20616615596516263,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-06-17,0,0.19462434945037288,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-06-24,0,0.2333287214017774,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-07-01,0,0.2752730947330998,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-07-08,0,0.3286291927478853,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-07-15,0,0.39811176748850235,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-07-22,1,0.43253513478819694,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-07-29,1,0.4855378291514815,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-08-05,0,0.46104161797590554,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-08-12,0,0.3879698216668473,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-08-19,0,0.35139325759305234,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-08-26,0,0.3220607825903949,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-09-02,0,0.2479536268590373,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-09-09,0,0.19772109743132135,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-09-16,0,0.19706530238079498,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2024-09-23,1,0.1667351398790898,2024,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-06-02,0,0.1900301583355485,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-06-09,0,0.2032881313482385,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-06-16,1,0.31121910756576504,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-06-23,1,0.4926752352377113,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-06-30,0,0.5272423512165848,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-07-07,0,0.33674030675880523,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-07-14,0,0.3352279953677324,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-07-21,0,0.316202535036466,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-07-28,0,0.2642143968002008,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-08-04,1,0.3848845779188476,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-08-11,1,0.6087313919812104,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-08-18,0,0.5170495599298791,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-08-25,0,0.30561652704952796,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-09-01,0,0.19845254117211517,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-09-08,0,0.12767530979359243,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-09-15,0,0.15970272385043913,2025,excl_test (primary)
+Temp-only: weekly Tmax,1,2025-09-22,1,0.08843694690624258,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-06-05,1,0.1653747592788511,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-06-12,1,0.17293135347013897,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-06-19,0,0.18984329525945245,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-06-26,0,0.1991668759423614,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-07-03,0,0.17777786249666092,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-07-10,0,0.16376445428799266,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-07-17,0,0.19388129627130704,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-07-24,1,0.17651713703193325,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-07-31,0,0.17140983721097122,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-08-07,0,0.19851863751934518,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-08-14,0,0.17581063244194975,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-08-21,0,0.18621571715770716,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-08-28,0,0.20708962547531887,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-09-04,0,0.1931226216962857,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-09-11,1,0.1897560831363451,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2017-09-18,1,0.2098944687272409,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-06-04,0,0.13258056223384088,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-06-11,0,0.10123675668061993,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-06-18,0,0.10001216268232661,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-06-25,0,0.10660206273719276,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-07-02,0,0.10999285473434157,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-07-09,0,0.12709743106154622,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-07-16,0,0.11424299946150095,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-07-23,0,0.1143701662728529,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-07-30,1,0.2769971505767588,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-08-06,0,0.21575367301690043,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-08-13,0,0.12826557109709438,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-08-20,0,0.11493229883967597,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-08-27,0,0.11373153895592529,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-09-03,0,0.10311834708370683,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-09-10,0,0.09657994879760033,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2018-09-17,0,0.10084070821464168,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-06-03,0,0.03995162335293751,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-06-10,0,0.020761741496961545,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-06-17,0,0.06331274626212322,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-06-24,1,0.5166770473889843,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-07-01,0,0.06868947263447737,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-07-08,0,0.1955153027197275,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-07-15,0,0.12873005430179266,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-07-22,0,0.20431055820016453,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-07-29,0,0.10006003406064472,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-08-05,0,0.12867034899250837,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-08-12,0,0.12944405570666262,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-08-19,0,0.07190127225063432,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-08-26,0,0.10981210670406982,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-09-02,0,0.05710705120736064,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-09-09,0,0.02651279310119505,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-09-16,0,0.02386878937802833,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2019-09-23,0,0.038871848825763916,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-06-05,0,0.1709728968941294,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-06-12,0,0.251290138698911,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-06-19,0,0.3920449766041692,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-06-26,0,0.43837836276612574,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-07-03,0,0.3953114839195438,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-07-10,0,0.4058156967898178,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-07-17,0,0.4812777373028582,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-07-24,0,0.45751415803073575,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-07-31,0,0.421786178861723,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-08-07,1,0.4879821970143605,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-08-14,1,0.5125960280278176,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-08-21,1,0.527856105182099,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-08-28,1,0.3937796625292236,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-09-04,0,0.2266817210081098,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-09-11,0,0.19725932817343086,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2023-09-18,1,0.18493639319430796,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-06-03,0,0.26387334420819214,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-06-10,0,0.20633488517662868,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-06-17,0,0.194312989903775,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-06-24,0,0.23268729063424362,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-07-01,0,0.2746875887964662,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-07-08,0,0.32809006244296873,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-07-15,0,0.3977840156153465,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-07-22,1,0.43260416213616026,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-07-29,1,0.48552224228896096,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-08-05,0,0.4615775150699755,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-08-12,0,0.3882645769264912,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-08-19,0,0.35131115089441095,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-08-26,0,0.3219348776867293,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-09-02,0,0.24794165796726397,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-09-09,0,0.19770743551712877,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-09-16,0,0.19679464059656274,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2024-09-23,1,0.16709432812803712,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-06-02,0,0.19015431868912516,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-06-09,0,0.20300030383860582,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-06-16,1,0.3106600172053624,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-06-23,1,0.4920966614098192,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-06-30,0,0.5276676937001857,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-07-07,0,0.3376850977717678,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-07-14,0,0.3346596864128004,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-07-21,0,0.31673750003305634,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-07-28,0,0.26420257166087585,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-08-04,1,0.38413977323217585,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-08-11,1,0.6081791608323215,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-08-18,0,0.5183249781740421,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-08-25,0,0.3061375138984111,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-09-01,0,0.1987077648570731,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-09-08,0,0.12777020693718485,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-09-15,0,0.15916622205827516,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,1,2025-09-22,1,0.08876986484382406,2025,excl_test (primary)
+Seasonality only,1,2017-06-05,1,0.15753371288490658,2017,excl_test (primary)
+Seasonality only,1,2017-06-12,1,0.15983188095339138,2017,excl_test (primary)
+Seasonality only,1,2017-06-19,0,0.16233140583953232,2017,excl_test (primary)
+Seasonality only,1,2017-06-26,0,0.16492752424035992,2017,excl_test (primary)
+Seasonality only,1,2017-07-03,0,0.16744897441638093,2017,excl_test (primary)
+Seasonality only,1,2017-07-10,0,0.16967760568602674,2017,excl_test (primary)
+Seasonality only,1,2017-07-17,0,0.17137694762537437,2017,excl_test (primary)
+Seasonality only,1,2017-07-24,1,0.17232296583989828,2017,excl_test (primary)
+Seasonality only,1,2017-07-31,0,0.17233112669116465,2017,excl_test (primary)
+Seasonality only,1,2017-08-07,0,0.17127671312601625,2017,excl_test (primary)
+Seasonality only,1,2017-08-14,0,0.16910811927721892,2017,excl_test (primary)
+Seasonality only,1,2017-08-21,0,0.16585410682164312,2017,excl_test (primary)
+Seasonality only,1,2017-08-28,0,0.1616254769481319,2017,excl_test (primary)
+Seasonality only,1,2017-09-04,0,0.1566101709094562,2017,excl_test (primary)
+Seasonality only,1,2017-09-11,1,0.15105985004788589,2017,excl_test (primary)
+Seasonality only,1,2017-09-18,1,0.14526670607959494,2017,excl_test (primary)
+Seasonality only,1,2018-06-04,0,0.2129253705772578,2018,excl_test (primary)
+Seasonality only,1,2018-06-11,0,0.19623581084062958,2018,excl_test (primary)
+Seasonality only,1,2018-06-18,0,0.1809603924298212,2018,excl_test (primary)
+Seasonality only,1,2018-06-25,0,0.16733766203216152,2018,excl_test (primary)
+Seasonality only,1,2018-07-02,0,0.15553541752341904,2018,excl_test (primary)
+Seasonality only,1,2018-07-09,0,0.1456524454924458,2018,excl_test (primary)
+Seasonality only,1,2018-07-16,0,0.13772761317520746,2018,excl_test (primary)
+Seasonality only,1,2018-07-23,0,0.13175336015608569,2018,excl_test (primary)
+Seasonality only,1,2018-07-30,1,0.12769030993755215,2018,excl_test (primary)
+Seasonality only,1,2018-08-06,0,0.12548027855913832,2018,excl_test (primary)
+Seasonality only,1,2018-08-13,0,0.12505597291186485,2018,excl_test (primary)
+Seasonality only,1,2018-08-20,0,0.12634674323936482,2018,excl_test (primary)
+Seasonality only,1,2018-08-27,0,0.12928064188952113,2018,excl_test (primary)
+Seasonality only,1,2018-09-03,0,0.13378366294435623,2018,excl_test (primary)
+Seasonality only,1,2018-09-10,0,0.13977739992999816,2018,excl_test (primary)
+Seasonality only,1,2018-09-17,0,0.14717647869658895,2018,excl_test (primary)
+Seasonality only,1,2019-06-03,0,0.13266844864552796,2019,excl_test (primary)
+Seasonality only,1,2019-06-10,0,0.1367374629222515,2019,excl_test (primary)
+Seasonality only,1,2019-06-17,0,0.13962114135079282,2019,excl_test (primary)
+Seasonality only,1,2019-06-24,1,0.14071886246055357,2019,excl_test (primary)
+Seasonality only,1,2019-07-01,0,0.13966676585891782,2019,excl_test (primary)
+Seasonality only,1,2019-07-08,0,0.13637069313994044,2019,excl_test (primary)
+Seasonality only,1,2019-07-15,0,0.13101480970832516,2019,excl_test (primary)
+Seasonality only,1,2019-07-22,0,0.12405184731059998,2019,excl_test (primary)
+Seasonality only,1,2019-07-29,0,0.11616271469216428,2019,excl_test (primary)
+Seasonality only,1,2019-08-05,0,0.10816743811194796,2019,excl_test (primary)
+Seasonality only,1,2019-08-12,0,0.10088737505428454,2019,excl_test (primary)
+Seasonality only,1,2019-08-19,0,0.09499251799233414,2019,excl_test (primary)
+Seasonality only,1,2019-08-26,0,0.09088942340317148,2019,excl_test (primary)
+Seasonality only,1,2019-09-02,0,0.08869077488927972,2019,excl_test (primary)
+Seasonality only,1,2019-09-09,0,0.08826535172547582,2019,excl_test (primary)
+Seasonality only,1,2019-09-16,0,0.08933137795126696,2019,excl_test (primary)
+Seasonality only,1,2019-09-23,0,0.09154997857009829,2019,excl_test (primary)
+Seasonality only,1,2023-06-05,0,0.3805161417416944,2023,excl_test (primary)
+Seasonality only,1,2023-06-12,0,0.3619960636346165,2023,excl_test (primary)
+Seasonality only,1,2023-06-19,0,0.3467647302136878,2023,excl_test (primary)
+Seasonality only,1,2023-06-26,0,0.33480460875998186,2023,excl_test (primary)
+Seasonality only,1,2023-07-03,0,0.3259064565295338,2023,excl_test (primary)
+Seasonality only,1,2023-07-10,0,0.3198108501652946,2023,excl_test (primary)
+Seasonality only,1,2023-07-17,0,0.3163008848966197,2023,excl_test (primary)
+Seasonality only,1,2023-07-24,0,0.31525276939540553,2023,excl_test (primary)
+Seasonality only,1,2023-07-31,0,0.3166576072065861,2023,excl_test (primary)
+Seasonality only,1,2023-08-07,1,0.32062323002684173,2023,excl_test (primary)
+Seasonality only,1,2023-08-14,1,0.32735664252454827,2023,excl_test (primary)
+Seasonality only,1,2023-08-21,1,0.3371191437874775,2023,excl_test (primary)
+Seasonality only,1,2023-08-28,1,0.3501409379102869,2023,excl_test (primary)
+Seasonality only,1,2023-09-04,0,0.36648658749628843,2023,excl_test (primary)
+Seasonality only,1,2023-09-11,0,0.3858864072697001,2023,excl_test (primary)
+Seasonality only,1,2023-09-18,1,0.40759388901403854,2023,excl_test (primary)
+Seasonality only,1,2024-06-03,0,0.3558264513771567,2024,excl_test (primary)
+Seasonality only,1,2024-06-10,0,0.33629824532721336,2024,excl_test (primary)
+Seasonality only,1,2024-06-17,0,0.31972596201341613,2024,excl_test (primary)
+Seasonality only,1,2024-06-24,0,0.3062449051498492,2024,excl_test (primary)
+Seasonality only,1,2024-07-01,0,0.2957758203893906,2024,excl_test (primary)
+Seasonality only,1,2024-07-08,0,0.28813740863921405,2024,excl_test (primary)
+Seasonality only,1,2024-07-15,0,0.28313366595161354,2024,excl_test (primary)
+Seasonality only,1,2024-07-22,1,0.28061020708647383,2024,excl_test (primary)
+Seasonality only,1,2024-07-29,1,0.2804851677338202,2024,excl_test (primary)
+Seasonality only,1,2024-08-05,0,0.28276223399264433,2024,excl_test (primary)
+Seasonality only,1,2024-08-12,0,0.2875303592100615,2024,excl_test (primary)
+Seasonality only,1,2024-08-19,0,0.29494998615711115,2024,excl_test (primary)
+Seasonality only,1,2024-08-26,0,0.30522090444328875,2024,excl_test (primary)
+Seasonality only,1,2024-09-02,0,0.3185241014039942,2024,excl_test (primary)
+Seasonality only,1,2024-09-09,0,0.33493241874579294,2024,excl_test (primary)
+Seasonality only,1,2024-09-16,0,0.35429705829679276,2024,excl_test (primary)
+Seasonality only,1,2024-09-23,1,0.37614056544823726,2024,excl_test (primary)
+Seasonality only,1,2025-06-02,0,0.18448933774747625,2025,excl_test (primary)
+Seasonality only,1,2025-06-09,0,0.19731839689177907,2025,excl_test (primary)
+Seasonality only,1,2025-06-16,1,0.2113729555105738,2025,excl_test (primary)
+Seasonality only,1,2025-06-23,1,0.2263219543789806,2025,excl_test (primary)
+Seasonality only,1,2025-06-30,0,0.24169146822579282,2025,excl_test (primary)
+Seasonality only,1,2025-07-07,0,0.25689207121836327,2025,excl_test (primary)
+Seasonality only,1,2025-07-14,0,0.2712701789633128,2025,excl_test (primary)
+Seasonality only,1,2025-07-21,0,0.28417190991176217,2025,excl_test (primary)
+Seasonality only,1,2025-07-28,0,0.29500375821213276,2025,excl_test (primary)
+Seasonality only,1,2025-08-04,1,0.3032773157755605,2025,excl_test (primary)
+Seasonality only,1,2025-08-11,1,0.30863321673797217,2025,excl_test (primary)
+Seasonality only,1,2025-08-18,0,0.3108476007698718,2025,excl_test (primary)
+Seasonality only,1,2025-08-25,0,0.3098289577730835,2025,excl_test (primary)
+Seasonality only,1,2025-09-01,0,0.3056133207566116,2025,excl_test (primary)
+Seasonality only,1,2025-09-08,0,0.2983626129945578,2025,excl_test (primary)
+Seasonality only,1,2025-09-15,0,0.2883662848235512,2025,excl_test (primary)
+Seasonality only,1,2025-09-22,1,0.27604171842650876,2025,excl_test (primary)
+Proposed + humidity,1,2017-06-05,1,0.15761404852092384,2017,excl_test (primary)
+Proposed + humidity,1,2017-06-12,1,0.13283932036140675,2017,excl_test (primary)
+Proposed + humidity,1,2017-06-19,0,0.147159320563517,2017,excl_test (primary)
+Proposed + humidity,1,2017-06-26,0,0.15009992935874908,2017,excl_test (primary)
+Proposed + humidity,1,2017-07-03,0,0.18004578874255142,2017,excl_test (primary)
+Proposed + humidity,1,2017-07-10,0,0.16824357823358815,2017,excl_test (primary)
+Proposed + humidity,1,2017-07-17,0,0.15982473780743509,2017,excl_test (primary)
+Proposed + humidity,1,2017-07-24,1,0.16517724583562024,2017,excl_test (primary)
+Proposed + humidity,1,2017-07-31,0,0.16247082928209466,2017,excl_test (primary)
+Proposed + humidity,1,2017-08-07,0,0.14992611705250278,2017,excl_test (primary)
+Proposed + humidity,1,2017-08-14,0,0.16905870803272716,2017,excl_test (primary)
+Proposed + humidity,1,2017-08-21,0,0.1727400323725283,2017,excl_test (primary)
+Proposed + humidity,1,2017-08-28,0,0.2123172221774594,2017,excl_test (primary)
+Proposed + humidity,1,2017-09-04,0,0.19181734437320733,2017,excl_test (primary)
+Proposed + humidity,1,2017-09-11,1,0.1714199928982535,2017,excl_test (primary)
+Proposed + humidity,1,2017-09-18,1,0.19695402268153064,2017,excl_test (primary)
+Proposed + humidity,1,2018-06-04,0,0.06868163822166383,2018,excl_test (primary)
+Proposed + humidity,1,2018-06-11,0,0.06341975869010615,2018,excl_test (primary)
+Proposed + humidity,1,2018-06-18,0,0.12180091358386581,2018,excl_test (primary)
+Proposed + humidity,1,2018-06-25,0,0.07154827638686485,2018,excl_test (primary)
+Proposed + humidity,1,2018-07-02,0,0.08345589775031453,2018,excl_test (primary)
+Proposed + humidity,1,2018-07-09,0,0.104723420342964,2018,excl_test (primary)
+Proposed + humidity,1,2018-07-16,0,0.08947579795365956,2018,excl_test (primary)
+Proposed + humidity,1,2018-07-23,0,0.09467470158096229,2018,excl_test (primary)
+Proposed + humidity,1,2018-07-30,1,0.33109452998129757,2018,excl_test (primary)
+Proposed + humidity,1,2018-08-06,0,0.1607176689400793,2018,excl_test (primary)
+Proposed + humidity,1,2018-08-13,0,0.08673020349231209,2018,excl_test (primary)
+Proposed + humidity,1,2018-08-20,0,0.1273470791193503,2018,excl_test (primary)
+Proposed + humidity,1,2018-08-27,0,0.08524194490948138,2018,excl_test (primary)
+Proposed + humidity,1,2018-09-03,0,0.06674872563320347,2018,excl_test (primary)
+Proposed + humidity,1,2018-09-10,0,0.06673548768114071,2018,excl_test (primary)
+Proposed + humidity,1,2018-09-17,0,0.07267217755721457,2018,excl_test (primary)
+Proposed + humidity,1,2019-06-03,0,0.10970018249367253,2019,excl_test (primary)
+Proposed + humidity,1,2019-06-10,0,0.06814281355179745,2019,excl_test (primary)
+Proposed + humidity,1,2019-06-17,0,0.09086414334704822,2019,excl_test (primary)
+Proposed + humidity,1,2019-06-24,1,0.31466660738173186,2019,excl_test (primary)
+Proposed + humidity,1,2019-07-01,0,0.09021309166661111,2019,excl_test (primary)
+Proposed + humidity,1,2019-07-08,0,0.13557692456578238,2019,excl_test (primary)
+Proposed + humidity,1,2019-07-15,0,0.10979823300069831,2019,excl_test (primary)
+Proposed + humidity,1,2019-07-22,0,0.148618180496059,2019,excl_test (primary)
+Proposed + humidity,1,2019-07-29,0,0.10855427803331112,2019,excl_test (primary)
+Proposed + humidity,1,2019-08-05,0,0.1046012414439375,2019,excl_test (primary)
+Proposed + humidity,1,2019-08-12,0,0.13607078616793075,2019,excl_test (primary)
+Proposed + humidity,1,2019-08-19,0,0.08843751698677194,2019,excl_test (primary)
+Proposed + humidity,1,2019-08-26,0,0.08461217291016672,2019,excl_test (primary)
+Proposed + humidity,1,2019-09-02,0,0.07173487353083453,2019,excl_test (primary)
+Proposed + humidity,1,2019-09-09,0,0.04168409923299681,2019,excl_test (primary)
+Proposed + humidity,1,2019-09-16,0,0.028121397575451696,2019,excl_test (primary)
+Proposed + humidity,1,2019-09-23,0,0.04351813562882043,2019,excl_test (primary)
+Proposed + humidity,1,2023-06-05,0,0.13201158782530828,2023,excl_test (primary)
+Proposed + humidity,1,2023-06-12,0,0.2199753107783835,2023,excl_test (primary)
+Proposed + humidity,1,2023-06-19,0,0.3356885776693365,2023,excl_test (primary)
+Proposed + humidity,1,2023-06-26,0,0.36035936721959927,2023,excl_test (primary)
+Proposed + humidity,1,2023-07-03,0,0.302844623345571,2023,excl_test (primary)
+Proposed + humidity,1,2023-07-10,0,0.3446674126770839,2023,excl_test (primary)
+Proposed + humidity,1,2023-07-17,0,0.45643077684534883,2023,excl_test (primary)
+Proposed + humidity,1,2023-07-24,0,0.4006894768202271,2023,excl_test (primary)
+Proposed + humidity,1,2023-07-31,0,0.4166856123610337,2023,excl_test (primary)
+Proposed + humidity,1,2023-08-07,1,0.5342820885746443,2023,excl_test (primary)
+Proposed + humidity,1,2023-08-14,1,0.5536679969601891,2023,excl_test (primary)
+Proposed + humidity,1,2023-08-21,1,0.6257006120936626,2023,excl_test (primary)
+Proposed + humidity,1,2023-08-28,1,0.4315248408571819,2023,excl_test (primary)
+Proposed + humidity,1,2023-09-04,0,0.24483126273067835,2023,excl_test (primary)
+Proposed + humidity,1,2023-09-11,0,0.23524755081025675,2023,excl_test (primary)
+Proposed + humidity,1,2023-09-18,1,0.24694115421262366,2023,excl_test (primary)
+Proposed + humidity,1,2024-06-03,0,0.23439243292149867,2024,excl_test (primary)
+Proposed + humidity,1,2024-06-10,0,0.12711125678211213,2024,excl_test (primary)
+Proposed + humidity,1,2024-06-17,0,0.12241680626266166,2024,excl_test (primary)
+Proposed + humidity,1,2024-06-24,0,0.1444399606964641,2024,excl_test (primary)
+Proposed + humidity,1,2024-07-01,0,0.17931386667464833,2024,excl_test (primary)
+Proposed + humidity,1,2024-07-08,0,0.24899099962865082,2024,excl_test (primary)
+Proposed + humidity,1,2024-07-15,0,0.35546567018595465,2024,excl_test (primary)
+Proposed + humidity,1,2024-07-22,1,0.41697542674586835,2024,excl_test (primary)
+Proposed + humidity,1,2024-07-29,1,0.5493056427886436,2024,excl_test (primary)
+Proposed + humidity,1,2024-08-05,0,0.5092986698392069,2024,excl_test (primary)
+Proposed + humidity,1,2024-08-12,0,0.4049171195782743,2024,excl_test (primary)
+Proposed + humidity,1,2024-08-19,0,0.4138318090903157,2024,excl_test (primary)
+Proposed + humidity,1,2024-08-26,0,0.362591906965595,2024,excl_test (primary)
+Proposed + humidity,1,2024-09-02,0,0.30439234345632754,2024,excl_test (primary)
+Proposed + humidity,1,2024-09-09,0,0.31795146479638065,2024,excl_test (primary)
+Proposed + humidity,1,2024-09-16,0,0.32182977823221853,2024,excl_test (primary)
+Proposed + humidity,1,2024-09-23,1,0.32061126622816644,2024,excl_test (primary)
+Proposed + humidity,1,2025-06-02,0,0.1459032804922948,2025,excl_test (primary)
+Proposed + humidity,1,2025-06-09,0,0.1313051224426868,2025,excl_test (primary)
+Proposed + humidity,1,2025-06-16,1,0.3084817539717213,2025,excl_test (primary)
+Proposed + humidity,1,2025-06-23,1,0.5521515275024775,2025,excl_test (primary)
+Proposed + humidity,1,2025-06-30,0,0.526529974489258,2025,excl_test (primary)
+Proposed + humidity,1,2025-07-07,0,0.17655207891731028,2025,excl_test (primary)
+Proposed + humidity,1,2025-07-14,0,0.28147720180208446,2025,excl_test (primary)
+Proposed + humidity,1,2025-07-21,0,0.27103219302656073,2025,excl_test (primary)
+Proposed + humidity,1,2025-07-28,0,0.2067960179191842,2025,excl_test (primary)
+Proposed + humidity,1,2025-08-04,1,0.40644275126151497,2025,excl_test (primary)
+Proposed + humidity,1,2025-08-11,1,0.8018479755626878,2025,excl_test (primary)
+Proposed + humidity,1,2025-08-18,0,0.6301851384403191,2025,excl_test (primary)
+Proposed + humidity,1,2025-08-25,0,0.40566257049814297,2025,excl_test (primary)
+Proposed + humidity,1,2025-09-01,0,0.36725256644417503,2025,excl_test (primary)
+Proposed + humidity,1,2025-09-08,0,0.21680608670517423,2025,excl_test (primary)
+Proposed + humidity,1,2025-09-15,0,0.315355820520395,2025,excl_test (primary)
+Proposed + humidity,1,2025-09-22,1,0.3497829798906502,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-06-05,1,0.12689801356612126,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-06-12,1,0.1505054231610405,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-06-19,0,0.1832913726331633,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-06-26,0,0.17202126282180027,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-07-03,0,0.14833425527302715,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-07-10,0,0.17292238914550662,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-07-17,0,0.19315156277942092,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-07-24,1,0.1695488180712734,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-07-31,0,0.1952013146365463,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-08-07,0,0.20452244841040815,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-08-14,0,0.19322183654395267,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-08-21,0,0.22206176517133727,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-08-28,0,0.20353354441173635,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-09-04,0,0.18202583170431721,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-09-11,1,0.19314974547810201,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2017-09-18,1,0.19781167756341844,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-06-04,0,0.08361659665856304,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-06-11,0,0.07500555752942016,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-06-18,0,0.09304375940224939,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-06-25,0,0.10573823734627226,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-07-02,0,0.10284291793693427,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-07-09,0,0.11369499912551788,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-07-16,0,0.10143487517797328,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-07-23,0,0.11888575433663788,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-07-30,1,0.21730435780364452,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-08-06,0,0.21816253737946992,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-08-13,0,0.11840393974660486,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-08-20,0,0.0994567535762313,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-08-27,0,0.10507411146628842,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-09-03,0,0.09278611337713893,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-09-10,0,0.09182691820800286,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2018-09-17,0,0.10585692997975564,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-06-03,0,0.06402252764071636,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-06-10,0,0.05219419374694362,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-06-17,0,0.1155920666420396,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-06-24,1,0.28827246506885645,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-07-01,0,0.09541068233461503,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-07-08,0,0.13744195366521925,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-07-15,0,0.11858061587651862,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-07-22,0,0.12556137916040003,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-07-29,0,0.09402902548482873,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-08-05,0,0.10405302096045273,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-08-12,0,0.09530072221365159,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-08-19,0,0.08424315958980493,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-08-26,0,0.08954283492789517,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-09-02,0,0.06410633993692556,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-09-09,0,0.05213870786857825,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-09-16,0,0.05480251790758211,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2019-09-23,0,0.06343418603284945,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-06-05,0,0.13407567342318655,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-06-12,0,0.24049644404845982,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-06-19,0,0.3702721541045461,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-06-26,0,0.36328997620999054,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-07-03,0,0.32409113200128403,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-07-10,0,0.39599173749676336,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-07-17,0,0.46054692405484543,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-07-24,0,0.4197828113526501,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-07-31,0,0.4705614589953429,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-08-07,1,0.5769923049179598,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-08-14,1,0.6336027995156187,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-08-21,1,0.6111828353686518,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-08-28,1,0.378180270559354,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-09-04,0,0.23282326284154578,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-09-11,0,0.21668076328042682,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2023-09-18,1,0.26495122692710266,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-06-03,0,0.19240613405464677,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-06-10,0,0.12351264405460168,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-06-17,0,0.11576694976339481,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-06-24,0,0.1498886266747307,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-07-01,0,0.19891246243119554,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-07-08,0,0.28224344897477005,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-07-15,0,0.3934494692503847,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-07-22,1,0.4848083727497086,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-07-29,1,0.5681621576162884,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-08-05,0,0.5302767413871331,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-08-12,0,0.45544551706150366,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-08-19,0,0.44106837015797,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-08-26,0,0.4053975528606754,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-09-02,0,0.30527942351730597,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-09-09,0,0.2721311563445073,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-09-16,0,0.3032585417657798,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2024-09-23,1,0.28108460691604276,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-06-02,0,0.15536380466169417,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-06-09,0,0.18432723277686994,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-06-16,1,0.34962914154132974,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-06-23,1,0.5491269596747693,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-06-30,0,0.47547912473375936,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-07-07,0,0.2760715089259333,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-07-14,0,0.25592388681166983,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-07-21,0,0.23579649320265858,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-07-28,0,0.2581657844779144,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-08-04,1,0.5379271780628837,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-08-11,1,0.7527717929252211,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-08-18,0,0.6370761098891379,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-08-25,0,0.3797305996631531,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-09-01,0,0.23447692230333048,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-09-08,0,0.2078714884692804,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-09-15,0,0.23353194378630074,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),1,2025-09-22,1,0.16217619806867747,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2017-06-05,1,0.1727019193106113,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-06-12,0,0.14760050772425518,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-06-19,0,0.1304954484851191,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-06-26,0,0.12923532247111966,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-07-03,0,0.17710797667659084,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-07-10,0,0.18543872647349458,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-07-17,1,0.14542414312846438,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-07-24,0,0.17211217700011042,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-07-31,0,0.19444898787799317,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-08-07,0,0.1632439018665641,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-08-14,0,0.1920630800171735,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-08-21,0,0.19224844789801163,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-08-28,0,0.25125313876171407,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-09-04,1,0.3217389751618592,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2017-09-11,1,0.3218865109878554,2017,excl_test (primary)
+Proposed (temperature + calendar),2,2018-06-04,0,0.1673082592736578,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-06-11,0,0.20290368941879278,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-06-18,0,0.17123949822816675,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-06-25,0,0.14296665209027712,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-07-02,0,0.14899132531136247,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-07-09,0,0.14705343055429815,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-07-16,0,0.13368736217537758,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-07-23,1,0.14958540268595646,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-07-30,0,0.17309103434107057,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-08-06,0,0.12956851779895898,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-08-13,0,0.13753916389681906,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-08-20,0,0.15875823572456058,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-08-27,0,0.15720573535421056,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-09-03,0,0.16141832175801732,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2018-09-10,0,0.18541983685036545,2018,excl_test (primary)
+Proposed (temperature + calendar),2,2019-06-03,0,0.14095819071219368,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-06-10,0,0.09929055590980868,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-06-17,1,0.23604969955313793,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-06-24,0,0.3427175130154683,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-07-01,0,0.05970385615564411,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-07-08,0,0.1366190875204283,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-07-15,0,0.08573520055612367,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-07-22,0,0.1068114786162151,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-07-29,0,0.07468438681046667,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-08-05,0,0.09417628035034241,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-08-12,0,0.09049422443797484,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-08-19,0,0.0791611469927506,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-08-26,0,0.10175591102153414,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-09-02,0,0.0838624007181444,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-09-09,0,0.08413597594354937,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2019-09-16,0,0.10071277943289068,2019,excl_test (primary)
+Proposed (temperature + calendar),2,2023-06-05,0,0.2664362704943496,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-06-12,0,0.35039124551379935,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-06-19,0,0.3886785510659134,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-06-26,0,0.37746639151834516,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-07-03,0,0.34091918037528596,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-07-10,0,0.39790757172761415,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-07-17,0,0.4356821779010225,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-07-24,0,0.3716965890245752,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-07-31,1,0.40562560400953035,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-08-07,1,0.4680926854289002,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-08-14,1,0.44101242037060717,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-08-21,1,0.4944017558445737,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-08-28,0,0.3092871334947274,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-09-04,0,0.289790739104638,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2023-09-11,1,0.29818980407718515,2023,excl_test (primary)
+Proposed (temperature + calendar),2,2024-06-03,0,0.2751963137531908,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-06-10,0,0.23898788828371267,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-06-17,0,0.2516319970807766,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-06-24,0,0.26794350975391223,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-07-01,0,0.28112731322460655,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-07-08,0,0.30283404184625257,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-07-15,1,0.33105323365103206,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-07-22,1,0.34127249790868314,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-07-29,0,0.37559539787439755,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-08-05,0,0.35878026588338335,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-08-12,0,0.34610514600337344,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-08-19,0,0.3560636993426218,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-08-26,0,0.35718900598021913,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-09-02,0,0.3293043260596878,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-09-09,0,0.32649725033975147,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2024-09-16,1,0.35332446302541043,2024,excl_test (primary)
+Proposed (temperature + calendar),2,2025-06-02,0,0.22360715722973865,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-06-09,1,0.2526475240734118,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-06-16,1,0.3245297735720569,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-06-23,0,0.4141479052320598,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-06-30,0,0.3670678411940082,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-07-07,0,0.24392461695027037,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-07-14,0,0.3277073229375278,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-07-21,0,0.25762197659354397,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-07-28,1,0.2650167014067853,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-08-04,1,0.38162901769809515,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-08-11,0,0.5037869432987577,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-08-18,0,0.3517589643992644,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-08-25,0,0.2933003290697956,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-09-01,0,0.24999629031160997,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-09-08,0,0.20905106489571926,2025,excl_test (primary)
+Proposed (temperature + calendar),2,2025-09-15,1,0.31650253698426195,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-06-05,1,0.21121411920399655,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-06-12,0,0.1779754863921685,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-06-19,0,0.18008970781481348,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-06-26,0,0.299649097662451,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-07-03,0,0.2374809282395718,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-07-10,0,0.1861002447564444,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-07-17,1,0.19619569217445398,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-07-24,0,0.18633972213087538,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-07-31,0,0.18428516805551395,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-08-07,0,0.18591224903813033,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-08-14,0,0.17750677152430494,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-08-21,0,0.18775853867867778,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-08-28,0,0.3529092291788138,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-09-04,1,0.32998602358576884,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2017-09-11,1,0.3063516162712315,2017,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-06-04,0,0.17963042514582864,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-06-11,0,0.1994667297055713,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-06-18,0,0.16494249295564012,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-06-25,0,0.14941041910219707,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-07-02,0,0.15241972666025308,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-07-09,0,0.15154896896476078,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-07-16,0,0.14849327305668938,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-07-23,1,0.15372700231561875,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-07-30,0,0.1791024219951355,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-08-06,0,0.14736068956204185,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-08-13,0,0.1496696782857194,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-08-20,0,0.15149871688744165,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-08-27,0,0.14826950017792276,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-09-03,0,0.15429923004178894,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2018-09-10,0,0.1575618592456635,2018,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-06-03,0,0.11025762360561275,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-06-10,0,0.07580418958025385,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-06-17,1,0.22365932268156796,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-06-24,0,0.3952534345163699,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-07-01,0,0.045634033470391334,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-07-08,0,0.15016132234432758,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-07-15,0,0.08765859149226653,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-07-22,0,0.12392241342036318,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-07-29,0,0.07311895940740253,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-08-05,0,0.10833273793344524,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-08-12,0,0.10320426861029276,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-08-19,0,0.07645834940723968,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-08-26,0,0.1235750870734652,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-09-02,0,0.07732953508930095,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-09-09,0,0.06635561059251223,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2019-09-16,0,0.09760124849362878,2019,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-06-05,0,0.22542009944148642,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-06-12,0,0.3424415855349759,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-06-19,0,0.41305758595616476,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-06-26,0,0.4129619377968756,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-07-03,0,0.3688670352248733,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-07-10,0,0.4161349044959912,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-07-17,0,0.4608100656924233,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-07-24,0,0.3981011999101611,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-07-31,1,0.4121014715880793,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-08-07,1,0.473877923183335,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-08-14,1,0.4505916854885299,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-08-21,1,0.49513289933377497,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-08-28,0,0.3074203308303154,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-09-04,0,0.24483270529787737,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2023-09-11,1,0.23395088971546385,2023,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-06-03,0,0.2828343484061157,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-06-10,0,0.22175337736921372,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-06-17,0,0.22484145469690872,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-06-24,0,0.2573475042848546,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-07-01,0,0.28958550409336997,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-07-08,0,0.3334750061163396,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-07-15,1,0.3886775179470219,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-07-22,1,0.4074428422065554,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-07-29,0,0.45179837469226536,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-08-05,0,0.41872761283594473,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-08-12,0,0.36192266625568975,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-08-19,0,0.34127251744010345,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-08-26,0,0.31700967951290265,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-09-02,0,0.2538928183316444,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-09-09,0,0.22226599288824822,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2024-09-16,1,0.22607765253788834,2024,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-06-02,0,0.22169115604136203,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-06-09,1,0.2589657490291741,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-06-16,1,0.3411672949883897,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-06-23,0,0.43858440419572253,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-06-30,0,0.39308282666976274,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-07-07,0,0.26184980531024604,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-07-14,0,0.35454748645923245,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-07-21,0,0.273729845045075,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-07-28,1,0.27769740007313665,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-08-04,1,0.39231051197045996,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-08-11,0,0.5052960845250886,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-08-18,0,0.3350916819082202,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-08-25,0,0.26864704344421825,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-09-01,0,0.21919678378011875,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-09-08,0,0.17608496588489544,2025,excl_test (primary)
+Temp-only: weekly Tmax,2,2025-09-15,1,0.2483388299153639,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-06-05,1,0.21352449825506217,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-06-12,0,0.17813048203073026,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-06-19,0,0.18249858738254987,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-06-26,0,0.30833346160491654,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-07-03,0,0.24870379226549524,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-07-10,0,0.18415053414422397,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-07-17,1,0.19888793950309233,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-07-24,0,0.18960992634068238,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-07-31,0,0.1831788491190568,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-08-07,0,0.1876526296051222,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-08-14,0,0.17900965277039396,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-08-21,0,0.19101005968681953,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-08-28,0,0.36289638695345844,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-09-04,1,0.34987976724238185,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2017-09-11,1,0.323898884861851,2017,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-06-04,0,0.1923742193084017,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-06-11,0,0.20045657280590237,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-06-18,0,0.16160665006844196,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-06-25,0,0.14865431287030947,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-07-02,0,0.14958525574571568,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-07-09,0,0.1480445391573422,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-07-16,0,0.1494707376557378,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-07-23,1,0.1502644778711822,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-07-30,0,0.1725188432467101,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-08-06,0,0.15120953187447245,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-08-13,0,0.15267646722413755,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-08-20,0,0.1485392418122787,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-08-27,0,0.14719684686500797,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-09-03,0,0.15855549513332215,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2018-09-10,0,0.15719328070480235,2018,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-06-03,0,0.11840065757993011,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-06-10,0,0.08287036322856658,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-06-17,1,0.2380071893656388,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-06-24,0,0.3811252087408712,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-07-01,0,0.04570761318303784,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-07-08,0,0.14825835204316526,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-07-15,0,0.08727552908622283,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-07-22,0,0.12144251659312222,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-07-29,0,0.07326771869164035,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-08-05,0,0.10852419272018819,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-08-12,0,0.10320344170718702,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-08-19,0,0.07792055249797336,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-08-26,0,0.12541564322169,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-09-02,0,0.07975888782658648,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-09-09,0,0.0706649243415945,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2019-09-16,0,0.1078275638256224,2019,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-06-05,0,0.22577084643021247,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-06-12,0,0.3412709148915331,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-06-19,0,0.41292657489215506,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-06-26,0,0.41332837349239865,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-07-03,0,0.36917684979791465,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-07-10,0,0.4161248476115252,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-07-17,0,0.4611927618110832,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-07-24,0,0.3987962929794235,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-07-31,1,0.4123005836390255,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-08-07,1,0.47420915101667865,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-08-14,1,0.4514146373834967,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-08-21,1,0.4957047033316652,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-08-28,0,0.30818095021067754,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-09-04,0,0.2443985652278208,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2023-09-11,1,0.23318143213652068,2023,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-06-03,0,0.2827743119126951,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-06-10,0,0.22224577510774324,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-06-17,0,0.22510022142073272,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-06-24,0,0.25739913145407045,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-07-01,0,0.2895301630660675,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-07-08,0,0.33324801985906727,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-07-15,1,0.3882652882736402,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-07-22,1,0.40705024934114714,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-07-29,0,0.451184223430096,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-08-05,0,0.4184072646743761,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-08-12,0,0.36180130513198266,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-08-19,0,0.34113839850466726,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-08-26,0,0.3169730380890538,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-09-02,0,0.2541823663482113,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-09-09,0,0.22265395179294964,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2024-09-16,1,0.22634883620719262,2024,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-06-02,0,0.22178373364827494,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-06-09,1,0.25846995286109037,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-06-16,1,0.3405423628117196,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-06-23,0,0.43843681035189586,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-06-30,0,0.39423699175693167,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-07-07,0,0.26297574898273807,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-07-14,0,0.3539848864530606,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-07-21,0,0.27445207637585695,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-07-28,1,0.2777086067327054,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-08-04,1,0.3916649634175445,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-08-11,0,0.5053636170440982,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-08-18,0,0.33709830573041527,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-08-25,0,0.26933322936880927,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-09-01,0,0.21945260281691584,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-09-08,0,0.17617360980811905,2025,excl_test (primary)
+Temp-only: Tmax + cumulative heat,2,2025-09-15,1,0.24729167751565126,2025,excl_test (primary)
+Seasonality only,2,2017-06-05,1,0.12912659451266614,2017,excl_test (primary)
+Seasonality only,2,2017-06-12,0,0.15175600284529836,2017,excl_test (primary)
+Seasonality only,2,2017-06-19,0,0.1690482966507402,2017,excl_test (primary)
+Seasonality only,2,2017-06-26,0,0.17957196099728587,2017,excl_test (primary)
+Seasonality only,2,2017-07-03,0,0.18276677993052612,2017,excl_test (primary)
+Seasonality only,2,2017-07-10,0,0.17892886240527064,2017,excl_test (primary)
+Seasonality only,2,2017-07-17,1,0.16947851176006343,2017,excl_test (primary)
+Seasonality only,2,2017-07-24,0,0.15713053252771617,2017,excl_test (primary)
+Seasonality only,2,2017-07-31,0,0.14538385763349795,2017,excl_test (primary)
+Seasonality only,2,2017-08-07,0,0.1373003992369128,2017,excl_test (primary)
+Seasonality only,2,2017-08-14,0,0.13448669954860568,2017,excl_test (primary)
+Seasonality only,2,2017-08-21,0,0.1370993626882814,2017,excl_test (primary)
+Seasonality only,2,2017-08-28,0,0.14454841048869552,2017,excl_test (primary)
+Seasonality only,2,2017-09-04,1,0.15606232743014806,2017,excl_test (primary)
+Seasonality only,2,2017-09-11,1,0.17079435835164627,2017,excl_test (primary)
+Seasonality only,2,2018-06-04,0,0.27651776903896275,2018,excl_test (primary)
+Seasonality only,2,2018-06-11,0,0.24215847854831452,2018,excl_test (primary)
+Seasonality only,2,2018-06-18,0,0.21187302880025513,2018,excl_test (primary)
+Seasonality only,2,2018-06-25,0,0.18631048025131836,2018,excl_test (primary)
+Seasonality only,2,2018-07-02,0,0.1656240129783606,2018,excl_test (primary)
+Seasonality only,2,2018-07-09,0,0.1495893208985009,2018,excl_test (primary)
+Seasonality only,2,2018-07-16,0,0.1377656972056682,2018,excl_test (primary)
+Seasonality only,2,2018-07-23,1,0.1296378432544019,2018,excl_test (primary)
+Seasonality only,2,2018-07-30,0,0.1247119743886936,2018,excl_test (primary)
+Seasonality only,2,2018-08-06,0,0.12256738350476772,2018,excl_test (primary)
+Seasonality only,2,2018-08-13,0,0.12287646671209795,2018,excl_test (primary)
+Seasonality only,2,2018-08-20,0,0.12540713857496108,2018,excl_test (primary)
+Seasonality only,2,2018-08-27,0,0.13001809022729585,2018,excl_test (primary)
+Seasonality only,2,2018-09-03,0,0.1366533438089147,2018,excl_test (primary)
+Seasonality only,2,2018-09-10,0,0.14533935078658775,2018,excl_test (primary)
+Seasonality only,2,2019-06-03,0,0.2053141556823422,2019,excl_test (primary)
+Seasonality only,2,2019-06-10,0,0.18293150347045936,2019,excl_test (primary)
+Seasonality only,2,2019-06-17,1,0.1617718347756357,2019,excl_test (primary)
+Seasonality only,2,2019-06-24,0,0.1424265962026763,2019,excl_test (primary)
+Seasonality only,2,2019-07-01,0,0.12539439050085308,2019,excl_test (primary)
+Seasonality only,2,2019-07-08,0,0.11102464429431673,2019,excl_test (primary)
+Seasonality only,2,2019-07-15,0,0.0994805387404104,2019,excl_test (primary)
+Seasonality only,2,2019-07-22,0,0.09073912146490347,2019,excl_test (primary)
+Seasonality only,2,2019-07-29,0,0.0846271328587662,2019,excl_test (primary)
+Seasonality only,2,2019-08-05,0,0.08087624852074585,2019,excl_test (primary)
+Seasonality only,2,2019-08-12,0,0.07917867917726508,2019,excl_test (primary)
+Seasonality only,2,2019-08-19,0,0.07923060888077804,2019,excl_test (primary)
+Seasonality only,2,2019-08-26,0,0.08075975580014275,2019,excl_test (primary)
+Seasonality only,2,2019-09-02,0,0.08353947841084647,2019,excl_test (primary)
+Seasonality only,2,2019-09-09,0,0.08739418386092986,2019,excl_test (primary)
+Seasonality only,2,2019-09-16,0,0.09220041020937748,2019,excl_test (primary)
+Seasonality only,2,2023-06-05,0,0.37587473985311953,2023,excl_test (primary)
+Seasonality only,2,2023-06-12,0,0.3646207447437367,2023,excl_test (primary)
+Seasonality only,2,2023-06-19,0,0.3558246658904496,2023,excl_test (primary)
+Seasonality only,2,2023-06-26,0,0.3493774407552121,2023,excl_test (primary)
+Seasonality only,2,2023-07-03,0,0.3450588920676699,2023,excl_test (primary)
+Seasonality only,2,2023-07-10,0,0.3426166624614613,2023,excl_test (primary)
+Seasonality only,2,2023-07-17,0,0.34182532629529766,2023,excl_test (primary)
+Seasonality only,2,2023-07-24,0,0.34252338464441096,2023,excl_test (primary)
+Seasonality only,2,2023-07-31,1,0.3446302651575208,2023,excl_test (primary)
+Seasonality only,2,2023-08-07,1,0.34814609051327866,2023,excl_test (primary)
+Seasonality only,2,2023-08-14,1,0.35313553051586793,2023,excl_test (primary)
+Seasonality only,2,2023-08-21,1,0.3596951251922809,2023,excl_test (primary)
+Seasonality only,2,2023-08-28,0,0.36790290333932524,2023,excl_test (primary)
+Seasonality only,2,2023-09-04,0,0.3777521761262634,2023,excl_test (primary)
+Seasonality only,2,2023-09-11,1,0.3890798305737802,2023,excl_test (primary)
+Seasonality only,2,2024-06-03,0,0.3475966396065216,2024,excl_test (primary)
+Seasonality only,2,2024-06-10,0,0.328265369426572,2024,excl_test (primary)
+Seasonality only,2,2024-06-17,0,0.31277999825361463,2024,excl_test (primary)
+Seasonality only,2,2024-06-24,0,0.3009940192326441,2024,excl_test (primary)
+Seasonality only,2,2024-07-01,0,0.29259360281312136,2024,excl_test (primary)
+Seasonality only,2,2024-07-08,0,0.2872541311398901,2024,excl_test (primary)
+Seasonality only,2,2024-07-15,1,0.2847327335561421,2024,excl_test (primary)
+Seasonality only,2,2024-07-22,1,0.28491353984611206,2024,excl_test (primary)
+Seasonality only,2,2024-07-29,0,0.28782400027100735,2024,excl_test (primary)
+Seasonality only,2,2024-08-05,0,0.2936317080991066,2024,excl_test (primary)
+Seasonality only,2,2024-08-12,0,0.3026194947689578,2024,excl_test (primary)
+Seasonality only,2,2024-08-19,0,0.3151254161125066,2024,excl_test (primary)
+Seasonality only,2,2024-08-26,0,0.33142797002325625,2024,excl_test (primary)
+Seasonality only,2,2024-09-02,0,0.3515658803318608,2024,excl_test (primary)
+Seasonality only,2,2024-09-09,0,0.3751207422737121,2024,excl_test (primary)
+Seasonality only,2,2024-09-16,1,0.40105896675479186,2024,excl_test (primary)
+Seasonality only,2,2025-06-02,0,0.24383948766553246,2025,excl_test (primary)
+Seasonality only,2,2025-06-09,1,0.2478561196895568,2025,excl_test (primary)
+Seasonality only,2,2025-06-16,1,0.2527303088347444,2025,excl_test (primary)
+Seasonality only,2,2025-06-23,0,0.2582770462944756,2025,excl_test (primary)
+Seasonality only,2,2025-06-30,0,0.264275207797065,2025,excl_test (primary)
+Seasonality only,2,2025-07-07,0,0.2704839077405561,2025,excl_test (primary)
+Seasonality only,2,2025-07-14,0,0.2766603599986232,2025,excl_test (primary)
+Seasonality only,2,2025-07-21,0,0.2825766435839388,2025,excl_test (primary)
+Seasonality only,2,2025-07-28,1,0.2880332411171013,2025,excl_test (primary)
+Seasonality only,2,2025-08-04,1,0.2928682008569508,2025,excl_test (primary)
+Seasonality only,2,2025-08-11,0,0.2969618759701463,2025,excl_test (primary)
+Seasonality only,2,2025-08-18,0,0.30023804690649736,2025,excl_test (primary)
+Seasonality only,2,2025-08-25,0,0.30266263079703215,2025,excl_test (primary)
+Seasonality only,2,2025-09-01,0,0.3042411162319936,2025,excl_test (primary)
+Seasonality only,2,2025-09-08,0,0.30501545704457134,2025,excl_test (primary)
+Seasonality only,2,2025-09-15,1,0.30506059611964426,2025,excl_test (primary)
+Proposed + humidity,2,2017-06-05,1,0.18819728379510303,2017,excl_test (primary)
+Proposed + humidity,2,2017-06-12,0,0.16584582395043349,2017,excl_test (primary)
+Proposed + humidity,2,2017-06-19,0,0.1271154984248069,2017,excl_test (primary)
+Proposed + humidity,2,2017-06-26,0,0.12076315979035572,2017,excl_test (primary)
+Proposed + humidity,2,2017-07-03,0,0.18211256871412693,2017,excl_test (primary)
+Proposed + humidity,2,2017-07-10,0,0.17549186462579439,2017,excl_test (primary)
+Proposed + humidity,2,2017-07-17,1,0.13330306291590768,2017,excl_test (primary)
+Proposed + humidity,2,2017-07-24,0,0.169098965527176,2017,excl_test (primary)
+Proposed + humidity,2,2017-07-31,0,0.19996819716807968,2017,excl_test (primary)
+Proposed + humidity,2,2017-08-07,0,0.14119374607167776,2017,excl_test (primary)
+Proposed + humidity,2,2017-08-14,0,0.18155497449986072,2017,excl_test (primary)
+Proposed + humidity,2,2017-08-21,0,0.1843609381886051,2017,excl_test (primary)
+Proposed + humidity,2,2017-08-28,0,0.26227854800793415,2017,excl_test (primary)
+Proposed + humidity,2,2017-09-04,1,0.33007870552189406,2017,excl_test (primary)
+Proposed + humidity,2,2017-09-11,1,0.3060123119690462,2017,excl_test (primary)
+Proposed + humidity,2,2018-06-04,0,0.17035424125236753,2018,excl_test (primary)
+Proposed + humidity,2,2018-06-11,0,0.175204869126962,2018,excl_test (primary)
+Proposed + humidity,2,2018-06-18,0,0.16503174622342578,2018,excl_test (primary)
+Proposed + humidity,2,2018-06-25,0,0.1437449676483461,2018,excl_test (primary)
+Proposed + humidity,2,2018-07-02,0,0.14884923362538427,2018,excl_test (primary)
+Proposed + humidity,2,2018-07-09,0,0.14905996764243787,2018,excl_test (primary)
+Proposed + humidity,2,2018-07-16,0,0.14701532459784747,2018,excl_test (primary)
+Proposed + humidity,2,2018-07-23,1,0.15607614984562915,2018,excl_test (primary)
+Proposed + humidity,2,2018-07-30,0,0.15934315937012958,2018,excl_test (primary)
+Proposed + humidity,2,2018-08-06,0,0.13493721946311313,2018,excl_test (primary)
+Proposed + humidity,2,2018-08-13,0,0.14870402788889595,2018,excl_test (primary)
+Proposed + humidity,2,2018-08-20,0,0.1674099542847777,2018,excl_test (primary)
+Proposed + humidity,2,2018-08-27,0,0.16303132726886072,2018,excl_test (primary)
+Proposed + humidity,2,2018-09-03,0,0.16740296569376492,2018,excl_test (primary)
+Proposed + humidity,2,2018-09-10,0,0.17798045204309318,2018,excl_test (primary)
+Proposed + humidity,2,2019-06-03,0,0.3403056737169042,2019,excl_test (primary)
+Proposed + humidity,2,2019-06-10,0,0.28174397826298353,2019,excl_test (primary)
+Proposed + humidity,2,2019-06-17,1,0.2568353586421039,2019,excl_test (primary)
+Proposed + humidity,2,2019-06-24,0,0.3023129977669145,2019,excl_test (primary)
+Proposed + humidity,2,2019-07-01,0,0.07300997403288885,2019,excl_test (primary)
+Proposed + humidity,2,2019-07-08,0,0.09939153181416839,2019,excl_test (primary)
+Proposed + humidity,2,2019-07-15,0,0.07779928226648347,2019,excl_test (primary)
+Proposed + humidity,2,2019-07-22,0,0.10842790696383109,2019,excl_test (primary)
+Proposed + humidity,2,2019-07-29,0,0.10260385683976096,2019,excl_test (primary)
+Proposed + humidity,2,2019-08-05,0,0.09327487749883086,2019,excl_test (primary)
+Proposed + humidity,2,2019-08-12,0,0.1277375235863911,2019,excl_test (primary)
+Proposed + humidity,2,2019-08-19,0,0.10408866911861607,2019,excl_test (primary)
+Proposed + humidity,2,2019-08-26,0,0.0893571793518511,2019,excl_test (primary)
+Proposed + humidity,2,2019-09-02,0,0.09988802351737254,2019,excl_test (primary)
+Proposed + humidity,2,2019-09-09,0,0.11760140178204424,2019,excl_test (primary)
+Proposed + humidity,2,2019-09-16,0,0.09077735707619357,2019,excl_test (primary)
+Proposed + humidity,2,2023-06-05,0,0.25164458777081194,2023,excl_test (primary)
+Proposed + humidity,2,2023-06-12,0,0.33559866694689894,2023,excl_test (primary)
+Proposed + humidity,2,2023-06-19,0,0.3613185726605232,2023,excl_test (primary)
+Proposed + humidity,2,2023-06-26,0,0.35860832756734434,2023,excl_test (primary)
+Proposed + humidity,2,2023-07-03,0,0.33371326099187754,2023,excl_test (primary)
+Proposed + humidity,2,2023-07-10,0,0.3660931768583587,2023,excl_test (primary)
+Proposed + humidity,2,2023-07-17,0,0.4298249616824921,2023,excl_test (primary)
+Proposed + humidity,2,2023-07-24,0,0.3762581920775295,2023,excl_test (primary)
+Proposed + humidity,2,2023-07-31,1,0.4087021748253486,2023,excl_test (primary)
+Proposed + humidity,2,2023-08-07,1,0.4670898701029283,2023,excl_test (primary)
+Proposed + humidity,2,2023-08-14,1,0.42937815167747617,2023,excl_test (primary)
+Proposed + humidity,2,2023-08-21,1,0.48582048486922647,2023,excl_test (primary)
+Proposed + humidity,2,2023-08-28,0,0.3416434415220275,2023,excl_test (primary)
+Proposed + humidity,2,2023-09-04,0,0.2708961034013972,2023,excl_test (primary)
+Proposed + humidity,2,2023-09-11,1,0.27519446468886083,2023,excl_test (primary)
+Proposed + humidity,2,2024-06-03,0,0.2872922375299737,2024,excl_test (primary)
+Proposed + humidity,2,2024-06-10,0,0.2660094824776851,2024,excl_test (primary)
+Proposed + humidity,2,2024-06-17,0,0.26659464774891334,2024,excl_test (primary)
+Proposed + humidity,2,2024-06-24,0,0.278097091075224,2024,excl_test (primary)
+Proposed + humidity,2,2024-07-01,0,0.2820314982407994,2024,excl_test (primary)
+Proposed + humidity,2,2024-07-08,0,0.3002410640347808,2024,excl_test (primary)
+Proposed + humidity,2,2024-07-15,1,0.3277097779767063,2024,excl_test (primary)
+Proposed + humidity,2,2024-07-22,1,0.319804703151567,2024,excl_test (primary)
+Proposed + humidity,2,2024-07-29,0,0.36861430204356793,2024,excl_test (primary)
+Proposed + humidity,2,2024-08-05,0,0.3435325259800175,2024,excl_test (primary)
+Proposed + humidity,2,2024-08-12,0,0.33725593558638617,2024,excl_test (primary)
+Proposed + humidity,2,2024-08-19,0,0.333859338048394,2024,excl_test (primary)
+Proposed + humidity,2,2024-08-26,0,0.3626498267144754,2024,excl_test (primary)
+Proposed + humidity,2,2024-09-02,0,0.34092545253006196,2024,excl_test (primary)
+Proposed + humidity,2,2024-09-09,0,0.3344811869461493,2024,excl_test (primary)
+Proposed + humidity,2,2024-09-16,1,0.39158308873620756,2024,excl_test (primary)
+Proposed + humidity,2,2025-06-02,0,0.2238367405212134,2025,excl_test (primary)
+Proposed + humidity,2,2025-06-09,1,0.22340100102217922,2025,excl_test (primary)
+Proposed + humidity,2,2025-06-16,1,0.31391317784546785,2025,excl_test (primary)
+Proposed + humidity,2,2025-06-23,0,0.41609319178165266,2025,excl_test (primary)
+Proposed + humidity,2,2025-06-30,0,0.35924826120973014,2025,excl_test (primary)
+Proposed + humidity,2,2025-07-07,0,0.21338620979319703,2025,excl_test (primary)
+Proposed + humidity,2,2025-07-14,0,0.3099510392199342,2025,excl_test (primary)
+Proposed + humidity,2,2025-07-21,0,0.2624091958631217,2025,excl_test (primary)
+Proposed + humidity,2,2025-07-28,1,0.25627837430193895,2025,excl_test (primary)
+Proposed + humidity,2,2025-08-04,1,0.3609012583323295,2025,excl_test (primary)
+Proposed + humidity,2,2025-08-11,0,0.5406501666668776,2025,excl_test (primary)
+Proposed + humidity,2,2025-08-18,0,0.37037176409420036,2025,excl_test (primary)
+Proposed + humidity,2,2025-08-25,0,0.28816368802728715,2025,excl_test (primary)
+Proposed + humidity,2,2025-09-01,0,0.29259613205172963,2025,excl_test (primary)
+Proposed + humidity,2,2025-09-08,0,0.22952841926568612,2025,excl_test (primary)
+Proposed + humidity,2,2025-09-15,1,0.3143849933240303,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-06-05,1,0.18834801368271428,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-06-12,0,0.17130887846057627,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-06-19,0,0.145428103310815,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-06-26,0,0.1286637873247356,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-07-03,0,0.192645213271086,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-07-10,0,0.19599426567163536,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-07-17,1,0.13671169891551557,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-07-24,0,0.17602757491786325,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-07-31,0,0.1939939138162673,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-08-07,0,0.1565704977867395,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-08-14,0,0.21980227695168356,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-08-21,0,0.19611370112832258,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-08-28,0,0.1950653958976111,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-09-04,1,0.28346255768582806,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2017-09-11,1,0.27601374285391084,2017,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-06-04,0,0.1594700703958035,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-06-11,0,0.20170748297558702,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-06-18,0,0.17083241024697016,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-06-25,0,0.14031800846431122,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-07-02,0,0.1509069967695447,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-07-09,0,0.14653473806050585,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-07-16,0,0.12047665176857962,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-07-23,1,0.1417623115268838,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-07-30,0,0.1769099707996411,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-08-06,0,0.13112590090631324,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-08-13,0,0.13618268011817966,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-08-20,0,0.1633719216648478,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-08-27,0,0.15754984030954416,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-09-03,0,0.15361178690825003,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2018-09-10,0,0.18031586624074536,2018,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-06-03,0,0.09070301816418941,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-06-10,0,0.16631342773587812,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-06-17,1,0.14586721985413473,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-06-24,0,0.22373324580636222,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-07-01,0,0.07302179483089152,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-07-08,0,0.13313822870520994,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-07-15,0,0.08952347958898832,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-07-22,0,0.10527387060983878,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-07-29,0,0.09191734835348399,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-08-05,0,0.09427483356955142,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-08-12,0,0.10418992969069918,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-08-19,0,0.08825913574208172,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-08-26,0,0.0852245399911185,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-09-02,0,0.07774640937550222,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-09-09,0,0.08985296373490209,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2019-09-16,0,0.1062098228450384,2019,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-06-05,0,0.2955001689577284,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-06-12,0,0.38182254082756567,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-06-19,0,0.3644119847366085,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-06-26,0,0.3858728071905268,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-07-03,0,0.3837702901860626,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-07-10,0,0.39727949185885153,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-07-17,0,0.45057469307428044,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-07-24,0,0.443781287743828,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-07-31,1,0.4733698152148829,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-08-07,1,0.5663746136784934,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-08-14,1,0.40052450168568976,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-08-21,1,0.42243599383981456,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-08-28,0,0.2629958969463264,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-09-04,0,0.2486702773877291,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2023-09-11,1,0.3700100077868744,2023,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-06-03,0,0.23320204461986938,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-06-10,0,0.21571252818095235,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-06-17,0,0.22891425031541246,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-06-24,0,0.2578085055674492,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-07-01,0,0.2941088064258884,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-07-08,0,0.3274019635336844,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-07-15,1,0.3895133469641519,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-07-22,1,0.38064384653120314,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-07-29,0,0.3946195973468812,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-08-05,0,0.3785620117735715,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-08-12,0,0.36535480624779443,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-08-19,0,0.34525095628433,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-08-26,0,0.33738776204427,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-09-02,0,0.33600616472436035,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-09-09,0,0.312705931332643,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2024-09-16,1,0.3690754328809564,2024,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-06-02,0,0.23139027145817817,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-06-09,1,0.3067733406422473,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-06-16,1,0.36906223184521103,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-06-23,0,0.37589555345504494,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-06-30,0,0.3847591585290043,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-07-07,0,0.20918035626260945,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-07-14,0,0.28665472112044554,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-07-21,0,0.2837679639008201,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-07-28,1,0.3743062866345179,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-08-04,1,0.4402062757410669,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-08-11,0,0.544866843949912,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-08-18,0,0.35430492972916133,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-08-25,0,0.2615872911313569,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-09-01,0,0.29393523948623307,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-09-08,0,0.1683300087357531,2025,excl_test (primary)
+ORACLE perfect prognosis (proposed + observed target-week Tmax),2,2025-09-15,1,0.3623532906287205,2025,excl_test (primary)

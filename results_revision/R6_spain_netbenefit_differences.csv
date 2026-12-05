@@ -1,21 +1,31 @@
 n,events,dNB,lo,hi,blk_lo,blk_hi,TP_A,FP_A,TP_B,FP_B,comparator,lead_weeks,sample
-157,64,-0.0085,-0.0142,-0.0035,-0.0191,-0.0007,58,86,58,74,Temp-only: weekly Tmax,1,all test summers 2017-2026
-157,64,-0.0078,-0.0127,-0.0035,-0.0177,-0.0007,58,86,58,75,Temp-only: Tmax + cumulative heat,1,all test summers 2017-2026
-157,64,0.0219,0.0035,0.0467,0.0,0.063,58,86,55,90,Seasonality only,1,all test summers 2017-2026
-157,64,0.0007,-0.0184,0.0163,-0.0191,0.0198,58,86,58,87,Proposed + humidity,1,all test summers 2017-2026
-157,64,0.0,0.0,0.0,0.0,0.0,58,86,58,86,Perfect-prognosis (proposed + target-week Tmax),1,all test summers 2017-2026
-157,67,0.0007,0.0,0.0021,0.0,0.0021,67,89,67,90,Temp-only: weekly Tmax,2,all test summers 2017-2026
-157,67,0.0007,0.0,0.0021,0.0,0.0021,67,89,67,90,Temp-only: Tmax + cumulative heat,2,all test summers 2017-2026
-157,67,0.0007,0.0,0.0021,0.0,0.0021,67,89,67,90,Seasonality only,2,all test summers 2017-2026
-157,67,0.005,-0.0028,0.0191,-0.0035,0.0191,67,89,66,87,Proposed + humidity,2,all test summers 2017-2026
-157,67,0.0071,0.0,0.0212,0.0,0.0205,67,89,66,90,Perfect-prognosis (proposed + target-week Tmax),2,all test summers 2017-2026
-105,22,-0.0127,-0.0201,-0.0053,-0.0265,-0.0021,22,78,22,66,Temp-only: weekly Tmax,1,excluding 2020-22 test summers
-105,22,-0.0116,-0.019,-0.0053,-0.0243,-0.0021,22,78,22,67,Temp-only: Tmax + cumulative heat,1,excluding 2020-22 test summers
-105,22,0.0021,-0.0042,0.0085,-0.0042,0.0106,22,78,22,80,Seasonality only,1,excluding 2020-22 test summers
-105,22,0.0106,-0.0011,0.0317,-0.0011,0.0307,22,78,21,79,Proposed + humidity,1,excluding 2020-22 test summers
-105,22,0.0,0.0,0.0,0.0,0.0,22,78,22,78,Perfect-prognosis (proposed + target-week Tmax),1,excluding 2020-22 test summers
-105,24,0.0011,0.0,0.0032,0.0,0.0032,24,80,24,81,Temp-only: weekly Tmax,2,excluding 2020-22 test summers
-105,24,0.0011,0.0,0.0032,0.0,0.0032,24,80,24,81,Temp-only: Tmax + cumulative heat,2,excluding 2020-22 test summers
-105,24,0.0011,0.0,0.0032,0.0,0.0032,24,80,24,81,Seasonality only,2,excluding 2020-22 test summers
-105,24,0.0074,-0.0042,0.0286,-0.0053,0.0275,24,80,23,78,Proposed + humidity,2,excluding 2020-22 test summers
-105,24,0.0011,0.0,0.0032,0.0,0.0032,24,80,24,81,Perfect-prognosis (proposed + target-week Tmax),2,excluding 2020-22 test summers
+148,59,0.0158,-0.0075,0.0398,-0.012,0.0218,53,63,52,75,[Proposed] minus [Temp-only: weekly Tmax],1,all test summers 2017-2025
+148,59,0.0158,-0.0075,0.0398,-0.0113,0.0218,53,63,52,75,[Proposed] minus [Temp-only: Tmax + cumulative heat],1,all test summers 2017-2025
+148,59,0.0285,0.012,0.0503,0.0135,0.0465,53,63,51,83,[Proposed] minus [Seasonality only],1,all test summers 2017-2025
+148,59,-0.0023,-0.006,0.0015,-0.0053,0.0008,53,66,53,63,humidity added: [Proposed + humidity] minus [Proposed],1,all test summers 2017-2025
+148,59,0.0113,0.0015,0.0278,0.003,0.0263,53,63,52,69,[Proposed] minus [ORACLE perfect prognosis (proposed + observed target-week Tmax)],1,all test summers 2017-2025
+139,56,0.0008,-0.0208,0.0224,-0.0136,0.024,52,74,52,75,[Proposed] minus [Temp-only: weekly Tmax],2,all test summers 2017-2025
+139,56,0.0016,-0.02,0.0232,-0.0136,0.024,52,74,52,76,[Proposed] minus [Temp-only: Tmax + cumulative heat],2,all test summers 2017-2025
+139,56,0.028,0.0048,0.0592,0.004,0.0655,52,74,48,73,[Proposed] minus [Seasonality only],2,all test summers 2017-2025
+139,56,0.0128,-0.0032,0.036,-0.0048,0.0352,54,76,52,74,humidity added: [Proposed + humidity] minus [Proposed],2,all test summers 2017-2025
+139,56,0.0216,0.0,0.0496,0.0008,0.0576,52,74,49,74,[Proposed] minus [ORACLE perfect prognosis (proposed + observed target-week Tmax)],2,all test summers 2017-2025
+99,20,0.0236,0.009,0.0471,0.009,0.0303,20,56,19,68,[Proposed] minus [Temp-only: weekly Tmax],1,excluding 2020-22 test summers
+99,20,0.0247,0.0101,0.0483,0.0101,0.0314,20,56,19,69,[Proposed] minus [Temp-only: Tmax + cumulative heat],1,excluding 2020-22 test summers
+99,20,0.0191,0.0112,0.0269,0.0112,0.0236,20,56,20,73,[Proposed] minus [Seasonality only],1,excluding 2020-22 test summers
+99,20,-0.0034,-0.009,0.0022,-0.0079,0.0011,20,59,20,56,humidity added: [Proposed + humidity] minus [Proposed],1,excluding 2020-22 test summers
+99,20,0.0067,0.0011,0.0123,0.0022,0.0112,20,56,20,62,[Proposed] minus [ORACLE perfect prognosis (proposed + observed target-week Tmax)],1,excluding 2020-22 test summers
+93,19,0.0012,-0.0024,0.0048,-0.0012,0.0072,19,65,19,66,[Proposed] minus [Temp-only: weekly Tmax],2,excluding 2020-22 test summers
+93,19,0.0024,0.0,0.006,0.0,0.0072,19,65,19,67,[Proposed] minus [Temp-only: Tmax + cumulative heat],2,excluding 2020-22 test summers
+93,19,-0.0012,-0.006,0.0036,-0.006,0.0036,19,65,19,64,[Proposed] minus [Seasonality only],2,excluding 2020-22 test summers
+93,19,-0.0024,-0.0096,0.0036,-0.0084,0.0024,19,67,19,65,humidity added: [Proposed + humidity] minus [Proposed],2,excluding 2020-22 test summers
+93,19,0.0,-0.0048,0.0048,-0.0024,0.0036,19,65,19,65,[Proposed] minus [ORACLE perfect prognosis (proposed + observed target-week Tmax)],2,excluding 2020-22 test summers
+99,20,0.0067,-0.0022,0.0157,0.0011,0.0123,16,41,16,47,[Proposed] minus [Temp-only: weekly Tmax],1,excluding 2020-22 test summers and pandemic-era training outcomes
+99,20,0.0101,0.0011,0.0191,0.0045,0.0168,16,41,16,50,[Proposed] minus [Temp-only: Tmax + cumulative heat],1,excluding 2020-22 test summers and pandemic-era training outcomes
+99,20,0.0527,0.0045,0.1044,0.0269,0.1269,16,41,14,70,[Proposed] minus [Seasonality only],1,excluding 2020-22 test summers and pandemic-era training outcomes
+99,20,-0.0034,-0.0101,0.0034,-0.0079,0.0022,16,44,16,41,humidity added: [Proposed + humidity] minus [Proposed],1,excluding 2020-22 test summers and pandemic-era training outcomes
+99,20,0.0079,0.0011,0.0146,0.0034,0.0123,16,41,16,48,[Proposed] minus [ORACLE perfect prognosis (proposed + observed target-week Tmax)],1,excluding 2020-22 test summers and pandemic-era training outcomes
+93,19,-0.0191,-0.0454,-0.0024,-0.0251,0.0012,16,58,17,51,[Proposed] minus [Temp-only: weekly Tmax],2,excluding 2020-22 test summers and pandemic-era training outcomes
+93,19,-0.0167,-0.043,0.0,-0.0239,0.0012,16,58,17,53,[Proposed] minus [Temp-only: Tmax + cumulative heat],2,excluding 2020-22 test summers and pandemic-era training outcomes
+93,19,0.0299,-0.0036,0.0705,-0.0012,0.08,16,58,13,56,[Proposed] minus [Seasonality only],2,excluding 2020-22 test summers and pandemic-era training outcomes
+93,19,0.0096,-0.0072,0.0335,-0.006,0.0335,17,59,16,58,humidity added: [Proposed + humidity] minus [Proposed],2,excluding 2020-22 test summers and pandemic-era training outcomes
+93,19,0.0036,-0.0132,0.0287,-0.0096,0.0275,16,58,15,52,[Proposed] minus [ORACLE perfect prognosis (proposed + observed target-week Tmax)],2,excluding 2020-22 test summers and pandemic-era training outcomes

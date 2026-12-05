@@ -1,0 +1,7 @@
+{
+ "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=52.5&longitude=-1.9&hourly=temperature_2m%2Ctemperature_2m_previous_day1%2Ctemperature_2m_previous_day2%2Ctemperature_2m_previous_day3%2Ctemperature_2m_previous_day4%2Ctemperature_2m_previous_day5%2Ctemperature_2m_previous_day6%2Ctemperature_2m_previous_day7&models=ecmwf_ifs025&start_date=2024-01-01&end_date=2026-09-30&timezone=Europe%2FLondon",
+ "model": "ecmwf_ifs025",
+ "timezone": "Europe/London",
+ "retrieved_utc": "2026-12-04T06:07:03",
+ "sha256": "14d16ecb4b8a80ecd5c03564eead747a7578814676ac5027bb9f9ee7f9302475"
+}

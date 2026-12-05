@@ -1,4 +1,4 @@
 sample,stat,value,blk_lo,blk_hi
-"GB (daily ED excess, 233 d)",GPD shape xi (u = 90th pct),0.58,-1.53,1.13
-"ES (weekly mortality excess, summer)",GPD shape xi (u = 90th pct),0.3,-1.64,1.06
-"ES (weekly, summer)",heat-mortality Pearson r,0.29,0.09,0.44
+"GB (daily ED excess, 233 d)",GPD shape xi (u = 90th pct),0.58,-1.45,0.94
+"ES (weekly mortality excess, summer, non-pandemic years)",GPD shape xi (u = 90th pct),-0.5,-1.94,0.01
+"ES (weekly, summer, non-pandemic years)",heat-mortality Pearson r,0.3,0.23,0.52

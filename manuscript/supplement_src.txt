@@ -1,0 +1,126 @@
+TITLE: Supplementary material. Seasonal timing, forecast temperature and the decision value of heat–health alerts: a retrospective temporal evaluation in England with a Spanish comparison
+
+# S1. Secondary analyses based on non-archived aggregate inputs
+
+The regional, deprivation and fourteen-country analyses below were moved from the main text in this revision. They start from aggregate tables produced by the pipeline of the original submission (repository files results/phase9_regional_coupling.csv, results/phase6_equity_by_decile.csv and results/phase11_multicountry.csv; code in legacy/). The raw regional UKHSA series, ONS deaths by deprivation decile and country-level downloads behind those tables were not archived, so these results cannot be regenerated from raw data. They are descriptive, were not re-run under the temporal protocol of the main analysis, and none of the conclusions of the article depends on them. The humidity results (panel a of Fig. S1) come from the archived ERA5 snapshot and are reproducible; they are summarised in Section 3.10 of the main text.
+
+## S1.1 Regional coupling and deprivation
+
+Region-matched heat–ED coupling varied across the nine English regions, from −0.28 in the North East to +0.21 in the South West (Fig. S1b). A single national temperature series may therefore hide regional differences in exposure or reporting. Across deprivation deciles in England, the summer heat–mortality slope was not associated with deprivation rank (Spearman ρ = 0.16, p = 0.65; Fig. S1c). With weekly ecological data from three summers this analysis has little power.
+
+FIG: fig12_secondary.png || Secondary analyses. (a) Change in average precision (AP) from adding humidity predictors in England, by lead (thick bars: iid bootstrap 95% intervals; thin bars: block bootstrap); reproducible from the archived ERA5 snapshot. (b) Within-summer correlation between daily maximum temperature and heat-related ED excess in the nine UKHSA regions of England, using region-matched temperature (bars) or national CET (ticks). (c) Summer heat–mortality slope by Index of Multiple Deprivation decile in England (ONS weekly deaths, 2024–2026). Panels b and c come from aggregate tables whose raw inputs were not archived.
+
+## S1.2 Fourteen-country context
+
+As context for the heat–mortality association only, summer weekly heat was positively correlated with excess mortality in 12 of 14 European countries, and all 12 associations remained significant after Benjamini–Hochberg control (median r = 0.33; Table S1, Fig. S2). The exceptions were Finland and Norway. These correlations use weekly data and ignore autocorrelation in their p-values. They say nothing about the decision value of an alert and do not validate the English model.
+
+TABCAP: Table S1. Summer heat–excess mortality association in 14 European countries (weekly, 2015–2024, pandemic years excluded; about 180 summer weeks per country).
+| Country | Pearson r | p | Significant after Benjamini–Hochberg |
+| Belgium | 0.55 | 2 × 10⁻¹⁵ | yes |
+| Greece | 0.50 | 9 × 10⁻¹³ | yes |
+| Italy | 0.48 | 1 × 10⁻¹¹ | yes |
+| Germany | 0.46 | 6 × 10⁻¹¹ | yes |
+| France | 0.39 | 7 × 10⁻⁸ | yes |
+| Portugal | 0.34 | 2 × 10⁻⁶ | yes |
+| Czechia | 0.33 | 8 × 10⁻⁶ | yes |
+| Spain | 0.32 | 1 × 10⁻⁵ | yes |
+| Austria | 0.32 | 1 × 10⁻⁵ | yes |
+| Netherlands | 0.26 | 4 × 10⁻⁴ | yes |
+| Sweden | 0.22 | 3 × 10⁻³ | yes |
+| Poland | 0.22 | 4 × 10⁻³ | yes |
+| Finland | 0.09 | 0.25 | no |
+| Norway | −0.01 | 0.89 | no |
+TABNOTE: The Spanish correlation here (0.32) differs from Section 3.1 of the main text (0.30) because the panel uses one city per country and the 2015–2024 window. p-values assume independent weeks and are descriptive. Raw downloads were not archived (see above).
+
+FIG: fig13_multicountry.png || Summer heat–excess mortality correlation in 14 European countries with 95% intervals (weekly, 2015–2024, pandemic years excluded). Blue: significant after Benjamini–Hochberg control. Raw downloads were not archived.
+
+# S2. Additional robustness results for England
+
+All results in this section are exploratory and come from revision/r11_robustness.py and revision/r10_holdout_2026.py (files results_revision/R11_*.csv and R10_holdout_excl_seen_sensitivity.csv). Net-benefit differences (ΔNB) are at p_t = 0.10, proposed model minus comparator, with 14-day calendar block-bootstrap 95% intervals.
+
+## S2.1 Inner-validation threshold of the tuned benchmarks
+
+In the primary analysis the inner, purged validation splits used to tune hyperparameters label red days with the outer fold's threshold c_k. In this sensitivity analysis each inner split is relabelled with the threshold that would have been published at its own validation origin (90th percentile of warm-season excess dated on or before that origin minus 7 days). Inner splits with fewer than 10 rows or a single class are dropped, and the default is used when no split remains. The proposed, temperature-only and seasonality-only models are not tuned, so the designated primary contrast is unaffected.
+
+TABCAP: Table S2. Net-benefit difference, proposed model minus each tuned benchmark, with the inner threshold of the primary analysis (outer fold's c_k) and with inner thresholds re-estimated at each inner origin.
+| Lead | Tuned benchmark | Outer c_k (primary) | Re-estimated inner threshold |
+| 1 day | Proposed, C tuned | −0.005 (−0.012 to 0.001) | −0.006 (−0.013 to 0.001) |
+| 1 day | GAM-style | −0.021 (−0.029 to −0.013) | −0.018 (−0.026 to −0.009) |
+| 1 day | DLNM-style logistic | −0.012 (−0.030 to 0.004) | −0.005 (−0.026 to 0.020) |
+| 1 day | Gradient boosting | −0.011 (−0.021 to −0.002) | −0.012 (−0.022 to −0.004) |
+| 3 days | Proposed, C tuned | +0.016 (−0.015 to 0.063) | +0.022 (−0.008 to 0.067) |
+| 3 days | GAM-style | +0.005 (−0.019 to 0.009) | +0.041 (−0.007 to 0.083) |
+| 3 days | DLNM-style logistic | +0.037 (0.011 to 0.060) | +0.032 (−0.002 to 0.047) |
+| 3 days | Gradient boosting | −0.002 (−0.022 to 0.013) | +0.024 (−0.014 to 0.054) |
+| 7 days | Proposed, C tuned | +0.014 (0.004 to 0.028) | +0.022 (0.011 to 0.041) |
+| 7 days | GAM-style | +0.008 (−0.007 to 0.021) | +0.015 (0.000 to 0.029) |
+| 7 days | DLNM-style logistic | +0.062 (0.020 to 0.115) | +0.062 (0.020 to 0.115) |
+| 7 days | Gradient boosting | +0.044 (0.016 to 0.095) | +0.019 (0.008 to 0.036) |
+TABNOTE: Positive values favour the proposed model. With re-estimated inner thresholds, 20 of 180 searches (5 per tuned model) still used the default hyperparameters, as in the primary analysis (Table S5).
+
+## S2.2 Episode-level evaluation
+
+Red days were grouped into episodes, maximal runs of consecutive red target days, and alert days into alert episodes in the same way. An episode's onset is counted as warned if an alert was issued for its first day. A false-alert episode contains no red day.
+
+TABCAP: Table S3. Episode-level performance at the 7-day lead (development period: 175 forecast days, 24 red days in 7 episodes of 1, 5, 4, 4, 1, 1 and 8 days; p_t = 0.10).
+| Model | Onsets warned (of 7) | Episodes with any warned day (of 7) | Alert episodes | False-alert episodes | Alert days |
+| Proposed | 5 | 5 | 4 | 2 | 97 |
+| Temperature-only: lagged Tmax | 5 | 6 | 23 | 14 | 131 |
+| Temperature-only: Tmax + cumulative heat | 2 | 5 | 17 | 11 | 110 |
+| Seasonality only | 6 | 6 | 3 | 0 | 127 |
+| GAM-style, tuned | 5 | 6 | 9 | 4 | 110 |
+| Proposed + archived forecast | 6 | 6 | 12 | 7 | 83 |
+| Lagged Tmax + archived forecast | 6 | 6 | 18 | 11 | 93 |
+TABNOTE: Few long alert episodes (proposed and seasonality-only models) reflect alerts that stay on through the early part of each summer; many short ones (temperature-only alerts) reflect alerts that follow temperature from day to day.
+
+## S2.3 Brier skill against training climatology
+
+The Brier skill score is 1 − Brier(model)/Brier(climatology), where the climatological forecast is the event rate in each fold's training data.
+
+TABCAP: Table S4. Brier skill score against training climatology (block-bootstrap 95% CI).
+| Model | 1 day | 3 days | 7 days |
+| Proposed | 0.13 (−0.83 to 0.29) | 0.02 (−0.28 to 0.11) | 0.09 (−0.09 to 0.23) |
+| Temperature-only: lagged Tmax | 0.36 (−0.02 to 0.42) | −0.03 (−0.10 to 0.01) | −0.14 (−0.28 to −0.10) |
+| Seasonality only | −0.72 (−2.47 to −0.38) | −0.62 (−2.04 to −0.28) | −0.73 (−1.86 to −0.42) |
+| GAM-style, tuned | 0.48 (0.11 to 0.54) | 0.02 (−0.11 to 0.07) | 0.15 (0.02 to 0.24) |
+TABNOTE: All models and leads are in results_revision/R11_brier_skill.csv. The seasonality-only model ranks days usefully for a low decision threshold but its probabilities are poorly calibrated, so its Brier skill is negative.
+
+## S2.4 Tuning and calibration fallbacks
+
+TABCAP: Table S5. Hyperparameter searches that used the default setting because no usable inner split remained.
+| Tuned model | Searches | Default used | Default setting |
+| Proposed, C tuned | 45 | 5 | C = 0.5 |
+| GAM-style | 45 | 5 | C = 0.5 |
+| DLNM-style logistic | 45 | 5 | C = 0.5 |
+| Gradient boosting | 45 | 5 | maximum depth 3, 100 trees, learning rate 0.1 (scikit-learn defaults) |
+TABNOTE: 45 searches per model = 3 leads × 5 outer folds × 3 sub-fits (the three calibration sub-fits). All 20 defaults occurred in the first outer fold at the 3-day (2 sub-fits) and 7-day (3 sub-fits) leads, where the short training window (4 red days at the 7-day lead) left no inner split whose purged training part had at least 10 pairs and a red day (an inner split is used only under that condition; a validation part without a red day is scored against the labels {0, 1}). The full log is in results_revision/R1_tuning_log.csv, and the sizes, events and exclusion reason of every inner split are in R1_inner_split_log.csv. Calibration fallbacks are given in Table 8 of the main text.
+
+# S3. Additional robustness results for the 2026 hold-out and Spain
+
+## S3.1 2026 hold-out without the target days seen before the protocol was committed
+
+Before the hold-out protocol was committed, one request displayed the ED counts for 16–27 September 2026 (12 days, all 0 or 1; none a red day). Table S6 repeats the main contrasts after dropping every forecast whose target day falls in that window.
+
+TABCAP: Table S6. 2026 hold-out, excluding target days 16–27 September 2026.
+| Lead | Contrast (proposed minus comparator unless stated) | Forecast days / red days | ΔNB (block 95% CI) | Reading | Reading with all days |
+| 7 days | Lagged Tmax (primary) | 72 / 11 | +0.068 (−0.045 to 0.122) | inconclusive | inconclusive |
+| 7 days | Seasonality only (primary) | 72 / 11 | +0.032 (−0.014 to 0.111) | inconclusive | inconclusive |
+| 7 days | Alert every day (primary) | 72 / 11 | +0.015 (−0.022 to 0.071) | inconclusive | inconclusive |
+| 7 days | [Proposed + forecast] minus [lagged Tmax + forecast] | 72 / 11 | +0.003 (−0.003 to 0.011) | inconclusive | inconclusive |
+| 3 days | Lagged Tmax | 76 / 11 | +0.007 (−0.048 to 0.064) | inconclusive | inconclusive |
+| 3 days | [Proposed + forecast] minus [lagged Tmax + forecast] | 76 / 11 | +0.009 (0.004 to 0.019) | supported | supported |
+| 1 day | Lagged Tmax | 78 / 11 | +0.011 (0.006 to 0.021) | supported | supported |
+| 1 day | [Proposed + forecast] minus [lagged Tmax + forecast] | 78 / 11 | +0.006 (0.001 to 0.014) | supported | supported |
+TABNOTE: The repository note revision/HOLDOUT_CHRONOLOGY.md gives the full chronology of the hold-out.
+
+## S3.2 Spain: assumed publication delay of the mortality data
+
+The primary Spanish analysis assumes that deaths for a week are available one week after it ends. Table S7 repeats the main contrasts with delays of 1 to 4 weeks. Because Spain uses one season-forward origin per summer and the training targets all lie in earlier summers, the delay changes only the weeks entering the Serfling baseline and the threshold (up to three late-May weeks), not which training pairs are used.
+
+TABCAP: Table S7. Spain: net-benefit difference, proposed model minus comparator, by assumed mortality publication delay (test summers excluding 2020–2022; p_t = 0.10; 4-week block-bootstrap 95% CI).
+| Delay | 1-week lead, minus weekly Tmax | 1-week lead, minus seasonality only | 2-week lead, minus weekly Tmax | 2-week lead, minus seasonality only | Mean threshold (excess deaths) |
+| 1 week (primary) | +0.024 (0.009 to 0.030) | +0.019 (0.011 to 0.024) | +0.001 (−0.001 to 0.007) | −0.001 (−0.006 to 0.004) | 360 |
+| 2 weeks | +0.014 (0.009 to 0.017) | +0.019 (0.011 to 0.024) | +0.001 (−0.001 to 0.007) | −0.001 (−0.006 to 0.004) | 361 |
+| 3 weeks | +0.014 (0.009 to 0.017) | +0.019 (0.011 to 0.024) | +0.001 (−0.001 to 0.007) | −0.001 (−0.006 to 0.004) | 361 |
+| 4 weeks | +0.014 (0.009 to 0.017) | +0.019 (0.011 to 0.024) | +0.001 (−0.001 to 0.007) | −0.001 (−0.006 to 0.004) | 362 |
+TABNOTE: 99 (1-week) and 93 (2-week) test weeks with 20 and 19 red weeks (red-week rate 0.20) under every delay. Full results in results_revision/R6_spain_delay_sensitivity.csv.

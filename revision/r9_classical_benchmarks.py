@@ -9,12 +9,16 @@ scoring as every other model in the revision:
    (exposure: linear + hinges at the 75th and 90th percentiles of warm-season HadCET Tmax
    1991-2020, fixed a priori; lag: quadratic polynomial), seasonal harmonics of the target day
    and log(UKHSA expected count) as offset. Exceedance probability is P(count >= expected + c_k)
-   from the fitted negative-binomial predictive distribution.
+   from the fitted negative-binomial predictive distribution. The UKHSA expected count of the
+   TARGET day is not published at the origin, so the primary version uses the most recent
+   published expected count for the same weekday (target day minus 7k days, k the smallest
+   integer with that date <= origin - DELAY); the version using the target-day value is kept as
+   an oracle sensitivity. Every fold logs convergence, dispersion and any Poisson fallback.
 2. SARIMAX on the contiguous daily ED-excess series (all months before the origin), with exogenous
    Tmax and 7-day heat sum taken L days before the target (so known at the origin) and seasonal
    harmonics. ARIMA orders are chosen by AIC on the training data only from
    {(1,0,0),(1,0,1),(2,0,1)} x {no seasonal, (1,0,0)_7}. Parameters are frozen at the origin and
-   L-step forecasts use the series observed up to the origin minus a 2-day reporting delay.
+   forecasts use the series observed up to the origin minus the DELAY-day publication delay.
    Exceedance probability is 1 - Phi((c_k - mean)/sd) from the Gaussian forecast distribution.
 3. LSTM classifier on the 14-day sequences of daily Tmax and Tmean ending at the origin plus the
    origin's seasonal harmonics (hidden size 8, weight decay, 5-seed ensemble), wrapped as a
@@ -54,23 +58,33 @@ TLAG = [f"tmax_l{j}" for j in range(8)]
 LSTM_FEATS = SEQ + ["sin_doy", "cos_doy"]
 
 
+FIT_LOG = []
+SARIMAX_CANDIDATES = []
+
+
 def folds_for(lead, feats):
     """Exactly the fold structure of prospective_oof (same rows, same origins, same thresholds)."""
     d = make_sup(MX, feats, lead)
     out = []
     for a_i, b_i in folds_rolling(d):
-        b = d.iloc[b_i]; origin = b["date"].min()
-        a = d.iloc[a_i]; a = a[a["y_date"] < origin]
-        thr = M.loc[M.date < origin, "ed_excess"].dropna().quantile(Q)
+        b = d.iloc[b_i]; origin = b["date"].min(); avail = origin - pd.Timedelta(days=DELAY)
+        a = d.iloc[a_i]; a = a[a["y_date"] <= avail]
+        thr = M.loc[M.date <= avail, "ed_excess"].dropna().quantile(Q)
         ya = (a["y_val"] >= thr).astype(int).values; yb = (b["y_val"] >= thr).astype(int).values
         out.append((a, b, ya, yb, thr))
     return out
 
 
+BASE = P.set_index("date")["ed_heat_baseline"]
+
+
 def target_info(dates, lead):
     t = pd.DataFrame({"y_date": pd.to_datetime(dates) + pd.Timedelta(days=lead)})
-    return t.merge(P[["date", "ed_heat_count", "ed_heat_baseline", "sin_doy", "cos_doy"]],
-                   left_on="y_date", right_on="date", how="left")
+    t = t.merge(P[["date", "ed_heat_count", "ed_heat_baseline", "sin_doy", "cos_doy"]],
+                left_on="y_date", right_on="date", how="left")
+    k = int(np.ceil((lead + DELAY)/7))  # same weekday, published by the origin
+    t["baseline_published"] = BASE.reindex(t["y_date"] - pd.Timedelta(days=7*k)).values
+    return t
 
 
 # ---------------------------------------------------------------- 1. full DLNM (NB count model)
@@ -92,9 +106,10 @@ def dlnm_design(df, lead, mu=None, sd=None):
     return sm.add_constant(Z, has_constant="add"), ti, mu, sd
 
 
-def run_dlnm(lead):
+def run_dlnm(lead, oracle_baseline=False):
     Y, Pp, D = [], [], []
-    for a, b, ya, yb, thr in folds_for(lead, TLAG):
+    for fi, (a, b, ya, yb, thr) in enumerate(folds_for(lead, TLAG)):
+        log = dict(model="DLNM" + (" (oracle baseline)" if oracle_baseline else ""), lead=lead, fold=fi, n_train=int(len(a)))
         Za, ta, mu, sd = dlnm_design(a, lead); Zb, tb, _, _ = dlnm_design(b, lead, mu, sd)
         ok = ta["ed_heat_count"].notna().values
         ya_c = ta["ed_heat_count"].values[ok]; off_a = np.log(ta["ed_heat_baseline"].values[ok])
@@ -103,14 +118,23 @@ def run_dlnm(lead):
             m = NegativeBinomial(ya_c, Za[ok], offset=off_a).fit(start_params=np.append(pois.params, 1.0),
                                                                    method="bfgs", maxiter=3000, disp=0)
             beta, alpha = m.params[:-1], float(m.params[-1])
+            rv = m.mle_retvals or {}
+            log.update(converged=bool(rv.get("converged", False)), fcalls=rv.get("fcalls"), gcalls=rv.get("gcalls"),
+                       warnflag=rv.get("warnflag"))  # BFGS reports function/gradient calls, not an iteration count
+            if not log["converged"]:
+                raise ValueError("NB optimiser did not converge")
             if not (np.all(np.isfinite(beta)) and np.isfinite(alpha) and alpha > 0 and np.abs(beta).max() < 20):
                 raise ValueError("unstable NB fit")
-        except Exception:
+            log.update(family="negative binomial", alpha=round(alpha, 4), fallback="")
+        except Exception as e:
             m = sm.GLM(ya_c, Za[ok], family=sm.families.Poisson(), offset=off_a).fit_regularized(alpha=0.05, L1_wt=0)
             beta, alpha = m.params, 1e-6
+            log.update(family="penalised Poisson (fallback)", alpha=0.0, fallback=str(e))
+        FIT_LOG.append(log)
         alpha = max(alpha, 1e-6)
-        mu_b = np.exp(Zb @ beta + np.log(tb["ed_heat_baseline"].values))
-        need = np.ceil(tb["ed_heat_baseline"].values + thr - 1e-9)  # count needed for excess >= thr
+        bb = tb["ed_heat_baseline"].values if oracle_baseline else tb["baseline_published"].values
+        mu_b = np.exp(Zb @ beta + np.log(bb))
+        need = np.ceil(bb + thr - 1e-9)  # count needed for excess >= thr (baseline as known at the origin)
         n_ = 1/alpha; p_ = n_/(n_ + mu_b)
         prob = stats.nbinom.sf(need - 1, n_, p_)
         Y += list(yb); Pp += list(prob); D += list(b["date"])
@@ -120,7 +144,6 @@ def run_dlnm(lead):
 # ---------------------------------------------------------------- 2. SARIMAX
 SER = P.loc[(P.date >= "2024-07-10") & (P.date <= "2026-06-28"), ["date", "ed_excess", "cet_max", "heat_cum7", "sin_doy", "cos_doy"]].reset_index(drop=True)
 SER_IDX = {d: i for i, d in enumerate(SER["date"])}
-DELAY = 2
 
 
 def sarimax_exog(lead):
@@ -136,24 +159,40 @@ def sarimax_exog(lead):
 def run_sarimax(lead):
     ex = sarimax_exog(lead); y = SER["ed_excess"].values
     Y, Pp, D = [], [], []
-    for a, b, ya, yb, thr in folds_for(lead, TLAG):
-        origin = b["date"].min(); n_tr = SER_IDX[origin - pd.Timedelta(days=1)] + 1 - DELAY
+    for fi, (a, b, ya, yb, thr) in enumerate(folds_for(lead, TLAG)):
+        origin = b["date"].min(); n_tr = SER_IDX[origin - pd.Timedelta(days=1)] + 1 - (DELAY - 1)
         mu_x, sd_x = ex.iloc[:n_tr].mean(), ex.iloc[:n_tr].std() + 1e-9
         exs = ((ex - mu_x) / sd_x).values
-        best = None
+        # Every candidate is logged; only candidates that converged with a finite AIC enter the AIC comparison.
+        cands = []
         for order in [(1, 0, 0), (1, 0, 1), (2, 0, 1)]:
             for so in [(0, 0, 0, 0), (1, 0, 0, 7)]:
                 try:
                     r = SARIMAX(y[:n_tr], exog=exs[:n_tr], order=order, seasonal_order=so, trend="c").fit(disp=0, maxiter=200)
-                    if best is None or r.aic < best[0]:
-                        best = (r.aic, order, so, r)
-                except Exception:
-                    pass
-        _, order, so, r = best
+                    conv = bool(r.mle_retvals.get("converged", False)) if r.mle_retvals else False
+                    cands.append(dict(order=order, so=so, res=r, aic=float(r.aic), converged=conv, error=""))
+                except Exception as e:
+                    cands.append(dict(order=order, so=so, res=None, aic=np.nan, converged=False, error=str(e)))
+        valid = [c for c in cands if c["res"] is not None and c["converged"] and np.isfinite(c["aic"])]
+        fallback = ""
+        if valid:
+            best = min(valid, key=lambda c: c["aic"])
+        else:  # no converged candidate: take the lowest finite AIC and flag it (did not occur in the article)
+            finite = [c for c in cands if c["res"] is not None and np.isfinite(c["aic"])]
+            if not finite:
+                raise RuntimeError(f"SARIMAX lead {lead} fold {fi}: no candidate fit")
+            best = min(finite, key=lambda c: c["aic"]); fallback = "no converged candidate; lowest-AIC non-converged fit used"
+        for c in cands:
+            SARIMAX_CANDIDATES.append(dict(lead=lead, fold=fi, n_train=int(n_tr), order=str(c["order"]), seasonal=str(c["so"]),
+                                           aic=round(c["aic"], 3) if np.isfinite(c["aic"]) else np.nan, converged=c["converged"],
+                                           selected=c is best, error=c["error"]))
+        order, so, r = best["order"], best["so"], best["res"]
+        FIT_LOG.append(dict(model="SARIMAX", lead=lead, fold=fi, n_train=int(n_tr), order=str(order), seasonal=str(so),
+                            converged=best["converged"], candidates_converged=len(valid), candidates=len(cands), fallback=fallback))
         last = SER_IDX[b["date"].max()] + lead
         rr = r.apply(y[:last+1], exog=exs[:last+1])
         for t in b["date"]:
-            ti = SER_IDX[t]; s0 = ti - DELAY + 1; tgt = ti + lead
+            ti = SER_IDX[t]; s0 = ti - DELAY + 1; tgt = ti + lead  # last observed day = t - DELAY
             pr = rr.get_prediction(start=s0, end=tgt, dynamic=0)
             m_, s_ = pr.predicted_mean[-1], np.sqrt(pr.var_pred_mean[-1])
             Pp.append(1 - stats.norm.cdf((thr - m_) / max(s_, 1e-6)))
@@ -209,17 +248,22 @@ def run_lstm(lead):
 
 
 # ---------------------------------------------------------------- evaluation
-rows, drows = [], []
+rows, drows, oof = [], [], []
 for L in LEADS:
     yP, pP, _, dP = prospective_oof(M, FEATS, L, hist=M)
     yT, pT, _, dT = prospective_oof(M, TMAX_LAGS, L, hist=M)
-    for name, fn in [("Full DLNM (negative binomial)", run_dlnm), ("SARIMAX", run_sarimax), ("LSTM", run_lstm)]:
+    for name, fn in [("Full DLNM (negative binomial)", run_dlnm),
+                     ("Full DLNM, ORACLE target-day baseline", lambda L_: run_dlnm(L_, oracle_baseline=True)),
+                     ("SARIMAX", run_sarimax), ("LSTM", run_lstm)]:
         y, p_, d = fn(L)
-        s = summarise(y, p_); s.update(lead=L, model=name); rows.append(s)
+        oof.append(pd.DataFrame({"model": name, "lead": L, "date": d, "y": y, "p": p_}))
+        s = summarise(y, p_, d); s.update(lead=L, model=name); rows.append(s)
         r = paired_dnb(yP, pP, dP, y, p_, d); r.update(lead=L, comparator=name, contrast="proposed minus model"); drows.append(r)
         r2 = paired_dnb(y, p_, d, yT, pT, dT); r2.update(lead=L, comparator=name, contrast="model minus lagged Tmax"); drows.append(r2)
         print(L, name, s["AUPRC"], s["NB"], "dNB(prop-model)", r["dNB"], r["lo"], r["hi"], flush=True)
 perf = pd.DataFrame(rows)[["lead", "model"] + [c for c in rows[0] if c not in ("lead", "model")]]
 save(perf, "R9_classical_benchmarks_performance.csv")
 save(pd.DataFrame(drows), "R9_classical_benchmarks_netbenefit.csv")
+save(pd.concat(oof), "R9_oof_predictions.csv"); save(pd.DataFrame(FIT_LOG), "R9_fit_log.csv")
+save(pd.DataFrame(SARIMAX_CANDIDATES), "R9_sarimax_candidates.csv")
 print(perf.to_string(index=False))

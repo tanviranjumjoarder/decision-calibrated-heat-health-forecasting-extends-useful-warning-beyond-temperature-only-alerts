@@ -1,0 +1,88 @@
+# Reference database for the revised manuscript (Vancouver style, numbered in order of first citation).
+# PubMed-verified entries carry their PMID in the comment; Crossref-verified entries their DOI lookup.
+REFS = {
+    # --- heat burden and heat-health warning systems ---
+    "ballester2023": "Ballester J, Quijal-Zamorano M, Méndez Turrubiates RF, Pegenaute F, Herrmann FR, Robine JM, et al. Heat-related mortality in Europe during the summer of 2022. Nat Med. 2023;29(7):1857-66. doi:10.1038/s41591-023-02419-z",
+    "gasparrini2015": "Gasparrini A, Guo Y, Hashizume M, Lavigne E, Zanobetti A, Schwartz J, et al. Mortality risk attributable to high and low ambient temperature: a multicountry observational study. Lancet. 2015;386(9991):369-75. doi:10.1016/S0140-6736(14)62114-0",
+    "vicedo2021": "Vicedo-Cabrera AM, Scovronick N, Sera F, Royé D, Schneider R, Tobias A, et al. The burden of heat-related mortality attributable to recent human-induced climate change. Nat Clim Chang. 2021;11:492-500. doi:10.1038/s41558-021-01058-x",
+    "gallo2024": "Gallo E, Quijal-Zamorano M, Méndez Turrubiates RF, Tonne C, Basagaña X, Achebak H, et al. Heat-related mortality in Europe during 2023 and the role of adaptation in protecting health. Nat Med. 2024;30:3101-5. doi:10.1038/s41591-024-03186-1",
+    "janos2025": "Janoš T, Quijal-Zamorano M, Shartova N, Gallo E, Méndez Turrubiates RF, Beltrán Barrón ND, et al. Heat-related mortality in Europe during 2024 and health emergency forecasting to reduce preventable deaths. Nat Med. 2025;31:4065-74. doi:10.1038/s41591-025-03954-7",
+    "masselot2025": "Masselot P, Mistry MN, Rao S, Huber V, Monteiro A, Samoli E, et al. Estimating future heat-related and cold-related mortality under climate change, demographic and adaptation scenarios in 854 European cities. Nat Med. 2025;31:1294-302. doi:10.1038/s41591-024-03452-2",
+    "ebi2021": "Ebi KL, Capon A, Berry P, Broderick C, de Dear R, Havenith G, et al. Hot weather and heat extremes: health risks. Lancet. 2021;398(10301):698-708. doi:10.1016/S0140-6736(21)01208-3",  # PMID 34419205
+    "lowe2011": "Lowe D, Ebi KL, Forsberg B. Heatwave early warning systems and adaptation advice to reduce human health consequences of heatwaves. Int J Environ Res Public Health. 2011;8(12):4623-48. doi:10.3390/ijerph8124623",  # PMID 22408593
+    "casanueva2019": "Casanueva A, Burgstall A, Kotlarski S, Messeri A, Morabito M, Flouris AD, et al. Overview of existing heat-health warning systems in Europe. Int J Environ Res Public Health. 2019;16(15):2657. doi:10.3390/ijerph16152657",  # PMID 31349585
+    "hajat2010": "Hajat S, Sheridan SC, Allen MJ, Pascal M, Laaidi K, Yagouti A, et al. Heat-health warning systems: a comparison of the predictive capacity of different approaches to identifying dangerously hot days. Am J Public Health. 2010;100(6):1137-44. doi:10.2105/AJPH.2009.169748",  # PMID 20395585
+    "toloo2013": "Toloo G, FitzGerald G, Aitken P, Verrall K, Tong S. Evaluating the effectiveness of heat warning systems: systematic review of epidemiological evidence. Int J Public Health. 2013;58(5):667-81. doi:10.1007/s00038-013-0465-2",  # PMID 23564031
+    "weinberger2021": "Weinberger KR, Wu X, Sun S, Spangler KR, Nori-Sarma A, Schwartz J, et al. Heat warnings, mortality, and hospital admissions among older adults in the United States. Environ Int. 2021;157:106834. doi:10.1016/j.envint.2021.106834",  # PMID 34461376
+    "ukhsa2024": "UK Health Security Agency, Met Office. Weather-health alerting system: user guide. London: UK Health Security Agency; 2024.",
+    "wmo2015": "World Meteorological Organization, World Health Organization. Heatwaves and health: guidance on warning-system development. Geneva: WMO; 2015. WMO-No. 1142.",
+    "martinezsolanas2019": "Martínez-Solanas È, Basagaña X. Temporal changes in temperature-related mortality in Spain and effect of the implementation of a Heat Health Prevention Plan. Environ Res. 2019;169:102-13. doi:10.1016/j.envres.2018.11.006",  # PMID 30447497
+    "achebak2019": "Achebak H, Devolder D, Ballester J. Trends in temperature-related age-specific and sex-specific mortality from cardiovascular diseases in Spain: a national time-series analysis. Lancet Planet Health. 2019;3(7):e297-306. doi:10.1016/S2542-5196(19)30090-7",  # PMID 31230996
+    "gasparrini2016": "Gasparrini A, Guo Y, Hashizume M, Lavigne E, Tobias A, Zanobetti A, et al. Changes in susceptibility to heat during the summer: a multicountry analysis. Am J Epidemiol. 2016;183(11):1027-36. doi:10.1093/aje/kwv260",  # PMID 27188948
+    "hajatkosatky2010": "Hajat S, Kosatky T. Heat-related mortality: a review and exploration of heterogeneity. J Epidemiol Community Health. 2010;64(9):753-60. doi:10.1136/jech.2009.087999",  # PMID 19692725
+    "elliot2014": "Elliot AJ, Bone A, Morbey R, Hughes HE, Harcourt S, Smith S, et al. Using real-time syndromic surveillance to assess the health impact of the 2013 heatwave in England. Environ Res. 2014;135:31-6. doi:10.1016/j.envres.2014.08.031",  # PMID 25262071
+    "smith2016": "Smith S, Elliot AJ, Hajat S, Bone A, Bates C, Smith GE, et al. The impact of heatwaves on community morbidity and healthcare usage: a retrospective observational study using real-time syndromic surveillance. Int J Environ Res Public Health. 2016;13(1):132. doi:10.3390/ijerph13010132",  # PMID 26784214
+    # --- statistical / ML forecasting of heat-health outcomes ---
+    "gasparrini2010": "Gasparrini A, Armstrong B, Kenward MG. Distributed lag non-linear models. Stat Med. 2010;29(21):2224-34. doi:10.1002/sim.3940",
+    "gasparrini2014": "Gasparrini A. Modeling exposure-lag-response associations with distributed lag non-linear models. Stat Med. 2014;33(5):881-99. doi:10.1002/sim.5963",  # PMID 24027094
+    "mistry2024": "Mistry MN, Gasparrini A. Real-time forecast of temperature-related excess mortality at small-area level: towards an operational framework. Environ Res Health. 2024;2(3):035011. doi:10.1088/2752-5309/ad5f51",  # PMID 39119459
+    "wood2017": "Wood SN. Generalized additive models: an introduction with R. 2nd ed. Boca Raton: Chapman and Hall/CRC; 2017.",
+    "ssebyala2024": "Ssebyala SN, Kintu TM, Muganzi DJ, Dresser C, Demetres MR, Lai Y, et al. Use of machine learning tools to predict health risks from climate-sensitive extreme weather events: a scoping review. PLOS Clim. 2024;3(1):e0000338. doi:10.1371/journal.pclm.0000338",  # Crossref
+    "monteiro2025": "Monteiro Martins L, Coz E, Maucort-Boulch D, Hacid M. Machine learning with environmental predictors to forecast hospital visits and admissions: a systematic review. Environ Syst Res. 2025;14:12. doi:10.1186/s40068-025-00401-x",  # Crossref
+    "ayaz2026": "Ayaz F, Ashford A, Shakir MZ, Ramzan N, Gebreslasie M, Viriri S, et al. Environmental predictors and machine learning models for climate-health risk prediction from extreme weather events: a global systematic review. Front Clim. 2026;8:1843933. doi:10.3389/fclim.2026.1843933",  # Crossref
+    "ke2023": "Ke D, Takahashi K, Takakura J, Takara K, Kamranzad B. Effects of heatwave features on machine-learning-based heat-related ambulance calls prediction models in Japan. Sci Total Environ. 2023;873:162283. doi:10.1016/j.scitotenv.2023.162283",  # PMID 36801340
+    "ogata2021": "Ogata S, Takegami M, Ozaki T, Nakashima T, Onozuka D, Murata S, et al. Heatstroke predictions by machine learning, weather information, and an all-population registry for 12-hour heatstroke alerts. Nat Commun. 2021;12(1):4575. doi:10.1038/s41467-021-24823-0",  # PMID 34321480
+    "ohashi2023": "Ohashi Y, Ihara T, Oka K, Takane Y, Kikegawa Y. Machine learning analysis and risk prediction of weather-sensitive mortality related to cardiovascular disease during summer in Tokyo, Japan. Sci Rep. 2023;13(1):17020. doi:10.1038/s41598-023-44181-9",  # PMID 37813975
+    "wertis2023": "Wertis L, Sugg MM, Runkle JD, Rao D. Socio-environmental determinants of mental and behavioral disorders in youth: a machine learning approach. GeoHealth. 2023;7(9):e2023GH000839. doi:10.1029/2023GH000839",  # PMID 37711362
+    "xu2024": "Xu H, Guo S, Shi X, Wu Y, Pan J, Gao H, et al. Machine learning-based analysis and prediction of meteorological factors and urban heatstroke diseases. Front Public Health. 2024;12:1420608. doi:10.3389/fpubh.2024.1420608",  # PMID 39104885
+    "friedman2001": "Friedman JH. Greedy function approximation: a gradient boosting machine. Ann Stat. 2001;29(5):1189-232. doi:10.1214/aos/1013203451",
+    "box2015": "Box GEP, Jenkins GM, Reinsel GC, Ljung GM. Time series analysis: forecasting and control. 5th ed. Hoboken: Wiley; 2015.",
+    "hochreiter1997": "Hochreiter S, Schmidhuber J. Long short-term memory. Neural Comput. 1997;9(8):1735-80. doi:10.1162/neco.1997.9.8.1735",
+    "lopezgomez2023": "Lopez-Gomez I, McGovern A, Agrawal S, Hickey J. Global extreme heat forecasting using neural weather models. Artif Intell Earth Syst. 2023;2(1):e220035. doi:10.1175/AIES-D-22-0035.1",
+    "shrader2026": "Shrader JG, Thies S, Bakkensen L, Linsenmeier M, Lemoine D. Weather forecasts become more important for reducing mortality as the climate warms. Proc Natl Acad Sci U S A. 2026;123:e2523372123. doi:10.1073/pnas.2523372123",
+    # --- time-series foundation models ---
+    "ansari2024": "Ansari AF, Stella L, Turkmen C, Zhang X, Mercado P, Shen H, et al. Chronos: learning the language of time series. Trans Mach Learn Res. 2024. arXiv:2403.07815.",
+    "das2024": "Das A, Kong W, Sen R, Zhou Y. A decoder-only foundation model for time-series forecasting. In: Proceedings of the 41st International Conference on Machine Learning. PMLR 235; 2024. p. 10148-67.",
+    "woo2024": "Woo G, Liu C, Kumar A, Xiong C, Savarese S, Sahoo D. Unified training of universal time series forecasting transformers. In: Proceedings of the 41st International Conference on Machine Learning. PMLR 235; 2024. arXiv:2402.02592.",
+    "goswami2024": "Goswami M, Szafer K, Choudhry A, Cai Y, Li S, Dubrawski A. MOMENT: a family of open time-series foundation models. In: Proceedings of the 41st International Conference on Machine Learning. PMLR 235; 2024. arXiv:2402.03885.",
+    "tan2024": "Tan M, Merrill MA, Gupta V, Althoff T, Hartvigsen T. Are language models actually useful for time series forecasting? In: Advances in Neural Information Processing Systems 37; 2024. arXiv:2406.16964.",
+    "zeng2023": "Zeng A, Chen M, Zhang L, Xu Q. Are transformers effective for time series forecasting? Proc AAAI Conf Artif Intell. 2023;37(9):11121-8. doi:10.1609/aaai.v37i9.26317",
+    # --- evaluation methodology ---
+    "kapoor2023": "Kapoor S, Narayanan A. Leakage and the reproducibility crisis in machine-learning-based science. Patterns. 2023;4(9):100804. doi:10.1016/j.patter.2023.100804",
+    "tashman2000": "Tashman LJ. Out-of-sample tests of forecasting accuracy: an analysis and review. Int J Forecast. 2000;16(4):437-50. doi:10.1016/S0169-2070(00)00065-0",
+    "bergmeir2012": "Bergmeir C, Benítez JM. On the use of cross-validation for time series predictor evaluation. Inf Sci. 2012;191:192-213. doi:10.1016/j.ins.2011.12.028",
+    "varma2006": "Varma S, Simon R. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics. 2006;7:91. doi:10.1186/1471-2105-7-91",  # PMID 16504092
+    "cawley2010": "Cawley GC, Talbot NLC. On over-fitting in model selection and subsequent selection bias in performance evaluation. J Mach Learn Res. 2010;11:2079-107.",
+    "platt1999": "Platt JC. Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods. In: Smola AJ, Bartlett P, Schölkopf B, Schuurmans D, editors. Advances in large margin classifiers. Cambridge (MA): MIT Press; 1999. p. 61-74.",
+    "niculescu2005": "Niculescu-Mizil A, Caruana R. Predicting good probabilities with supervised learning. In: Proceedings of the 22nd International Conference on Machine Learning; 2005. p. 625-32. doi:10.1145/1102351.1102430",
+    "vancalster2019": "Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW. Calibration: the Achilles heel of predictive analytics. BMC Med. 2019;17:230. doi:10.1186/s12916-019-1466-7",
+    "vickers2006": "Vickers AJ, Elkin EB. Decision curve analysis: a novel method for evaluating prediction models. Med Decis Making. 2006;26(6):565-74. doi:10.1177/0272989X06295361",
+    "vickers2016": "Vickers AJ, van Calster B, Steyerberg EW. Net benefit approaches to the evaluation of prediction models, molecular markers, and diagnostic tests. BMJ. 2016;352:i6. doi:10.1136/bmj.i6",
+    "vancalster2018": "Van Calster B, Wynants L, Verbeek JFM, Verbakel JY, Christodoulou E, Vickers AJ, et al. Reporting and interpreting decision curve analysis: a guide for investigators. Eur Urol. 2018;74(6):796-804. doi:10.1016/j.eururo.2018.08.038",  # PMID 30241973
+    "vickers2019": "Vickers AJ, van Calster B, Steyerberg EW. A simple, step-by-step guide to interpreting decision curve analysis. Diagn Progn Res. 2019;3:18. doi:10.1186/s41512-019-0064-7",  # PMID 31592444
+    "murphy1993": "Murphy AH. What is a good forecast? An essay on the nature of goodness in weather forecasting. Weather Forecast. 1993;8(2):281-93. doi:10.1175/1520-0434(1993)008<0281:WIAGFA>2.0.CO;2",
+    "richardson2000": "Richardson DS. Skill and relative economic value of the ECMWF ensemble prediction system. Q J R Meteorol Soc. 2000;126(563):649-67. doi:10.1002/qj.49712656313",
+    "saito2015": "Saito T, Rehmsmeier M. The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLoS One. 2015;10(3):e0118432. doi:10.1371/journal.pone.0118432",  # PMID 25738806
+    "brier1950": "Brier GW. Verification of forecasts expressed in terms of probability. Mon Weather Rev. 1950;78(1):1-3. doi:10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2",
+    "gneiting2007": "Gneiting T, Raftery AE. Strictly proper scoring rules, prediction, and estimation. J Am Stat Assoc. 2007;102(477):359-78. doi:10.1198/016214506000001437",
+    "kunsch1989": "Künsch HR. The jackknife and the bootstrap for general stationary observations. Ann Stat. 1989;17(3):1217-41. doi:10.1214/aos/1176347265",
+    "riley2020": "Riley RD, Ensor J, Snell KIE, Harrell FE Jr, Martin GP, Reitsma JB, et al. Calculating the sample size required for developing a clinical prediction model. BMJ. 2020;368:m441. doi:10.1136/bmj.m441",  # PMID 32188600
+    "zippenfeld2023": "Zippenfenig P. Open-Meteo.com Weather API [software]. Zenodo; 2024. doi:10.5281/zenodo.7970649",
+    "chronosbolt2024": "Amazon Science. chronos-forecasting: Chronos and Chronos-Bolt pretrained time-series forecasting models, version 2.3.2 [software]. Model weights amazon/chronos-bolt-tiny, -mini, -small and -base from the Hugging Face Hub (revisions recorded in results_revision/R4_model_revisions.csv). https://github.com/amazon-science/chronos-forecasting",
+    "wilks2019": "Wilks DS. Statistical methods in the atmospheric sciences. 4th ed. Amsterdam: Elsevier; 2019.",
+    "collins2024": "Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378",
+    "benjamini1995": "Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. J R Stat Soc Series B Stat Methodol. 1995;57(1):289-300. doi:10.1111/j.2517-6161.1995.tb02031.x",
+    # --- extremes and dependence ---
+    "coles2001": "Coles S. An introduction to statistical modeling of extreme values. London: Springer; 2001.",
+    "coles1999": "Coles S, Heffernan J, Tawn J. Dependence measures for extreme value analyses. Extremes. 1999;2(4):339-65. doi:10.1023/A:1009963131610",
+    # --- heat, power and compound risk ---
+    "saki2025": "Saki S, Sofia G, Kar B, Anagnostou E. A multi-year analysis of the impact of heatwaves and compound weather events on power outages. Sci Rep. 2025;15:30846. doi:10.1038/s41598-025-15065-x",
+    "stone2023": "Stone B Jr, Gronlund CJ, Mallen E, Hondula D, O'Neill MS, Rajput M, et al. How blackouts during heat waves amplify mortality and morbidity risk. Environ Sci Technol. 2023;57(22):8245-55. doi:10.1021/acs.est.2c09588",  # PMID 37219950
+    "thornton2016": "Thornton HE, Hoskins BJ, Scaife AA. The role of temperature in the variability and extremes of electricity and gas demand in Great Britain. Environ Res Lett. 2016;11(11):114015. doi:10.1088/1748-9326/11/11/114015",
+    "auffhammer2017": "Auffhammer M, Baylis P, Hausman CH. Climate change is projected to have severe impacts on the frequency and intensity of peak electricity demand across the United States. Proc Natl Acad Sci U S A. 2017;114(8):1886-91. doi:10.1073/pnas.1613193114",
+    # --- data and software ---
+    "parker1992": "Parker DE, Legg TP, Folland CK. A new daily central England temperature series, 1772-1991. Int J Climatol. 1992;12(4):317-42. doi:10.1002/joc.3370120402",
+    "hersbach2020": "Hersbach H, Bell B, Berrisford P, Hirahara S, Horányi A, Muñoz-Sabater J, et al. The ERA5 global reanalysis. Q J R Meteorol Soc. 2020;146(730):1999-2049. doi:10.1002/qj.3803",
+    "serfling1963": "Serfling RE. Methods for current statistical analysis of excess pneumonia-influenza deaths. Public Health Rep. 1963;78(6):494-506.",
+    "pedregosa2011": "Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, et al. Scikit-learn: machine learning in Python. J Mach Learn Res. 2011;12:2825-30.",
+}

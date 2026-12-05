@@ -1,181 +1,181 @@
-model,n,events,m__C,m__max_depth,m__n_estimators,m__learning_rate
-logistic_C,22,2,0.01,,,
-logistic_C,22,2,0.01,,,
-logistic_C,22,2,3.0,,,
-logistic_C,47,5,0.1,,,
-logistic_C,47,5,0.01,,,
-logistic_C,48,6,3.0,,,
-logistic_C,72,5,0.1,,,
-logistic_C,73,6,1.0,,,
-logistic_C,73,5,10.0,,,
-logistic_C,98,11,0.01,,,
-logistic_C,98,11,0.1,,,
-logistic_C,98,10,0.1,,,
-logistic_C,123,13,0.3,,,
-logistic_C,123,13,0.3,,,
-logistic_C,124,14,0.3,,,
-gam_C,22,2,1.0,,,
-gam_C,22,2,0.01,,,
-gam_C,22,2,10.0,,,
-gam_C,47,5,0.1,,,
-gam_C,47,5,0.01,,,
-gam_C,48,6,0.03,,,
-gam_C,72,5,0.1,,,
-gam_C,73,6,0.1,,,
-gam_C,73,5,0.1,,,
-gam_C,98,11,0.01,,,
-gam_C,98,11,0.03,,,
-gam_C,98,10,0.3,,,
-gam_C,123,13,0.03,,,
-gam_C,123,13,0.3,,,
-gam_C,124,14,0.03,,,
-dlnm_C,22,2,0.1,,,
-dlnm_C,22,2,0.01,,,
-dlnm_C,22,2,0.1,,,
-dlnm_C,47,5,0.1,,,
-dlnm_C,47,5,0.3,,,
-dlnm_C,48,6,0.3,,,
-dlnm_C,72,5,0.1,,,
-dlnm_C,73,6,0.3,,,
-dlnm_C,73,5,0.3,,,
-dlnm_C,98,11,0.1,,,
-dlnm_C,98,11,0.3,,,
-dlnm_C,98,10,0.3,,,
-dlnm_C,123,13,0.1,,,
-dlnm_C,123,13,0.1,,,
-dlnm_C,124,14,0.3,,,
-gbm,22,2,,1.0,50.0,0.01
-gbm,22,2,,1.0,50.0,0.01
-gbm,22,2,,2.0,50.0,0.01
-gbm,47,5,,1.0,100.0,0.01
-gbm,47,5,,1.0,200.0,0.01
-gbm,48,6,,1.0,50.0,0.1
-gbm,72,5,,1.0,50.0,0.01
-gbm,73,6,,1.0,50.0,0.05
-gbm,73,5,,1.0,100.0,0.05
-gbm,98,11,,2.0,100.0,0.01
-gbm,98,11,,1.0,50.0,0.05
-gbm,98,10,,1.0,100.0,0.1
-gbm,123,13,,3.0,50.0,0.01
-gbm,123,13,,1.0,200.0,0.01
-gbm,124,14,,1.0,100.0,0.05
-logistic_C,21,3,0.3,,,
-logistic_C,21,2,0.03,,,
-logistic_C,22,3,0.01,,,
-logistic_C,46,6,0.1,,,
-logistic_C,46,5,0.01,,,
-logistic_C,46,5,0.01,,,
-logistic_C,70,6,0.03,,,
-logistic_C,71,6,0.01,,,
-logistic_C,71,6,0.01,,,
-logistic_C,95,11,0.01,,,
-logistic_C,95,10,0.01,,,
-logistic_C,96,11,0.03,,,
-logistic_C,120,13,0.01,,,
-logistic_C,120,13,0.03,,,
-logistic_C,120,12,0.01,,,
-gam_C,21,3,0.01,,,
-gam_C,21,2,0.01,,,
-gam_C,22,3,0.01,,,
-gam_C,46,6,10.0,,,
-gam_C,46,5,0.01,,,
-gam_C,46,5,0.01,,,
-gam_C,70,6,0.1,,,
-gam_C,71,6,0.01,,,
-gam_C,71,6,0.03,,,
-gam_C,95,11,0.03,,,
-gam_C,95,10,0.01,,,
-gam_C,96,11,0.03,,,
-gam_C,120,13,0.01,,,
-gam_C,120,13,0.01,,,
-gam_C,120,12,0.03,,,
-dlnm_C,21,3,1.0,,,
-dlnm_C,21,2,0.01,,,
-dlnm_C,22,3,0.01,,,
-dlnm_C,46,6,0.01,,,
-dlnm_C,46,5,0.01,,,
-dlnm_C,46,5,0.1,,,
-dlnm_C,70,6,0.1,,,
-dlnm_C,71,6,0.3,,,
-dlnm_C,71,6,0.01,,,
-dlnm_C,95,11,0.01,,,
-dlnm_C,95,10,0.1,,,
-dlnm_C,96,11,0.01,,,
-dlnm_C,120,13,0.01,,,
-dlnm_C,120,13,0.01,,,
-dlnm_C,120,12,0.1,,,
-gbm,21,3,,2.0,50.0,0.01
-gbm,21,2,,2.0,50.0,0.01
-gbm,22,3,,2.0,50.0,0.01
-gbm,46,6,,1.0,50.0,0.01
-gbm,46,5,,1.0,50.0,0.01
-gbm,46,5,,1.0,50.0,0.01
-gbm,70,6,,1.0,50.0,0.01
-gbm,71,6,,2.0,100.0,0.01
-gbm,71,6,,3.0,50.0,0.01
-gbm,95,11,,3.0,50.0,0.01
-gbm,95,10,,1.0,50.0,0.01
-gbm,96,11,,1.0,50.0,0.01
-gbm,120,13,,1.0,50.0,0.1
-gbm,120,13,,3.0,100.0,0.01
-gbm,120,12,,3.0,100.0,0.01
-logistic_C,20,3,0.01,,,
-logistic_C,20,3,0.03,,,
-logistic_C,20,2,0.03,,,
-logistic_C,43,5,0.1,,,
-logistic_C,43,5,0.01,,,
-logistic_C,44,6,3.0,,,
-logistic_C,66,8,,,,
-logistic_C,67,8,0.1,,,
-logistic_C,67,8,10.0,,,
-logistic_C,90,10,0.01,,,
-logistic_C,90,10,0.3,,,
-logistic_C,90,10,1.0,,,
-logistic_C,113,13,0.01,,,
-logistic_C,113,12,0.3,,,
-logistic_C,114,13,0.3,,,
-gam_C,20,3,0.01,,,
-gam_C,20,3,0.01,,,
-gam_C,20,2,0.01,,,
-gam_C,43,5,0.1,,,
-gam_C,43,5,0.01,,,
-gam_C,44,6,0.01,,,
-gam_C,66,8,,,,
-gam_C,67,8,0.03,,,
-gam_C,67,8,0.3,,,
-gam_C,90,10,0.01,,,
-gam_C,90,10,0.3,,,
-gam_C,90,10,0.3,,,
-gam_C,113,13,0.01,,,
-gam_C,113,12,0.3,,,
-gam_C,114,13,0.1,,,
-dlnm_C,20,3,0.01,,,
-dlnm_C,20,3,0.01,,,
-dlnm_C,20,2,0.01,,,
-dlnm_C,43,5,0.03,,,
-dlnm_C,43,5,0.01,,,
-dlnm_C,44,6,0.01,,,
-dlnm_C,66,8,,,,
-dlnm_C,67,8,0.03,,,
-dlnm_C,67,8,0.01,,,
-dlnm_C,90,10,0.01,,,
-dlnm_C,90,10,0.1,,,
-dlnm_C,90,10,0.01,,,
-dlnm_C,113,13,0.01,,,
-dlnm_C,113,12,0.01,,,
-dlnm_C,114,13,0.01,,,
-gbm,20,3,,1.0,50.0,0.01
-gbm,20,3,,1.0,50.0,0.01
-gbm,20,2,,1.0,50.0,0.01
-gbm,43,5,,2.0,50.0,0.05
-gbm,43,5,,3.0,50.0,0.01
-gbm,44,6,,1.0,50.0,0.01
-gbm,66,8,,,,
-gbm,67,8,,1.0,50.0,0.01
-gbm,67,8,,2.0,50.0,0.01
-gbm,90,10,,1.0,50.0,0.01
-gbm,90,10,,1.0,50.0,0.05
-gbm,90,10,,1.0,50.0,0.1
-gbm,113,13,,1.0,50.0,0.01
-gbm,113,12,,3.0,100.0,0.01
-gbm,114,13,,1.0,100.0,0.01
+model,tag,lead,outer_fold,subfit,n,events,inner_splits_used,inner_logloss,default_used,inner_thr,m__C,m__max_depth,m__n_estimators,m__learning_rate
+logistic_C,"Proposed, C tuned",1,0,1,22,3,1,0.4634,False,False,0.03,,,
+logistic_C,"Proposed, C tuned",1,0,2,22,3,2,0.3298,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",1,0,3,22,2,1,0.3475,False,False,0.3,,,
+logistic_C,"Proposed, C tuned",1,1,4,47,5,2,0.1941,False,False,0.1,,,
+logistic_C,"Proposed, C tuned",1,1,5,47,5,2,0.2813,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",1,1,6,48,6,2,0.199,False,False,0.3,,,
+logistic_C,"Proposed, C tuned",1,2,7,72,8,3,0.2661,False,False,0.03,,,
+logistic_C,"Proposed, C tuned",1,2,8,73,8,3,0.3005,False,False,0.1,,,
+logistic_C,"Proposed, C tuned",1,2,9,73,8,3,0.3506,False,False,0.1,,,
+logistic_C,"Proposed, C tuned",1,3,10,98,10,1,0.1992,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",1,3,11,98,10,3,0.2365,False,False,0.3,,,
+logistic_C,"Proposed, C tuned",1,3,12,98,10,3,0.1334,False,False,1.0,,,
+logistic_C,"Proposed, C tuned",1,4,13,123,13,2,0.2258,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",1,4,14,123,12,3,0.3124,False,False,0.03,,,
+logistic_C,"Proposed, C tuned",1,4,15,124,13,3,0.3304,False,False,0.03,,,
+gam_C,GAM-style spline logistic,1,0,16,22,3,1,0.35,False,False,0.1,,,
+gam_C,GAM-style spline logistic,1,0,17,22,3,2,0.2961,False,False,0.01,,,
+gam_C,GAM-style spline logistic,1,0,18,22,2,1,0.465,False,False,0.1,,,
+gam_C,GAM-style spline logistic,1,1,19,47,5,2,0.2063,False,False,0.03,,,
+gam_C,GAM-style spline logistic,1,1,20,47,5,2,0.2607,False,False,0.01,,,
+gam_C,GAM-style spline logistic,1,1,21,48,6,2,0.1586,False,False,0.3,,,
+gam_C,GAM-style spline logistic,1,2,22,72,8,3,0.2051,False,False,0.03,,,
+gam_C,GAM-style spline logistic,1,2,23,73,8,3,0.324,False,False,0.1,,,
+gam_C,GAM-style spline logistic,1,2,24,73,8,3,0.3674,False,False,0.03,,,
+gam_C,GAM-style spline logistic,1,3,25,98,10,1,0.1766,False,False,0.01,,,
+gam_C,GAM-style spline logistic,1,3,26,98,10,3,0.2814,False,False,0.03,,,
+gam_C,GAM-style spline logistic,1,3,27,98,10,3,0.2301,False,False,0.1,,,
+gam_C,GAM-style spline logistic,1,4,28,123,13,2,0.2173,False,False,0.01,,,
+gam_C,GAM-style spline logistic,1,4,29,123,12,3,0.322,False,False,0.01,,,
+gam_C,GAM-style spline logistic,1,4,30,124,13,3,0.317,False,False,0.03,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,0,31,22,3,1,0.0279,False,False,10.0,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,0,32,22,3,2,1.7658,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,0,33,22,2,1,0.726,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,1,34,47,5,2,0.201,False,False,0.1,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,1,35,47,5,2,0.22,False,False,0.1,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,1,36,48,6,2,0.1106,False,False,1.0,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,2,37,72,8,3,0.1447,False,False,0.1,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,2,38,73,8,3,0.2443,False,False,0.3,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,2,39,73,8,3,0.3613,False,False,0.1,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,3,40,98,10,1,0.1557,False,False,0.1,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,3,41,98,10,3,0.1524,False,False,0.3,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,3,42,98,10,3,0.1592,False,False,0.3,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,4,43,123,13,2,0.2083,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,4,44,123,12,3,0.2511,False,False,0.1,,,
+dlnm_C,DLNM-style lagged-temperature logistic,1,4,45,124,13,3,0.1852,False,False,0.3,,,
+gbm,"Gradient boosting, tuned",1,0,46,22,3,1,0.1962,False,False,,1.0,50.0,0.1
+gbm,"Gradient boosting, tuned",1,0,47,22,3,2,0.6467,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",1,0,48,22,2,1,0.6465,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",1,1,49,47,5,2,0.2213,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",1,1,50,47,5,2,0.3109,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",1,1,51,48,6,2,0.0934,False,False,,1.0,200.0,0.05
+gbm,"Gradient boosting, tuned",1,2,52,72,8,3,0.2335,False,False,,3.0,100.0,0.01
+gbm,"Gradient boosting, tuned",1,2,53,73,8,3,0.3344,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",1,2,54,73,8,3,0.3242,False,False,,1.0,100.0,0.01
+gbm,"Gradient boosting, tuned",1,3,55,98,10,1,0.141,False,False,,2.0,50.0,0.01
+gbm,"Gradient boosting, tuned",1,3,56,98,10,3,0.2221,False,False,,1.0,50.0,0.1
+gbm,"Gradient boosting, tuned",1,3,57,98,10,3,0.1287,False,False,,1.0,50.0,0.1
+gbm,"Gradient boosting, tuned",1,4,58,123,13,2,0.18,False,False,,2.0,50.0,0.01
+gbm,"Gradient boosting, tuned",1,4,59,123,12,3,0.2553,False,False,,2.0,100.0,0.01
+gbm,"Gradient boosting, tuned",1,4,60,124,13,3,0.2057,False,False,,1.0,100.0,0.05
+logistic_C,"Proposed, C tuned",3,0,61,20,3,0,,True,False,,,,
+logistic_C,"Proposed, C tuned",3,0,62,20,3,1,0.1101,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,0,63,20,2,0,,True,False,,,,
+logistic_C,"Proposed, C tuned",3,1,64,44,4,2,0.2521,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,1,65,45,5,2,0.36,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,1,66,45,5,2,0.2522,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,2,67,69,7,2,0.3888,False,False,0.03,,,
+logistic_C,"Proposed, C tuned",3,2,68,69,7,2,0.3321,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,2,69,70,8,3,0.3294,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,3,70,94,10,1,0.371,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,3,71,94,10,3,0.3197,False,False,0.1,,,
+logistic_C,"Proposed, C tuned",3,3,72,94,10,3,0.3563,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,4,73,118,12,2,0.2549,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,4,74,119,13,3,0.3374,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",3,4,75,119,13,3,0.4006,False,False,0.01,,,
+gam_C,GAM-style spline logistic,3,0,76,20,3,0,,True,False,,,,
+gam_C,GAM-style spline logistic,3,0,77,20,3,1,0.1109,False,False,0.01,,,
+gam_C,GAM-style spline logistic,3,0,78,20,2,0,,True,False,,,,
+gam_C,GAM-style spline logistic,3,1,79,44,4,2,0.0808,False,False,10.0,,,
+gam_C,GAM-style spline logistic,3,1,80,45,5,2,0.3594,False,False,0.01,,,
+gam_C,GAM-style spline logistic,3,1,81,45,5,2,0.2509,False,False,0.01,,,
+gam_C,GAM-style spline logistic,3,2,82,69,7,2,0.3377,False,False,0.03,,,
+gam_C,GAM-style spline logistic,3,2,83,69,7,2,0.3361,False,False,0.01,,,
+gam_C,GAM-style spline logistic,3,2,84,70,8,3,0.3232,False,False,0.01,,,
+gam_C,GAM-style spline logistic,3,3,85,94,10,1,0.3163,False,False,0.01,,,
+gam_C,GAM-style spline logistic,3,3,86,94,10,3,0.3177,False,False,0.03,,,
+gam_C,GAM-style spline logistic,3,3,87,94,10,3,0.3506,False,False,0.03,,,
+gam_C,GAM-style spline logistic,3,4,88,118,12,2,0.2535,False,False,0.01,,,
+gam_C,GAM-style spline logistic,3,4,89,119,13,3,0.3467,False,False,0.01,,,
+gam_C,GAM-style spline logistic,3,4,90,119,13,3,0.3947,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,0,91,20,3,0,,True,False,,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,0,92,20,3,1,0.0,False,False,1.0,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,0,93,20,2,0,,True,False,,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,1,94,44,4,2,0.2793,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,1,95,45,5,2,0.3364,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,1,96,45,5,2,0.2324,False,False,0.03,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,2,97,69,7,2,0.4378,False,False,0.03,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,2,98,69,7,2,0.2981,False,False,1.0,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,2,99,70,8,3,0.3325,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,3,100,94,10,1,0.4135,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,3,101,94,10,3,0.3033,False,False,0.1,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,3,102,94,10,3,0.3703,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,4,103,118,12,2,0.2699,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,4,104,119,13,3,0.3332,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,3,4,105,119,13,3,0.4037,False,False,0.01,,,
+gbm,"Gradient boosting, tuned",3,0,106,20,3,0,,True,False,,,,
+gbm,"Gradient boosting, tuned",3,0,107,20,3,1,0.0088,False,False,,1.0,200.0,0.1
+gbm,"Gradient boosting, tuned",3,0,108,20,2,0,,True,False,,,,
+gbm,"Gradient boosting, tuned",3,1,109,44,4,2,0.3752,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",3,1,110,45,5,2,0.3941,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",3,1,111,45,5,2,0.2547,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",3,2,112,69,7,2,0.3381,False,False,,1.0,100.0,0.01
+gbm,"Gradient boosting, tuned",3,2,113,69,7,2,0.3612,False,False,,2.0,100.0,0.01
+gbm,"Gradient boosting, tuned",3,2,114,70,8,3,0.3563,False,False,,3.0,50.0,0.01
+gbm,"Gradient boosting, tuned",3,3,115,94,10,1,0.1938,False,False,,1.0,50.0,0.1
+gbm,"Gradient boosting, tuned",3,3,116,94,10,3,0.3411,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",3,3,117,94,10,3,0.3707,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",3,4,118,118,12,2,0.2059,False,False,,1.0,100.0,0.1
+gbm,"Gradient boosting, tuned",3,4,119,119,13,3,0.3391,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",3,4,120,119,13,3,0.3624,False,False,,1.0,50.0,0.01
+logistic_C,"Proposed, C tuned",7,0,121,16,3,0,,True,False,,,,
+logistic_C,"Proposed, C tuned",7,0,122,16,3,0,,True,False,,,,
+logistic_C,"Proposed, C tuned",7,0,123,16,2,0,,True,False,,,,
+logistic_C,"Proposed, C tuned",7,1,124,39,5,1,0.0,False,False,10.0,,,
+logistic_C,"Proposed, C tuned",7,1,125,39,4,2,0.2199,False,False,1.0,,,
+logistic_C,"Proposed, C tuned",7,1,126,40,5,1,0.0,False,False,10.0,,,
+logistic_C,"Proposed, C tuned",7,2,127,62,7,2,0.4461,False,False,0.1,,,
+logistic_C,"Proposed, C tuned",7,2,128,63,8,2,0.3813,False,False,0.3,,,
+logistic_C,"Proposed, C tuned",7,2,129,63,7,2,0.2149,False,False,0.3,,,
+logistic_C,"Proposed, C tuned",7,3,130,86,10,1,0.4728,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",7,3,131,86,10,3,0.3246,False,False,0.1,,,
+logistic_C,"Proposed, C tuned",7,3,132,86,10,3,0.2865,False,False,0.3,,,
+logistic_C,"Proposed, C tuned",7,4,133,109,12,2,0.3106,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",7,4,134,109,12,3,0.3985,False,False,0.01,,,
+logistic_C,"Proposed, C tuned",7,4,135,110,12,3,0.4152,False,False,0.01,,,
+gam_C,GAM-style spline logistic,7,0,136,16,3,0,,True,False,,,,
+gam_C,GAM-style spline logistic,7,0,137,16,3,0,,True,False,,,,
+gam_C,GAM-style spline logistic,7,0,138,16,2,0,,True,False,,,,
+gam_C,GAM-style spline logistic,7,1,139,39,5,1,0.0,False,False,10.0,,,
+gam_C,GAM-style spline logistic,7,1,140,39,4,2,0.2458,False,False,3.0,,,
+gam_C,GAM-style spline logistic,7,1,141,40,5,1,0.3306,False,False,0.01,,,
+gam_C,GAM-style spline logistic,7,2,142,62,7,2,0.4691,False,False,0.1,,,
+gam_C,GAM-style spline logistic,7,2,143,63,8,2,0.3555,False,False,0.1,,,
+gam_C,GAM-style spline logistic,7,2,144,63,7,2,0.2703,False,False,0.1,,,
+gam_C,GAM-style spline logistic,7,3,145,86,10,1,0.4419,False,False,0.01,,,
+gam_C,GAM-style spline logistic,7,3,146,86,10,3,0.3011,False,False,0.1,,,
+gam_C,GAM-style spline logistic,7,3,147,86,10,3,0.2995,False,False,0.1,,,
+gam_C,GAM-style spline logistic,7,4,148,109,12,2,0.3001,False,False,0.01,,,
+gam_C,GAM-style spline logistic,7,4,149,109,12,3,0.3673,False,False,0.01,,,
+gam_C,GAM-style spline logistic,7,4,150,110,12,3,0.3739,False,False,0.3,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,0,151,16,3,0,,True,False,,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,0,152,16,3,0,,True,False,,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,0,153,16,2,0,,True,False,,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,1,154,39,5,1,0.0022,False,False,10.0,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,1,155,39,4,2,0.1731,False,False,10.0,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,1,156,40,5,1,0.2996,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,2,157,62,7,2,0.6108,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,2,158,63,8,2,0.4522,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,2,159,63,7,2,0.2849,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,3,160,86,10,1,0.6392,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,3,161,86,10,3,0.3278,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,3,162,86,10,3,0.4055,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,4,163,109,12,2,0.3871,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,4,164,109,12,3,0.3741,False,False,0.01,,,
+dlnm_C,DLNM-style lagged-temperature logistic,7,4,165,110,12,3,0.4142,False,False,0.01,,,
+gbm,"Gradient boosting, tuned",7,0,166,16,3,0,,True,False,,,,
+gbm,"Gradient boosting, tuned",7,0,167,16,3,0,,True,False,,,,
+gbm,"Gradient boosting, tuned",7,0,168,16,2,0,,True,False,,,,
+gbm,"Gradient boosting, tuned",7,1,169,39,5,1,0.0,False,False,,3.0,200.0,0.1
+gbm,"Gradient boosting, tuned",7,1,170,39,4,2,0.2195,False,False,,3.0,100.0,0.01
+gbm,"Gradient boosting, tuned",7,1,171,40,5,1,0.4013,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",7,2,172,62,7,2,0.446,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",7,2,173,63,8,2,0.3859,False,False,,3.0,50.0,0.01
+gbm,"Gradient boosting, tuned",7,2,174,63,7,2,0.3123,False,False,,3.0,50.0,0.01
+gbm,"Gradient boosting, tuned",7,3,175,86,10,1,0.4588,False,False,,1.0,50.0,0.01
+gbm,"Gradient boosting, tuned",7,3,176,86,10,3,0.3015,False,False,,1.0,100.0,0.05
+gbm,"Gradient boosting, tuned",7,3,177,86,10,3,0.3052,False,False,,1.0,50.0,0.05
+gbm,"Gradient boosting, tuned",7,4,178,109,12,2,0.2876,False,False,,2.0,50.0,0.01
+gbm,"Gradient boosting, tuned",7,4,179,109,12,3,0.3444,False,False,,3.0,50.0,0.01
+gbm,"Gradient boosting, tuned",7,4,180,110,12,3,0.3714,False,False,,1.0,50.0,0.01

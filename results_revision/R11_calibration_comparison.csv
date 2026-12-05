@@ -1,0 +1,5 @@
+calibration,time_ordered,uncalibrated_fallbacks,AP,NB,NB_minus_treat_all,dNB_vs_lagged_Tmax,dNB_vs_seasonality_only
+"Platt, 3-fold stratified cross-fitting (primary)",no,0 of 5 fits,0.313,0.0781,0.0368,+0.072 (0.025 to 0.135),+0.013 (0.002 to 0.026)
+"Platt, time-ordered split",yes,5 of 25 fits,0.197,0.0038,-0.0375,+0.035 (-0.003 to 0.098),-0.044 (-0.114 to -0.006)
+"Isotonic, time-ordered split",yes,5 of 25 fits,0.165,0.0165,-0.0248,+0.037 (0.021 to 0.075),+0.022 (-0.022 to 0.083)
+None (uncalibrated),-,-,0.328,0.0667,0.0254,+0.064 (0.026 to 0.107),-0.013 (-0.048 to 0.008)
