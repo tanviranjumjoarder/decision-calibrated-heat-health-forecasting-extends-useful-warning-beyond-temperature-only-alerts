@@ -43,7 +43,7 @@ Technology, Rajshahi-6204, Bangladesh.
 | `data/`, `results/` | Dated input snapshots listed in the manifest. The other files in these folders are outputs of the original submission. |
 | `results_revision/` | Every result table of the article, the out-of-fold predictions with fold identifiers, and the tuning, calibration and fit logs. |
 | `figures_revision/` | Every figure of the article and the graphical abstract. |
-| `manuscript/` | Sources of the article (`manuscript_src.txt`, `refs.py`) and of the Supplementary material (`supplement_src.txt`), and `build_docx.py`, which builds the Word files. |
+| `manuscript/` | Source of the article, including its Appendix A (`manuscript_src.txt`, `refs.py`), and `build_docx.py`, which builds the Word files. |
 | `legacy/` | Code, notebook and manuscript of the original submission. Kept for transparency. Not needed to reproduce the article. |
 | `data_sources.md` | The open data sources and how they were retrieved. |
 | `LICENSE` | MIT licence for the code. The data keep their own open licences. |
@@ -71,20 +71,20 @@ is recorded in `results_revision/R4_model_revisions.csv`. All random seeds are 4
 | `r3_mechanism.py` | Seasonality, acclimatisation proxy, archived ECMWF forecasts given to five models, oracle and synthetic forecasts | `R3_*.csv` | Section 3.4; Table 9; Fig. 7 |
 | `r4_tsfm.py` | Frozen Chronos-Bolt grid (size, context, pooling, PCA) and zero-shot forecasts, paired tests | `R4_*.csv` | Section 3.8; Table 13; Fig. 11 |
 | `r5_dependence.py` | Health–grid dependence, surrogate tests, copula scenarios, grid skill | `R5_*.csv` | Section 3.9; Table 14; Fig. 12 |
-| `r6_spain.py` | Spain under the same protocol, three samples, mortality publication delay of 1 to 4 weeks | `R6_*.csv` | Sections 3.1, 3.6; Tables 4, 11, S7; Fig. 9 |
-| `r7_humidity.py` | Added value of ERA5 humidity and apparent temperature | `R7_*.csv` | Section 3.10; Fig. S1a |
+| `r6_spain.py` | Spain under the same protocol, three samples, mortality publication delay of 1 to 4 weeks | `R6_*.csv` | Sections 3.1, 3.6; Tables 4, 11, A7; Fig. 9 |
+| `r7_humidity.py` | Added value of ERA5 humidity and apparent temperature | `R7_*.csv` | Section 3.10; Fig. A1a |
 | `r8_coefficients.py` | Coefficients of a descriptive final fit, and uncalibrated refits on each outer fold's training pairs (these are not the calibrated sub-models of `r1_main.py`) | `R8_*.csv` | Section 3.4 |
 | `r9_classical_benchmarks.py` | Count DLNM, SARIMAX and LSTM benchmarks. Every SARIMAX candidate order is logged in `R9_sarimax_candidates.csv`; only converged fits enter the AIC selection | `R9_*.csv` | Sections 2.6, 3.2; Tables 6, 7 |
-| `r10_holdout_2026.py` | Models with a 29 June 2026 information cutoff scored on the rest of the 2026 season, with and without the target days seen before the protocol was committed | `R10_*.csv` | Section 3.5; Tables 10, S6; Fig. 8 |
-| `r11_robustness.py` | Bootstrap block length, seasons, leave-one-season-out, episodes, Brier skill against climatology, inner-validation threshold, calibration comparison, tuning fallbacks | `R11_*.csv` | Sections 3.3, 3.7; Tables 8, 12, S2 to S5 |
-| `make_figures.py` | All figures and the graphical abstract | `figures_revision/*.png` | Figs. 1 to 12, S1, S2 |
+| `r10_holdout_2026.py` | Models with a 29 June 2026 information cutoff scored on the rest of the 2026 season, with and without the target days seen before the protocol was committed | `R10_*.csv` | Section 3.5; Tables 10, A6; Fig. 8 |
+| `r11_robustness.py` | Bootstrap block length, seasons, leave-one-season-out, episodes, Brier skill against climatology, inner-validation threshold, calibration comparison, tuning fallbacks | `R11_*.csv` | Sections 3.3, 3.7; Tables 8, 12, A2 to A5 |
+| `make_figures.py` | All figures and the graphical abstract | `figures_revision/*.png` | Figs. 1 to 12, A1, A2 |
 
 The figure files keep the names they had during the revision. The article's figure numbers map to files
 in `figures_revision/` as follows: Fig. 1 `fig01_study_design`, Fig. 2 `fig02_data_flow`,
 Fig. 3 `fig03_features_protocol`, Fig. 4 `fig04_benchmarks`, Fig. 5 `fig05_decision_curves`,
 Fig. 6 `fig06_calibration`, Fig. 7 `fig09_mechanism`, Fig. 8 `fig14_holdout`, Fig. 9 `fig07_spain`,
 Fig. 10 `fig08_validation_sensitivity`, Fig. 11 `fig10_foundation_model`, Fig. 12 `fig11_dependence`,
-Fig. S1 `fig12_secondary`, Fig. S2 `fig13_multicountry`.
+Fig. A1 `fig12_secondary`, Fig. A2 `fig13_multicountry`.
 
 Columns named `AUPRC` in the result files hold average precision (scikit-learn `average_precision_score`),
 the step-wise summary of the precision–recall curve. The article calls it average precision (AP).
@@ -93,10 +93,10 @@ the step-wise summary of the precision–recall curve. The article calls it aver
 
 The primary, sensitivity, forecast, foundation-model, dependence, Spanish and hold-out analyses start from
 the dated snapshots in the manifest. Three secondary analyses (regional coupling, deprivation and the
-fourteen-country panel; Supplementary Figs. S1b, S1c and S2 and Table S1) start from aggregate tables
+fourteen-country panel; Figs. A1b, A1c and A2 and Table A1 of Appendix A) start from aggregate tables
 produced by the original notebook, `legacy/build_full_notebook.py`. The raw regional, ONS and country
 downloads behind those tables were not archived, so these analyses cannot be rerun from raw data. They are
-reported only in the Supplementary material.
+reported only in Appendix A.
 
 ## The 2026 hold-out
 

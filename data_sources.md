@@ -28,7 +28,7 @@ each has a `.meta.json` file with its retrieval time and hash.
 
 The Spanish snapshot is `results/phase10_spain_weekly.csv`.
 
-## Context panel (Supplementary material only)
+## Context panel (Appendix A only)
 
 The fourteen-country panel uses Eurostat weekly deaths and ERA5 temperature for one city per country,
 2015 to 2024. It is used only as context for the heat–mortality association. Its raw downloads were not

@@ -1,12 +1,12 @@
 """Build the revised manuscript (.docx) from manuscript_src.txt.
 
-Produces three files in manuscript/out/ (run: python manuscript/build_docx.py; needs python-docx,
+Produces two files in manuscript/out/ (run: python manuscript/build_docx.py; needs python-docx,
 latex2mathml, lxml and Office's mathml2omml.xsl, path in MML2OMML_XSL):
   Manuscript_Revised_SFTR-D-26-05615_marked.docx  (revised text highlighted in yellow)
   Manuscript_Revised_SFTR-D-26-05615_clean.docx
-  Supplementary_Material_SFTR-D-26-05615.docx     (from supplement_src.txt)
 Equations are native Word (OMML) equations converted from LaTeX via MathML using Word's own
-mathml2omml.xsl; line numbers are continuous; citations are numbered in order of first use.
+mathml2omml.xsl; line numbers are continuous; citations are numbered in order of first use. Appendix A (additional
+analyses) follows the Declarations; its tables and figures are numbered A1, A2, ...
 """
 import copy, os, re, sys
 from docx import Document
@@ -175,6 +175,8 @@ def build(marked, src=None, name=None, prefix=""):
         if L.startswith("# "):
             t = L[2:]
             p = doc.add_paragraph(style="Heading 1"); add_text(p, t, False); fmt(p, before=12, after=6, line=1.15, keep=True)
+            if t.startswith("Appendix"):   # appendix tables and figures are numbered A1, A2, ...
+                main_counts = (fig_n, tab_n); prefix, fig_n, tab_n = "A", 0, 0
             if t == "References": in_refs = True
             if t == "Abstract": pass
             continue
@@ -210,7 +212,7 @@ def build(marked, src=None, name=None, prefix=""):
             continue
         if L.startswith("TABCAP: "):
             tab_n += 1
-            cap = re.sub(r"^Table S?\d+\.\s*", "", L[8:])
+            cap = re.sub(r"^Table [SA]?\d+\.\s*", "", L[8:])
             c = doc.add_paragraph(); fmt(c, before=8, after=3, line=1.15, keep=True)
             r = c.add_run(f"Table {prefix}{tab_n}. "); r.bold = True; set_highlight(r, hl); r.font.size = Pt(10)
             add_text(c, cap, hl, size=Pt(10))
@@ -269,6 +271,8 @@ def build(marked, src=None, name=None, prefix=""):
     cp = doc.core_properties; cp.title = title; cp.author = ""; cp.last_modified_by = ""; cp.comments = ""; cp.subject = ""; cp.keywords = ""
     name = name or ("Manuscript_Revised_SFTR-D-26-05615_" + ("marked" if marked else "clean") + ".docx")
     out = os.path.join(ROOT, name); doc.save(out)
+    if prefix == "A":
+        return out, f"{main_counts[0]} + {fig_n} appendix", f"{main_counts[1]} + {tab_n} appendix"
     return out, fig_n, tab_n
 
 
@@ -276,8 +280,3 @@ for m in (True, False):
     order.clear() if False else None
     out, nf, nt = build(m)
     print("wrote", out, f"({nf} figures, {nt} tables, {len(order)} references)")
-
-# Supplementary material: same layout, figures and tables numbered S1, S2, ...; no citations or references
-SUPP = open(os.path.join(HERE, "supplement_src.txt"), encoding="utf-8").read()
-out, nf, nt = build(False, SUPP, "Supplementary_Material_SFTR-D-26-05615.docx", "S")
-print("wrote", out, f"({nf} figures, {nt} tables)")
