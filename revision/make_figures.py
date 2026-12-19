@@ -76,7 +76,7 @@ box(ax, 100, 62, 88, 12, "192 summer weeks; 9 test summers\ntop-decile mortality
 arr(ax, (46, 80), (46, 74.5)); arr(ax, (144, 80), (144, 74.5))
 box(ax, 20, 38, 150, 18, "Shared retrospective temporal protocol (both case studies)\n"
     "threshold, imputation, scaling, coefficients, tuning, calibration: fitted only on outcomes\n"
-    "assumed published before each forecast origin (7-day delay); p$_t$ = 0.10 fixed in this revision",
+    "published before each forecast origin (7-day delay); p$_t$ = 0.10 fixed in this revision",
     "#F2F2F2", tc="black", fs=7.2, ec=GREY)
 arr(ax, (46, 62), (70, 56.5)); arr(ax, (144, 62), (120, 56.5))
 cards = [("Discrimination\nAP with block-\nbootstrap CIs", BLUE), ("Calibration\nslope, intercept,\nreliability", SKY),
@@ -525,7 +525,7 @@ ax.text(16, 8, "+ archived weather forecasts", ha="center", fontsize=11.5, color
 arr(ax, (31.5, 26.5), (36.5, 26.5), lw=2.4)
 box(ax, 37, 4, 30, 45, "", "#F2F2F2", ec=GREY)
 ax.text(52, 45, "Origin-fixed evaluation", ha="center", weight="bold", fontsize=15)
-for i, t in enumerate(["threshold, fit, tuning,\ncalibration: outcomes\nassumed published\nbefore origin", "p$_t$ = 0.10 fixed;\nnet benefit",
+for i, t in enumerate(["threshold, fit, tuning,\ncalibration: only outcomes\npublished before origin\n(7-day delay)", "p$_t$ = 0.10 fixed;\nnet benefit",
                        "temperature alerts with\nand without forecasts,\nGAM, DLNM, boosting, LSTM", "June 2026 cutoff models\nscored on a later season"]):
     ax.text(52, 36-i*9.2, t, ha="center", va="center", fontsize=11.5, linespacing=1.2)
 arr(ax, (67.5, 26.5), (72.5, 26.5), lw=2.4)
