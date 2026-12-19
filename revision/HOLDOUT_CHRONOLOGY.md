@@ -24,7 +24,7 @@ reproduces the same fitted models.
 **What was seen.** The 12 displayed late-season counts (target days 16–27 Sep 2026) were all 0 or 1. None of
 them is a red day under the frozen threshold (5.8 attendances). A sensitivity analysis that drops every
 forecast whose target day falls on 16–27 Sep 2026 is in `results_revision/R10_holdout_excl_seen_sensitivity.csv`.
-The readings of the pre-specified primary contrasts do not change.
+The readings of the pre-specified primary contrasts do not change. Among the secondary contrasts, the 1-day contrast with the seasonality-only alert changes from inconclusive (lower limit 0.000) to supported.
 
 ## Deviations after the hold-out was scored
 
@@ -41,3 +41,7 @@ lagged Tmax, minus seasonality only, minus alert every day, 7-day lead) and thei
 2. **Forecast comparators added.** Seasonality, GAM-style and DLNM-style models given the same archived
    forecast features were added after scoring.
 3. **Sensitivity added.** The exclusion of target days 16–27 Sep 2026 (above) was added after scoring.
+4. **Matched comparator added after review.** A forecast-augmented model with the 15 temperature predictors and
+   no seasonal harmonics ("All temperature + archived forecast") was added after an independent review, so that
+   the contribution of seasonal timing can be separated from that of the other temperature predictors. It is a
+   post hoc secondary contrast; it was also added to the development analysis (`r3_mechanism.py`).

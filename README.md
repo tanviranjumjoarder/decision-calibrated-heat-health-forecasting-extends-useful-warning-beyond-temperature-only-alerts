@@ -68,7 +68,7 @@ is recorded in `results_revision/R4_model_revisions.csv`. All random seeds are 4
 | `common.py` | Data loading, information-set rules, expanding-window folds, origin-specific thresholds, calibration, metrics, calendar block bootstrap | (shared code) | Sections 2.3 to 2.7 |
 | `r1_main.py` | Primary analysis: all models and benchmarks, purged inner tuning (every inner split is logged in `R1_inner_split_log.csv`), effect of calibration, decision curves, reproduction of the original protocol | `R1_*.csv` | Tables 3, 5 to 7; Figs. 3 to 6 |
 | `r2_sensitivity.py` | Publication delay, calibration method, number of folds, gap, event definition, raw counts, decision threshold | `R2_*.csv` | Section 3.7; Fig. 10 |
-| `r3_mechanism.py` | Seasonality, acclimatisation proxy, archived ECMWF forecasts given to five models, oracle and synthetic forecasts | `R3_*.csv` | Section 3.4; Table 9; Fig. 7 |
+| `r3_mechanism.py` | Seasonality, acclimatisation proxy, archived ECMWF forecasts given to five models and (post hoc) to the 15 temperature predictors without seasonality, oracle and synthetic forecasts; out-of-fold predictions in `R3_oof_predictions.csv` | `R3_*.csv` | Section 3.4; Table 9; Fig. 7 |
 | `r4_tsfm.py` | Frozen Chronos-Bolt grid (size, context, pooling, PCA) and zero-shot forecasts, paired tests | `R4_*.csv` | Section 3.8; Table 13; Fig. 11 |
 | `r5_dependence.py` | Health–grid dependence, surrogate tests, copula scenarios, grid skill | `R5_*.csv` | Section 3.9; Table 14; Fig. 12 |
 | `r6_spain.py` | Spain under the same protocol, three samples, mortality publication delay of 1 to 4 weeks | `R6_*.csv` | Sections 3.1, 3.6; Tables 4, 11, A7; Fig. 9 |

@@ -101,7 +101,7 @@ gb = [("Merged daily panel: 92,977 days (1772-2026)", "#DCEBF5", "black"),
       ("Pooled test days: 190 / 185 / 175 at leads 1 / 3 / 7\n23 / 24 / 24 red days (origin-specific thresholds)", BLUE, "white"),
       ("2026 hold-out, cutoff 29 Jun: 29 Jun - 27 Sep 2026\n90 / 88 / 84 origins, 11 red days at each lead", BLACK, "white")]
 es = [("Eurostat weekly deaths, Spain: 590 weeks (2015-2026)", "#F9E1D3", "black"),
-      ("Serfling baseline refitted at each origin;\n2020-2022 weeks excluded from every baseline fit", "#F9E1D3", "black"),
+      ("Serfling baseline refitted at each summer's first origin;\n2020-2022 weeks excluded from every baseline fit", "#F9E1D3", "black"),
       ("Summer weeks (Jun-Sep): 192 weeks\nERA5 population-weighted heat; REE demand", "#F9E1D3", "black"),
       ("Spain modelling set: season-forward folds\ntest summers 2017-2025 (9 summers; data end Apr 2026)", VERM, "white"),
       ("Origin and target weeks both in Jun-Sep; deaths used\nwith a one-week delay", VERM, "white"),
@@ -520,13 +520,13 @@ fig = plt.figure(figsize=(13.28, 5.31)); ax = fig.add_axes([0, 0, 1, 1]); ax.set
 box(ax, 1, 4, 30, 45, "", "#F2F2F2", ec=GREY)
 ax.text(16, 45, "Open data, two case studies", ha="center", weight="bold", fontsize=15)
 ax.text(16, 36, "England\n233 warm-season days\n+ 2026 hold-out season", ha="center", fontsize=12.5, color=BLUE, linespacing=1.3)
-ax.text(16, 21, "Spain\n9 test summers\nweekly mortality", ha="center", fontsize=12.5, color=VERM, linespacing=1.3)
+ax.text(16, 21, "Spain\n9 test summers\n(6 in primary analysis)\nweekly mortality", ha="center", fontsize=12.5, color=VERM, linespacing=1.3)
 ax.text(16, 8, "+ archived weather forecasts", ha="center", fontsize=11.5, color="#404040")
 arr(ax, (31.5, 26.5), (36.5, 26.5), lw=2.4)
 box(ax, 37, 4, 30, 45, "", "#F2F2F2", ec=GREY)
 ax.text(52, 45, "Origin-fixed evaluation", ha="center", weight="bold", fontsize=15)
 for i, t in enumerate(["threshold, fit, tuning,\ncalibration: only outcomes\npublished before origin\n(7-day delay)", "p$_t$ = 0.10 fixed;\nnet benefit",
-                       "temperature alerts with\nand without forecasts,\nGAM, DLNM, boosting, LSTM", "June 2026 cutoff models\nscored on a later season"]):
+                       "temperature alerts with\nand without forecasts,\nGAM, DLNM, boosting, LSTM", "Models fitted to June 2026,\nscored on the rest of\nthe 2026 warm season"]):
     ax.text(52, 36-i*9.2, t, ha="center", va="center", fontsize=11.5, linespacing=1.2)
 arr(ax, (67.5, 26.5), (72.5, 26.5), lw=2.4)
 box(ax, 73, 4, 59, 45, "", "#F2F2F2", ec=GREY)
@@ -544,7 +544,7 @@ for i, (l, r, c) in enumerate(vals):
 ax2.axvline(0, color=BLACK, lw=0.8); ax2.set_yticks(range(len(vals), 0, -1)); ax2.set_yticklabels([v[0] for v in vals], fontsize=10.5)
 ax2.set_xlabel("ΔNB, block 95% CI\n(*both given archived forecasts)", fontsize=10.5); ax2.tick_params(labelsize=10)
 r_t = d7.loc["Temp-only: lagged Tmax"]; r_f = c3_.loc["[proposed + archived forecast] minus [lagged Tmax + archived forecast]"]
-ax.text(120.5, 39, f"Beats alerts on observed\ntemperature (+{r_t.dNB:.3f})", ha="center", fontsize=11.5, color=BLUE, linespacing=1.2)
+ax.text(120.5, 39, f"Higher net benefit than\nlagged-Tmax alerts (+{r_t.dNB:.3f})", ha="center", fontsize=11.5, color=BLUE, linespacing=1.2)
 ax.text(120.5, 29.5, f"...but gains over seasonality,\nGAM and a forecast-driven\nalert are small (≤ +{max(d7.loc['Seasonality only (sin/cos day-of-year)'].dNB, r_f.dNB):.3f})", ha="center", fontsize=11.5, color="#A35A00", linespacing=1.2)
 ax.text(120.5, 18.5, "2026 hold-out: same\ndirection, inconclusive", ha="center", fontsize=11.5, color=BLACK, linespacing=1.2)
 ax.text(120.5, 9, "Spain: small differences,\nsign not consistent", ha="center", fontsize=11.5, color="#B84D00", linespacing=1.2)

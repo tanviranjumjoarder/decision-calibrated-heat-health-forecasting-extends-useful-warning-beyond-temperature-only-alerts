@@ -109,6 +109,7 @@ def specs(L):
         "Gradient boosting, tuned": (FEATS, lambda: Tuned(gbm_est(), GBM_GRID, "gbm")),
         "Proposed + archived forecast": (FEATS + fc_cols(L), lambda: base_logistic(0.5)),
         "Temp-only + archived forecast": (TMAX_LAGS + fc_cols(L), lambda: base_logistic(0.5)),
+        "All temperature + archived forecast": (TEMP_STRONG + fc_cols(L), lambda: base_logistic(0.5)),  # post hoc, added after review
         "Seasonality + archived forecast": (SEASON + fc_cols(L), lambda: base_logistic(0.5)),
         "GAM-style + archived forecast": (GAM_COLS + SEASON + fc_cols(L), lambda: Tuned(gam_est(extra=fc_cols(L)), C_GRID, "gam_C_fc")),
         "DLNM-style + archived forecast": (CB + fc_cols(L), lambda: Tuned(base_logistic(), C_GRID, "dlnm_C_fc")),
@@ -143,6 +144,7 @@ for L in LEADS:
         if name.startswith("Proposed (full"): continue
         r = paired_dnb(yA, pA, dA, *preds[(name, L)]); r.update(lead=L, comparator=name); dn.append(r)
     for a_name, b_name in (("Proposed + archived forecast", "Temp-only + archived forecast"),
+                           ("Proposed + archived forecast", "All temperature + archived forecast"),
                            ("Proposed + archived forecast", "Seasonality + archived forecast"),
                            ("Proposed + archived forecast", "GAM-style + archived forecast"),
                            ("Proposed + archived forecast", "DLNM-style + archived forecast"),

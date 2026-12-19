@@ -39,7 +39,7 @@ save(pd.concat([forecast_skill(P, FC, origins=M["date"]), forecast_skill(P, FC)]
      .assign(map_a=FC.attrs["map"]["a"], map_b=FC.attrs["map"]["b"], map_n=FC.attrs["map"]["n"]), "R3_forecast_skill.csv")
 
 NOSEASON = [c for c in FEATS if c not in SEASON]
-rows, drows = [], []
+rows, drows, oofs = [], [], []
 
 
 def run(name, feats, L, df=MX, keep=True, make_est=None):
@@ -47,6 +47,7 @@ def run(name, feats, L, df=MX, keep=True, make_est=None):
     y, p_, f_, d_ = prospective_oof(df, feats, L, hist=M, **kw)
     if keep:
         s = summarise(y, p_, d_); s.update(model=name, lead=L); rows.append(s)
+        oofs.append(pd.DataFrame(dict(model=name, lead=L, date=pd.to_datetime(d_), y=y, p=p_, fold=f_)))
     return y, p_, d_
 
 
@@ -64,6 +65,8 @@ for L in LEADS:
     fcf = [f"fc_tmax_{L}", f"fc_cum3_{L}"]
     AF = run("Archived forecast: proposed + forecast", FEATS + fcf, L)
     TF = run("Archived forecast: lagged Tmax + forecast", TMAX_LAGS + fcf, L)
+    # post hoc (added after review): same forecast features, all 15 temperature predictors, no seasonal harmonics
+    TA = run("Archived forecast: all temperature + forecast (no seasonality)", TEMP_STRONG + fcf, L)
     SF = run("Archived forecast: seasonality + forecast", SEASON + fcf, L)
     GF = run("Archived forecast: GAM-style + forecast", GAM_COLS + SEASON + fcf, L,
              make_est=lambda: Tuned(gam_est(extra=fcf), C_GRID, "gam_C_fc"))
@@ -80,6 +83,7 @@ for L in LEADS:
     contrast(L, AF, GF, "proposed + archived forecast", "GAM-style + archived forecast")
     contrast(L, AF, DF, "proposed + archived forecast", "DLNM-style + archived forecast")
     contrast(L, AO, A, "ORACLE perfect prognosis", "proposed")
+    contrast(L, AF, TA, "proposed + archived forecast", "all temperature + archived forecast (no seasonality)")
     # synthetic trajectories
     base_dates = MX["date"]
     for sd in (1.0, 2.0, 3.0):
@@ -106,5 +110,6 @@ for L in LEADS:
                          dNB_range_hi=round(np.percentile(dnbs, 97.5), 4), note="20 error draws; interval = range over draws"))
     print("lead", L, "done", flush=True)
 out = pd.DataFrame(rows); save(out, "R3_mechanism.csv"); save(pd.DataFrame(drows), "R3_contrasts.csv")
+save(pd.concat(oofs, ignore_index=True), "R3_oof_predictions.csv")
 print(out[["lead", "model", "AUPRC", "AUPRC_lo", "AUPRC_hi", "NB", "TP", "FP"]].to_string())
 print(pd.DataFrame(drows)[["lead", "contrast", "dNB", "blk_lo", "blk_hi"]].to_string())
