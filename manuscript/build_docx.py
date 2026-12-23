@@ -44,9 +44,9 @@ def _cite(m):
         j = i
         while j + 1 < len(nums) and nums[j + 1] == nums[j] + 1:
             j += 1
-        parts.append(f"{nums[i]}" if j == i else (f"{nums[i]},{nums[j]}" if j == i + 1 else f"{nums[i]}–{nums[j]}"))
+        parts.append(f"{nums[i]}" if j == i else (f"{nums[i]}, {nums[j]}" if j == i + 1 else f"{nums[i]}–{nums[j]}"))
         i = j + 1
-    return "[" + ",".join(parts) + "]"
+    return "[" + ", ".join(parts) + "]"
 
 SRC = re.sub(r"\{([a-z0-9_,\s]+)\}", lambda m: _cite(m) if all(k.strip() in REFS for k in m.group(1).split(",")) else m.group(0), SRC)
 unused = [k for k in REFS if k not in order]
@@ -256,6 +256,11 @@ def build(marked, src=None, name=None, prefix=""):
             for n, k in enumerate(order, 1):
                 p = doc.add_paragraph(); add_text(p, f"{n}. {REFS[k]}", marked); fmt(p, after=3, line=1.15)
                 p.paragraph_format.left_indent = Cm(0.75); p.paragraph_format.first_line_indent = Cm(-0.75)
+            continue
+        if L.startswith("- "):   # bullet list (numId 4 of the template)
+            p = para(L[2:], hl, after=3, align=WD_ALIGN_PARAGRAPH.JUSTIFY)
+            numPr = p._p.get_or_add_pPr().get_or_add_numPr()
+            numPr.get_or_add_ilvl().val = 0; numPr.get_or_add_numId().val = 4
             continue
         if re.match(r"^\d+\. ", L):
             p = para(L, hl); p.paragraph_format.left_indent = Cm(0.6); continue

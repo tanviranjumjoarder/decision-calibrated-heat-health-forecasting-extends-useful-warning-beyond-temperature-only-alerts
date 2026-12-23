@@ -22,7 +22,7 @@ Two case studies are analysed with the same protocol:
 - Spain: weekly all-cause mortality, test summers 2017 to 2025.
 
 In every fold, the event threshold, preprocessing, coefficients, hyperparameters and calibration are
-estimated only from outcomes assumed to be published before the forecast origin (7 days in England, 1 week in
+estimated only from outcomes that would have been published before the forecast origin (7 days in England, 1 week in
 Spain). Historical release dates of the health data were not archived, so these delays are stated
 assumptions, and the design is a retrospective temporal evaluation rather than a prospective one.
 

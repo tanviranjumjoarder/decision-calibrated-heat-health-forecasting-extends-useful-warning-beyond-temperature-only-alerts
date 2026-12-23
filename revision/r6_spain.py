@@ -141,7 +141,7 @@ for sk in ("all", "excl_test"):
                                **{k: r[k] for k in ("dNB", "lo", "hi", "blk_lo", "blk_hi")}))
 save(pd.DataFrame(pr), "R6_spain_threshold_range.csv")
 
-# publication-delay sensitivity: deaths assumed published 1-4 weeks after the week ends
+# publication-delay sensitivity: deaths treated as published 1-4 weeks after the week ends
 dl = []
 for dw in (1, 2, 3, 4):
     for L in (1, 2):
